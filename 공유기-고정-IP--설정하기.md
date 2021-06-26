@@ -77,7 +77,8 @@
    ping 응답을 정상적으로 받는다면 DDNS 설정이 정상적으로 이루어진 것이다.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123501874-f0dc6400-d682-11eb-977d-5b19e92c009e.png"></kbd>
 
-`
+```
+```
 ## 3. 포트포워딩
   - 포트 포워딩
 
