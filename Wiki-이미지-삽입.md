@@ -5,4 +5,6 @@ Wiki Edit창에 캡처한 이미지를 Ctrl+v로 붙여 넣었지만 실패..
 
 구글링을 해보고 찾은 방법..
 
-1. Issues
+### 1. Issues -> New Issue에서
+ 1) 캡처한 이미지를 Ctrl+v로 붙여 넣기 or 그림 파일 끌어 넣기
+ 2) 생성된 URL을 
