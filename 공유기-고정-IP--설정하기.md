@@ -57,7 +57,7 @@
    해당 Domain name으로 내 PC에 연결할 수 있게 된다.
 
   그러면 DDNS를 설정해보도록 하자.
-  1) 고급설정 - 특수기능 - DDNS 설정
+###  1) 고급설정 - 특수기능 - DDNS 설정
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123501745-0d2bd100-d682-11eb-9956-27812e89d82b.png"></kbd>
 
    호스트 이름(Domain Name이라고 생각하면 된다.)\
@@ -69,10 +69,13 @@
    다른 사람이 사용하지 않은 주소로 다시 설정해보면, 아래와 같이 정상등록 표시가 뜬다.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123501818-8aefdc80-d682-11eb-9aea-8bf86f74b106.png"></kbd>
 
-  2) DDNS 설정 확인
-  - 터미널에서 해당 도메인 주소로 ping을 날려보자.\
+###  2) DDNS 설정 확인
+  - 터미널에서 해당 도메인 주소(my-domain.iptime.org)로 ping을 날려보자.
   - 아래 가려진 곳에는 외부 IP주소가 표시되어 있는데, 아까 위에서 본 외부 IP주소와 같고,\
    ping 응답을 정상적으로 받는다면 DDNS 설정이 정상적으로 이루어진 것이다.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123501874-f0dc6400-d682-11eb-977d-5b19e92c009e.png"></kbd>
 
+
+## 3. 포트포워딩
+  - 포트 포워딩
 
