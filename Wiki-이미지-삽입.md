@@ -16,10 +16,12 @@ URL을 얻기 위해서는 GitHub에 이미지를 업로드해야 하는데, 여
 구글링을 해보고 찾은 방법..
 
 ### 1. Issues -> New Issue에서
- 1) 캡처한 이미지를 Ctrl+v로 붙여 넣기 or 그림 파일 끌어 넣기
+ 캡처한 이미지를 Ctrl+v로 붙여 넣기 or 그림 파일 끌어 넣기
   -> URL이 생성되는 것을 볼 수 있다.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123499846-7d335a80-d674-11eb-98fa-b8b914a7c051.png"></kbd>
- 2) 생성된 URL을 그림 삽입 버튼에 입력한다.
-<kbd><img src="https://user-images.githubusercontent.com/86472107/123499846-7d335a80-d674-11eb-98fa-b8b914a7c051.png"></kbd>
-
-![테스트 이미지](https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png)
+### 2. 생성된 URL을 그림 삽입 버튼에 입력한다.
+<kbd><img src="https://user-images.githubusercontent.com/86472107/123500031-fb443100-d675-11eb-95ca-eaff8a8b0052.png"></kbd>
+  -> OK 클릭 시, 아래와 같이 본문에 이미지 태그가 삽입된다.
+```
+ ![테스트 이미지](https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png)
+```
