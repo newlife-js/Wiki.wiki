@@ -47,3 +47,6 @@
  - Microsoft Store에서 설치
   <img src="https://user-images.githubusercontent.com/86472107/123495991-e1e4ba00-d660-11eb-9e3b-0ba66a99acc9.png">
 
+ ### 4) Ubuntu 실행
+ - 커맨드 창에 ubuntu를 입력하면 드디어 WSL2를 통해 Ubuntu를 사용할 수 있게 된다.
+
