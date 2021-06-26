@@ -15,7 +15,14 @@
  1) 공유기 설정 들어가기
   - 공유기 설정을 하기 위해서는 공유기 접속을 위한 ip주소가 필요하다.
    iptime의 경우는 보통 192.168.0.1을 사용하고 있으며, 아래와 같이 ipconfig 커맨드로 ip주소를 찾을 수 있다.
- <kbd><img src="https://user-images.githubusercontent.com/86472107/123501114-97be0180-d67d-11eb-85a3-484ba7267938.png"></kbd>
+ <kbd><img src="https://user-images.githubusercontent.com/86472107/123501114-97be0180-d67d-11eb-85a3-484ba7267938.png"></kbd>\
+  위의 기본 게이트웨이 주소가 공유기에 연결된 모든 기기들의 ip주소를 대표하는 주소이자, 외부 인터넷 연결망과의 통로라고 생각하면 된다.\
+  웹브라우저 주소 창에 192.168.0.1 에 접속해보자.
+<kbd><img src="https://user-images.githubusercontent.com/86472107/123501171-e7043200-d67d-11eb-8be5-bb369d58eebe.png"></kbd>\
+  iptime의 로그인 ID와 비밀번호는 초기에 admin / admin 으로 설정되어 있다.\
+  로그인을 하게 되면 아래와 같은 화면이 나타나며, 외부 IP주소가, 외부 인터넷망에서 할당한 나의 공유기 접속 주소이기 때문에 기억해두도록 하자.
+<kbd><img src="https://user-images.githubusercontent.com/86472107/123501208-29c60a00-d67e-11eb-8fc6-aa7409802b32.png"></kbd>\
+
 
 
 
