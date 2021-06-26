@@ -32,8 +32,8 @@ URL을 얻기 위해서는 GitHub에 이미지를 업로드해야 하는데, 여
 ```
   <img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png" width="50">
 ```
- 결과 : 
-  <img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png"> \
+ 결과 : \
+  <img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png" width="50"> \
  - 이미지에 테두리도 씌우고 싶었다. 하지만, wiki에서 css 스타일 적용은 안 된다고 한다.\
   구글링을 해보았더니, kbd 태그를 편법으로 테두리 적용에 쓸 수 있다고 한다.\
   kbd 태그는 아래와 같이 키보드 입력 key를 나타내주는 태그인데, 기본적으로 테두리를 씌워준다.\
@@ -42,5 +42,5 @@ URL을 얻기 위해서는 GitHub에 이미지를 업로드해야 하는데, 여
 ```
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png"></kbd>
 ```
- 결과 : 
+ 결과 : \
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png"></kbd>
