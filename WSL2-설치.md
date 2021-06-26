@@ -15,7 +15,7 @@
   <img src="https://user-images.githubusercontent.com/86472107/123495001-cb3c6400-d65c-11eb-9f79-6ff5a69e4780.png" width="700">
 
 ***
-  - BIOS 가상화 설정 필요
+  - BIOS 가상화 설정 필요\
    아래와 같은 오류로 설치에 실패했었기 때문에 알게 된 설정...
   <img src="https://user-images.githubusercontent.com/86472107/123495599-60d8f300-d65f-11eb-8613-d24e71e89daa.png" width="500">
    
