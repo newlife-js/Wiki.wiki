@@ -15,6 +15,7 @@
  1) 공유기 설정 들어가기
   - 공유기 설정을 하기 위해서는 공유기 접속을 위한 ip주소가 필요하다.
    iptime의 경우는 보통 192.168.0.1을 사용하고 있으며, 아래와 같이 ipconfig 커맨드로 ip주소를 찾을 수 있다.
+ <kbd><img src="https://github.com/newlife-js/Wiki/wiki/%EA%B3%B5%EC%9C%A0%EA%B8%B0-%EA%B3%A0%EC%A0%95-IP--%EC%84%A4%EC%A0%95%ED%95%98%EA%B8%B0"></kbd>
 
 
 
