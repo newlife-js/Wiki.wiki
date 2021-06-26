@@ -19,12 +19,11 @@
    아래와 같은 오류로 설치에 실패했었기 때문에 알게 된 설정...
   <img src="https://user-images.githubusercontent.com/86472107/123495599-60d8f300-d65f-11eb-8613-d24e71e89daa.png" width="500">
    
-->   BIOS 세팅은 아래 링크 참고
-
+->   BIOS 세팅은 참고
    [[BIOS 가상화 설정 | https://support.bluestacks.com/hc/ko/articles/115003910391-%EB%82%B4-PC%EC%97%90%EC%84%9C-%EA%B0%80%EC%83%81%ED%99%94-VT-%EB%A5%BC-%ED%99%9C%EC%84%B1%ED%99%94%ED%95%98%EB%A0%A4%EB%A9%B4-%EC%96%B4%EB%96%BB%EA%B2%8C%ED%95%A9%EB%8B%88%EA%B9%8C-]]
  
 ***
- 1) WSL2 설치:
+ ### 1) WSL2 설치:
  - Terminal에서 아래 명령어를 실행해 WSL feature와 Virtual Machine 기능을 enable 한다.
   ```
    dism.exe /online /enable-feature /featurename:Microsoft-Windows-Subsystem-Linux /all /norestart
@@ -33,5 +32,10 @@
  - 링크에서 x64용 최신 WSL2 Linux 커널 업데이트 패키지 다운로드
   [[https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi]]
  
-
+ ### 2) WLS2 버전 변경
+ - wsl 버전 확인
+   아래 커맨드로 확인 시 
+ ``` 
+  wsl -l -v
+ ```
 
