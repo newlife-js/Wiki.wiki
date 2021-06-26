@@ -6,7 +6,7 @@ Wiki에 캡처한 이미지를 삽입하고 싶었다.
 
 그래서 Wiki에서 공식으로 제공하는 방법을 사용해보려고 했다.
 Wiki에서 제공하는 이미지 삽입은 아래와 같이 그림 삽입 버튼을 눌러 할 수 있다.
-<img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png">
+|<img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png">|-
 
 하지만 이미지의 URL이 필요하다.
 <img src="https://user-images.githubusercontent.com/86472107/123499903-ee730d80-d674-11eb-982d-91272c10b649.png">
