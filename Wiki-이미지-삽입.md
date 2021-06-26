@@ -8,7 +8,7 @@ Wiki에 캡처한 이미지를 삽입하고 싶었다.
 Wiki에서 제공하는 이미지 삽입은 아래와 같이 그림 삽입 버튼을 눌러 할 수 있다.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png"></kbd>
 
-하지만 이미지의 URL이 필요하다.
+하지만 이미지의 URL이 필요하다.\
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123499903-ee730d80-d674-11eb-982d-91272c10b649.png"></kbd>
 
 URL을 얻기 위해서는 GitHub에 이미지를 업로드해야 하는데, 여러 시도를 해보았지만 실패하였다.
@@ -20,8 +20,23 @@ URL을 얻기 위해서는 GitHub에 이미지를 업로드해야 하는데, 여
   -> URL이 생성되는 것을 볼 수 있다.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/123499846-7d335a80-d674-11eb-98fa-b8b914a7c051.png"></kbd>
 ### 2. 생성된 URL을 그림 삽입 버튼에 입력한다.
-<kbd><img src="https://user-images.githubusercontent.com/86472107/123500031-fb443100-d675-11eb-95ca-eaff8a8b0052.png"></kbd>
+<kbd><img src="https://user-images.githubusercontent.com/86472107/123500031-fb443100-d675-11eb-95ca-eaff8a8b0052.png"></kbd>\
   -> OK 클릭 시, 아래와 같이 본문에 이미지 태그가 삽입된다.
 ```
  ![테스트 이미지](https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png)
 ```
+
+### 3. 다른 방법
+ - 이미지의 크기를 조절하고 싶었지만, 위 방식에서는 크기를 조절하는 방법이 없는 듯했다.
+  하지만, 여기서도 html 태그를 지원한다고 해서, html의 img 태그를 사용해보았다.
+```
+  <img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png" width="50">
+```
+ 결과물 : 
+  <img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png"> \
+ - 이미지에 테두리도 씌우고 싶었다. 하지만, wiki에서 css 스타일 적용은 안 된다고 한다.
+  구글링을 해보았더니, <kbd> 태그를 편법으로 테두리 적용에 쓸 수 있다고 한다.
+  kbd 태그는 
+
+<kbd>ALT</kbd>
+
