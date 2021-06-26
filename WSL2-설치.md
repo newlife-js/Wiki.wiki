@@ -34,8 +34,16 @@
  
  ### 2) WLS2 버전 변경
  - wsl 버전 확인
-   아래 커맨드로 확인 시 
  ``` 
   wsl -l -v
  ```
+  위 커맨드로 확인 시 아래와 같이 VERSION 2로 나오지 않는다면, 아래 커맨드로 버전 변경을 해주자.
+  <img src="https://user-images.githubusercontent.com/86472107/123495877-74388e00-d660-11eb-9e6f-9bb0b860275f.png">
+ ```
+  wsl --set-default-version 2
+ ```
+
+ ### 3) Ubuntu 설치
+ - Microsoft Store에서 설치
+
 
