@@ -49,4 +49,5 @@
 
  ### 4) Ubuntu 실행
  - 커맨드 창에 ubuntu를 입력하면 드디어 WSL2를 통해 Ubuntu를 사용할 수 있게 된다.
+ <img src="https://user-images.githubusercontent.com/86472107/123496082-5fa8c580-d661-11eb-9668-153c9e9855d8.png">
 
