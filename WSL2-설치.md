@@ -10,4 +10,6 @@
    기존에는 Windows PowerShell에서 유닉스 기반 명령어들을 사용할 수 있었지만, 
    리눅스 터미널과 더 유사하고, 탭 형식도 지원이 되는 Windows Terminal을 사용해보도록 하겠다.
   - Microsoft Store에서 Windows Terminal을 설치할 수 있다. 
-  ![Windows Terminal 설치](https://user-images.githubusercontent.com/86472107/123495001-cb3c6400-d65c-11eb-9f79-6ff5a69e4780.png  | width=48)
+  ![Windows Terminal 설치](https://user-images.githubusercontent.com/86472107/123495001-cb3c6400-d65c-11eb-9f79-6ff5a69e4780.png)
+<img src="https://github.com/favicon.ico" width="48">
+[[Windows Terminal 설치 | https://user-images.githubusercontent.com/86472107/123495001-cb3c6400-d65c-11eb-9f79-6ff5a69e4780.png]]
