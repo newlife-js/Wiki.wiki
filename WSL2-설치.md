@@ -1,7 +1,3 @@
-img{
-  border : 1px solid black;
-}
-
 ## 1. WSL : 리눅스용 윈도우 하위 시스템(Windows Subsystem for Linux)
  - 윈도우에서 리눅스 os 환경에서 작업하기 위한 호환성 계층.
  - 기존에 윈도우에서는 virtual box를 사용하거나, 부팅 때 OS를 선택해 사용해 리눅스 환경에서 작업을 할 수 있었지만,
