@@ -9,9 +9,9 @@ Wiki에서 제공하는 이미지 삽입은 아래와 같이 그림 삽입 버�
 <img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png">
 
 하지만 이미지의 URL이 필요하다.
-
+<img src="https://user-images.githubusercontent.com/86472107/123499903-ee730d80-d674-11eb-982d-91272c10b649.png">
 URL을 얻기 위해서는 GitHub에 이미지를 업로드해야 하는데, 여러 시도를 해보았지만 실패하였다.
-https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png
+<img src="https://user-images.githubusercontent.com/86472107/123499826-5f65f580-d674-11eb-90c0-67190a30bc20.png">
 
 
 
