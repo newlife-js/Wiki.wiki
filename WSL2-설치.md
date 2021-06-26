@@ -45,5 +45,5 @@
 
  ### 3) Ubuntu 설치
  - Microsoft Store에서 설치
-
+  <img src="https://user-images.githubusercontent.com/86472107/123495991-e1e4ba00-d660-11eb-9e3b-0ba66a99acc9.png">
 
