@@ -7,7 +7,7 @@
 
 ## 2. 설치 방법
  ※ [[Windows 10에 Linux용 Windows 하위 시스템 설치 가이드  | https://docs.microsoft.com/ko-kr/windows/wsl/install-win10]] 참고
- # 0) 기본 세팅
+ ### 0) 기본 세팅
   - Windows Terminal 설치 : 리눅스에서의 terminal을 윈도우에서 사용할 수 있게 되었다.
    기존에는 Windows PowerShell에서 유닉스 기반 명령어들을 사용할 수 있었지만, 
    리눅스 터미널과 더 유사하고, 탭 형식도 지원이 되는 Windows Terminal을 사용해보도록 하겠다.
