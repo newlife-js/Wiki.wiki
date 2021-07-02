@@ -1,1 +1,3 @@
 Wiki Started from 2021-06-26
+
+* [서버 세팅](https://github.com/newlife-js/Wiki/wiki/%EC%84%9C%EB%B2%84-%EC%84%B8%ED%8C%85)
