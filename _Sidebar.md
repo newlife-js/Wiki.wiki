@@ -1,5 +1,5 @@
 * [Home](https://github.com/newlife-js/Wiki.wiki.git)
-  * 서버 세팅
+  * [서버 세팅](https://github.com/newlife-js/Wiki.wiki.git)
     * WSL2 설치
     * 공유기 고정 IP 설정
   * 기타
