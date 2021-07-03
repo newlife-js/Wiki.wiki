@@ -19,9 +19,9 @@ To be
 
 
 ## 2. Apache2 설치 및 WebDAV 설정
-WebDAV는 Web기반이기 때문에 당연히 Web서버 설치가 필요하다.
-레퍼런스도 많고 가장 보편적인 Apache2를 설치하였다.
-아래 레퍼런스를 참고하여 WebDAV 설정도 완료하였다.
+WebDAV는 Web기반이기 때문에 당연히 Web서버 설치가 필요하다.\
+레퍼런스도 많고 가장 보편적인 Apache2를 설치하였다.\
+아래 레퍼런스를 참고하여 WebDAV 설정도 완료하였다.\
 [[Ubuntu]apache 서버로 webdav 적용하기](https://teserre.tistory.com/5)
 
 ## 3. 파일관리자 어플리케이션에서 접속
