@@ -17,6 +17,7 @@
 ## 1. WSL2 포트포워딩
 WSL2는 Windows 서버와는 또 다른 IP를 갖는다. \
 뿐만 아니라, Ubuntu를 재시작할 때마다 IP가 바뀌는 유동IP를 가지기 때문에 포트포워딩이 더 어렵다. \
+<kbd><img src="https://user-images.githubusercontent.com/86472107/124338649-1964e080-dbe4-11eb-87bc-f227fe48c702.png"/></kbd>\
 WSL2 포트포워딩 관련 작업은 아래에 정리해 놓았다.
 To be
 
