@@ -1,7 +1,11 @@
 인스턴스 : 
 ```js
 new Vue(){
-    el: '#app'
+    el: '#app',
+    data: {
+        message: 'hi',
+        num: 10
+      }
 };
 ```
 
@@ -17,4 +21,16 @@ new Vue({
         }
       },
 });
+```
+
+Props :
+```js
+<div id="app">
+    <app-header v-bind:propsdata="message"></app-header>
+</div>
+
+var appHeader = {
+      template: '<h1>{{ propsdata }}</h1>',
+      props: ['propsdata']
+}
 ```
