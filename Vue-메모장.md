@@ -11,7 +11,7 @@ new Vue(){
 };
 ```
 ***
-#### Component : 웹의 각각 화면 frame
+### Component : 웹의 각각 화면 frame
 ```js
 new Vue({
       el: '#app',
@@ -25,7 +25,8 @@ new Vue({
 });
 ```
 
-Props : 상위 컴포넌트에서 하위 컴포넌트로 데이터를 전달(Vue -> Root 컴포넌트)
+***
+### Props : 상위 컴포넌트에서 하위 컴포넌트로 데이터를 전달(Vue -> Root 컴포넌트)
 ```js
 <div id="app">
     <app-header v-bind:propsdata="message"></app-header>
@@ -37,7 +38,8 @@ var appHeader = {
 }
 ```
 
-Event emit : 하위 컴포넌트에서 상위 컴포넌트로 event 전달
+***
+### Event emit : 하위 컴포넌트에서 상위 컴포넌트로 event 전달
 ```js
 <div id="app">
     <app-header v-on:pass="logText"></app-header>
@@ -53,7 +55,8 @@ var appHeader = {
 }
 ```
 
-Router : 다른 Component를 link로 연결하기 위한 방법
+***
+### Router : 다른 Component를 link로 연결하기 위한 방법
 ```js
 // router 설치(CDN)
 <script src="https://unpkg.com/vue-router/dist/vue-router.js"></script>
@@ -89,3 +92,29 @@ new Vue({
       router: router,
 });
 
+***
+### Axios : Vue에서 HTTP 비동기 통신을 위한 라이브러리
+```js
+<script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+
+new Vue({
+      el: '#app',
+      data: {
+        users: []
+      },
+      methods: {
+        getData: function() { 
+          var vm = this;
+          axios.get('https://jsonplaceholder.typicode.com/users/')
+            .then(function(response) {
+              console.log(response.data);
+              vm.users = response.data;
+              // 이 안에서 this를 직접 쓰면 axios 내의 this이므로 변수로 만들어서 쓴다.
+            })
+            .catch(function(error) {
+              console.log(error);
+            });
+        }
+      }
+})
+```
