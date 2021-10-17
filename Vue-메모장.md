@@ -1,4 +1,9 @@
-인스턴스 : new Vue(){};
+인스턴스 : 
+```js
+new Vue(){
+    el: '#app'
+};
+```
 
 Component : 
 ```js
@@ -11,5 +16,5 @@ new Vue({
           template: '<footer>footer</footer>'
         }
       },
-    });
+});
 ```
