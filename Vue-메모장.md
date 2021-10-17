@@ -91,6 +91,7 @@ new Vue({
       el: '#app',
       router: router,
 });
+```
 
 ***
 ### Axios : Vue에서 HTTP 비동기 통신을 위한 라이브러리
