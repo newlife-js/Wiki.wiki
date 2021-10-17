@@ -1,4 +1,4 @@
-인스턴스 : 각 tag에 연결되는 Vue 객체
+### 인스턴스 : 각 tag에 연결되는 Vue 객체
 ```js
 // Vue library를 CDN 방식으로 설치하는 script
 <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
@@ -10,8 +10,8 @@ new Vue(){
       }
 };
 ```
-
-Component : 웹의 각각 화면 frame
+***
+#### Component : 웹의 각각 화면 frame
 ```js
 new Vue({
       el: '#app',
