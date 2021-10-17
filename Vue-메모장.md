@@ -1,5 +1,7 @@
-인스턴스 : 
+인스턴스 : 각 tag에 연결되는 Vue 객체
 ```js
+// Vue library를 CDN 방식으로 설치하는 script
+<script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
 new Vue(){
     el: '#app',
     data: {
@@ -9,7 +11,7 @@ new Vue(){
 };
 ```
 
-Component : 
+Component : 웹의 각각 화면 frame
 ```js
 new Vue({
       el: '#app',
@@ -23,7 +25,7 @@ new Vue({
 });
 ```
 
-Props :
+Props : 상위 컴포넌트에서 하위 컴포넌트로 데이터를 전달(Vue -> Root 컴포넌트)
 ```js
 <div id="app">
     <app-header v-bind:propsdata="message"></app-header>
@@ -34,3 +36,53 @@ var appHeader = {
       props: ['propsdata']
 }
 ```
+
+Event emit : 하위 컴포넌트에서 상위 컴포넌트로 event 전달
+```js
+<div id="app">
+    <app-header v-on:pass="logText"></app-header>
+</div>
+
+var appHeader = {
+      template: '<button v-on:click="passEvent">click me</button>',
+      methods: {
+        passEvent: function() {
+          this.$emit('pass');
+        }
+      }
+}
+```
+
+Router : 다른 Component를 link로 연결하기 위한 방법
+```js
+// router 설치(CDN)
+<script src="https://unpkg.com/vue-router/dist/vue-router.js"></script>
+
+<div id="app">
+    <div>
+      <router-link to="/login">Login</router-link>
+    </div>
+    <router-view></router-view>
+</div>
+
+var LoginComponent = {
+      template: '<div>login</div>'
+}
+
+var router = new VueRouter({
+      // 페이지의 라우팅 정보      
+      routes: [
+        {
+          // 페이지의 url
+          path: '/login',
+          // name: 'login',
+          // 해당 url에서 표시될 컴포넌트
+          component: LoginComponent
+        }
+      ]
+    });
+
+new Vue({
+      el: '#app',
+      router: router,
+});
