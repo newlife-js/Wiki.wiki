@@ -4,4 +4,4 @@ JavaScript 참고 자료
 
 *[JavaScript 동작 원리](https://joshua1988.github.io/web-development/translation/javascript/how-js-works-inside-engine/)
 
-*[메모장]()
+*[Vue 메모장](https://github.com/newlife-js/Wiki/wiki/Vue-%EB%A9%94%EB%AA%A8%EC%9E%A5)
