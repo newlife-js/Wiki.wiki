@@ -60,8 +60,10 @@ Router : 다른 Component를 link로 연결하기 위한 방법
 
 <div id="app">
     <div>
+      // a tag와 같음
       <router-link to="/login">Login</router-link>
     </div>
+    // router-link에서 클릭된 페이지(component)를 router-view에 표시
     <router-view></router-view>
 </div>
 
