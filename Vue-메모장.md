@@ -119,3 +119,6 @@ new Vue({
       }
 })
 ```
+***
+### 네트워크 패널 보기
+<kbd><img src="https://user-images.githubusercontent.com/86472107/137621972-ab512c1a-e64c-48e7-bf5a-826d4d7801cf.png"/></kbd>
