@@ -154,10 +154,46 @@ new Vue({
 <p v-bind:id="uuid">{{ num }}</p>
 <p id="abc1234">{{ num }}</p>
 ```
-#### 2. 디렉티브(v-something : v-bind를 제외한 v-~~ 속성들)
+#### 2. 디렉티브(v-bind를 제외한 v-~~ 속성들, v-if, v-else, v-show 등)
 ```js
 <div> 
   Hello <span v-if="show">Vue.js</span>
 </div>
 ```
-* v-if는 아예 DOM이 사라지지만, v-show는 style="displayL none;"인 상태로 남아있음.
+* v-if는 아예 DOM이 사라지지만, v-show는 style="display: none;"인 상태로 남아있음.
+
+```js
+<div id="app">
+        <p v-bind:id="uuid" v-bind:class="name">{{ num }}</p>
+        <p id="abc1234">{{ num }}</p>
+        <p>{{ doubleNum }}</p>
+        <div v-if="loading">
+            Loading...
+        </div>
+        <div v-else>
+            test user has been logged in
+        </div>
+        <div v-show="loading">
+            Loading...
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+    <script>
+        new Vue({
+            el: '#app',
+            data:{
+                num: 10,
+                uuid: 'abc1234',
+                name: 'text-blue',
+                loading: true
+            },
+            computed:{
+                doubleNum: function(){
+                    return this.num * 2;
+                }
+            }
+
+        })
+    </script>
+```
