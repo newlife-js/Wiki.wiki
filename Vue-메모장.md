@@ -200,5 +200,5 @@ new Vue({
 
 ***
 ### Vue 문법 찾기
-<a href="vuejs.org"/>
+vuejs.org
 
