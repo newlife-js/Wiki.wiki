@@ -145,15 +145,19 @@ new Vue({
 
         })
 ```
-* v-bind:**id**="someid" -> someid에 정의된 값이 id로 변환되어 바인딩됨\\
+* v-bind:**id**="someid" -> someid에 정의된 값이 id로 변환되어 바인딩됨
+
 **id**를 class 등으로 바꿔 쓸 수 있음
 ```js
 // 아래 두 line은 같은 것을 뜻함.
+// data 내부의 uuid가 바뀌면 p tag의 id도 변경됨.
 <p v-bind:id="uuid">{{ num }}</p>
 <p id="abc1234">{{ num }}</p>
 ```
-#### 2. 디렉티브
+#### 2. 디렉티브(v-something : v-bind를 제외한 v-~~ 속성들)
 ```js
 <div> 
   Hello <span v-if="show">Vue.js</span>
+</div>
 ```
+* v-if는 아예 DOM이 사라지지만, v-show는 style="displayL none;"인 상태로 남아있음.
