@@ -200,5 +200,5 @@ new Vue({
 
 ***
 ### Vue 문법 찾기
-*[https://vuejs.org/](https://vuejs.org/)
+[https://vuejs.org/](https://vuejs.org/) 에서 검색
 
