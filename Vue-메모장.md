@@ -131,6 +131,7 @@ new Vue({
 ```
 * computed 속성 : data 변수에 logic을 더한 값
 ```js
+<div>{{ doubleNum }}</div>
 new Vue({
             el: '#app',
             data:{
@@ -231,6 +232,37 @@ methods:{
 ```
 * computed에 비해 더 무거운 함수를 다룰 때 씀 [참고자료](https://vuejs.org/v2/guide/computed.html#ad)
 
+#### 5. computed
+data가 바뀌었을 때 logic을 구현할 수도 있지만, 
+메소드를 class binding으로 받을 수도 있음.
+```js
+ <style>
+  .warning {
+    color: red;
+  }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <p v-bind:class="errorTextColor">Hello</p> // 아래와 같음
+    <p v-bind:class="{ warning : isError }">Hello</p>
+  </div>
+  
+  <script src="https://cdn.jsdelivr.net/npm/vue/dist/vue.js"></script>
+  <script>
+    new Vue({
+      el: '#app',
+      data: {
+        isError: false
+      },
+      computed: {
+        errorTextColor: function() {
+          return this.isError ? 'warning' : null;
+        }
+      }
+    });
+  </script>
+```
 ***
 ### Vue 문법 찾기
 [https://vuejs.org/](https://vuejs.org/) 에서 검색
