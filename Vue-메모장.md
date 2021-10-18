@@ -122,3 +122,38 @@ new Vue({
 ***
 ### 네트워크 패널 보기
 <kbd><img src="https://user-images.githubusercontent.com/86472107/137621972-ab512c1a-e64c-48e7-bf5a-826d4d7801cf.png"/></kbd>
+
+***
+### 템플릿 문법
+#### 1. 데이터 바인딩(mustach tag)
+```js
+<div> {{ message }} </div>
+```
+* computed 속성 : data 변수에 logic을 더한 값
+```js
+new Vue({
+            el: '#app',
+            data:{
+                num: 10,
+                uuid: 'abc1234'
+            },
+            computed:{
+                doubleNum: function(){
+                    return this.num * 2;
+                }
+            }
+
+        })
+```
+* v-bind:**id**="someid" -> someid에 정의된 값이 id로 변환되어 바인딩됨
+**id**를 class 등으로 바꿔 쓸 수 있음
+```js
+// 아래 두 line은 같은 것을 뜻함.
+<p v-bind:id="uuid">{{ num }}</p>
+<p id="abc1234">{{ num }}</p>
+```
+#### 2. 디렉티브
+```js
+<div> 
+  Hello <span v-if="show">Vue.js</span>
+```
