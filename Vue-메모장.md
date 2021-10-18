@@ -145,7 +145,7 @@ new Vue({
 
         })
 ```
-* v-bind:**id**="someid" -> someid에 정의된 값이 id로 변환되어 바인딩됨
+* v-bind:**id**="someid" -> someid에 정의된 값이 id로 변환되어 바인딩됨\\
 **id**를 class 등으로 바꿔 쓸 수 있음
 ```js
 // 아래 두 line은 같은 것을 뜻함.
