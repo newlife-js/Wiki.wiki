@@ -199,6 +199,39 @@ new Vue({
 ```
 
 ***
+#### 3. 메소드
+methods:{메소드이름 : function(){}, }
+```js
+<button v-on:click="메소드이름 ">click me</button>
+<input type="text" v-on:keyup.enter="메소드이름 ">
+```
+
+#### 4. watch
+특정 data 변수가 바뀔 때마다 method를 실행할 수 있도록 하는 속성
+```js
+data:{
+    num: 10,
+},
+watch: {
+    num: function() {
+        this.logText();
+    },
+    num: function(newValue, oldValue) { // 바뀐 값을 newValue, 이전 값을 oldValue로 받을 수 있음
+         this.fetchUserByNumber(newValue);
+    }
+},
+methods:{
+    addNum: function() {
+        this.num += 1;
+    },
+    logText: function() {
+        console.log('changed');
+    }
+}
+```
+* computed에 비해 더 무거운 함수를 다룰 때 씀 [참고자료](https://vuejs.org/v2/guide/computed.html#ad)
+
+***
 ### Vue 문법 찾기
 [https://vuejs.org/](https://vuejs.org/) 에서 검색
 
