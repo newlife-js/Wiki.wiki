@@ -303,6 +303,7 @@ new Vue({
 $mount('#app') == el:'#app'
 
 3. .vue 파일(싱글 파일 컴포넌트) : HTML, Javascript, CSS를 한 파일에 정의
+* vu + tab 입력
 ``` vue
 <template>
   <!-- HTML -->
@@ -317,4 +318,24 @@ export default {
 <style>
 /* CSS */
 </style>
+```
+
+@App.vue
+``` vue
+<template>
+  <div id="app">
+    <img alt="Vue logo" src="./assets/logo.png">
+    <HelloWorld msg="Welcome to Your Vue.js App"/> // == <hello-world>  </hello-world>
+  </div>
+</template>
+
+import HelloWorld from './components/HelloWorld.vue'
+
+export default {
+ // 인스턴스 옵션 속성 or 컴포넌트 옵션 속성
+  name: 'App',
+  components: {
+    HelloWorld // == 'hello-world' : HelloWorld
+  }
+}
 ```
