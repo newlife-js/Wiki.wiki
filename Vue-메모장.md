@@ -269,4 +269,8 @@ data가 바뀌었을 때 logic을 구현할 수도 있지만,
 ```
 ***
 
+### Vue CLI
+* [Vue CLI](https://cli.vuejs.org/)
+
+* 설치 : ```terminal npm install -g @vue/cli```
 
