@@ -270,7 +270,31 @@ data가 바뀌었을 때 logic을 구현할 수도 있지만,
 ***
 
 ### Vue CLI
-* [Vue CLI](https://cli.vuejs.org/)
+* vue 관련 명령어 실행 위한 패키지
+* [Vue CLI 공식 사이트](https://cli.vuejs.org/)
 
-* 설치 : ```terminal npm install -g @vue/cli```
+* 설치 : ```npm install -g @vue/cli```
 
+```
+vue create '프로젝트 폴더 위치'
+```
+※cli 4.X 버전에서는 create했을 때 2버전을 선택해야함.
+```
+Vue CLI v4.5.14
+? Please pick a preset: Default ([Vue 2] babel, eslint)
+```
+
+npm run serve 
+== vue-cli-service serve
+@package.json
+<kbd><img src="https://user-images.githubusercontent.com/86472107/138103053-9aa6eb56-8da5-4f5a-b3eb-64937aa77591.png"/></kbd>
+
+빌드된 파일은 public/index.html의 body에 inject됨.
+
+@src/main.js
+```
+new Vue({
+  render: h => h(App),
+}).$mount('#app')
+```
+$mout('#app') == el:'#app'
