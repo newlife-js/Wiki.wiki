@@ -1,3 +1,7 @@
+### Vue 문법 찾기
+[https://vuejs.org/](https://vuejs.org/) 에서 검색
+***
+
 ### 인스턴스 : 각 tag에 연결되는 Vue 객체
 ```js
 // Vue library를 CDN 방식으로 설치하는 script
@@ -264,6 +268,5 @@ data가 바뀌었을 때 logic을 구현할 수도 있지만,
   </script>
 ```
 ***
-### Vue 문법 찾기
-[https://vuejs.org/](https://vuejs.org/) 에서 검색
+
 
