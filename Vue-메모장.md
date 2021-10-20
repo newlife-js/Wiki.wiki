@@ -289,12 +289,32 @@ npm run serve
 @package.json
 <kbd><img src="https://user-images.githubusercontent.com/86472107/138103053-9aa6eb56-8da5-4f5a-b3eb-64937aa77591.png"/></kbd>
 
-빌드된 파일은 public/index.html의 body에 inject됨.
+***
+### Vue 프로젝트 파일 구조
+1. 빌드된 파일은 public/index.html의 body에 inject됨.
+<kbd><img src="https://user-images.githubusercontent.com/86472107/138103673-d7b47a77-079c-4a33-9f55-36584667dc20.png"/></kbd>
 
-@src/main.js
+2. @src/main.js
 ```
 new Vue({
-  render: h => h(App),
+  render: h => h(App), //import한 App(from ./app.vue)이라는 component를 연결함
 }).$mount('#app')
 ```
-$mout('#app') == el:'#app'
+$mount('#app') == el:'#app'
+
+3. .vue 파일(싱글 파일 컴포넌트) : HTML, Javascript, CSS를 한 파일에 정의
+``` vue
+<template>
+  <!-- HTML -->
+</template>
+
+<script>
+export default {
+    // Javascript
+}
+</script>
+
+<style>
+/* CSS */
+</style>
+```
