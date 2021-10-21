@@ -362,4 +362,4 @@ export default {
 form의 submit 동작은 새로고침이 default임.  
 이를 막기 위해서는  
 event.preventDefault();  
-도는 v-on:submit.prevent="submitForm"과 같이 .prevent를 붙여준다.  
+또는 v-on:submit.prevent="submitForm"과 같이 .prevent를 붙여준다.  
