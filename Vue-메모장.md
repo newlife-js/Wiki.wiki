@@ -291,6 +291,8 @@ npm run serve
 
 ***
 ### Vue 프로젝트 파일 구조
+<kbd><img src="https://user-images.githubusercontent.com/86472107/138274037-eb1ba7c1-f015-44ae-991b-b5b3b1a35043.png"/></kbd>
+
 1. 빌드된 파일은 public/index.html의 body에 inject됨.
 <kbd><img src="https://user-images.githubusercontent.com/86472107/138103673-d7b47a77-079c-4a33-9f55-36584667dc20.png"/></kbd>
 
@@ -339,3 +341,19 @@ export default {
   }
 }
 ```
+
+* Vue 인스턴스와 다르게 data를 선언할 때에 function return을 이용해야 함
+``` js
+<script>
+export default {
+  data: function(){
+    return {
+      str: 'hi'
+    }
+  }
+}
+</script>
+```
+
+4. Components 
+ - Component 폴더 내의 .vue 파일들은 camel case를 써야 함. -> tag 이름이 ㅁㅁ-OO 되도록 두단어로 쓰는게 좋음.
