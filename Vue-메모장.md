@@ -357,3 +357,9 @@ export default {
 
 4. Components 
  - Component 폴더 내의 .vue 파일들은 camel case를 써야 함. -> tag 이름이 ㅁㅁ-OO 되도록 두단어로 쓰는게 좋음.
+
+※ button의 type을 submit으로 하면 상위 form으로 이벤트 버블링이 일어남.
+form의 submit 동작은 새로고침이 default임.
+이를 막기 위해서는
+event.preventDefault();
+도는 v-on:submit.prevent="submitForm"과 같이 .prevent를 붙여준다.
