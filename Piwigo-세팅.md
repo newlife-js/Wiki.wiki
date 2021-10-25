@@ -1,6 +1,6 @@
 1. Piwigo 설치 [참고](https://linoxide.com/how-to-install-piwigo-on-ubuntu-20-04/)
  - virtual host 설정에서 ServerName은 DDNS에서 설정한 domain name과 동일해야 함.  
-
+ - Ddrive의 사진 폴더를 ./piwigo/galleries 폴더에 심볼릭 링크로 연결  
 2. 한글 인식 [참고](https://blog.acidpop.kr/163)  
 
 3. extension 설치
