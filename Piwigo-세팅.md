@@ -4,5 +4,8 @@
  - sftp로 phone -> Ddrive 사진 전송
 2. 한글 인식 [참고](https://blog.acidpop.kr/163)  
  - space는 인식 못하기 때문에 space를 _로 replace  
+```sh
+find . -depth -name '* *' -execdir rename 's/ /_/g' {} +
+```
 3. extension 설치
  - share album, videojs
