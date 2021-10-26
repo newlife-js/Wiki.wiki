@@ -1,4 +1,5 @@
 ### fontawesome
+[fontawesome](https://fontawesome.com/)
 icon을 무료로 이용할 수 있는 사이트  
 start for free에서 email 등록 후 kit code를 받아 index.html head 안에 삽입  
 원하는 icon 검색 후 <i class="fas fa-plus addBtn"></i> 와 같은 코드를 사용
