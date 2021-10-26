@@ -7,7 +7,3 @@ JavaScript 참고 자료
 * [HTTP 프로토콜](https://joshua1988.github.io/web-development/http-part1/)
 
 * [이벤트 버블링](https://joshua1988.github.io/web-development/javascript/event-propagation-delegation/)
-
-* [Vue 기초](https://github.com/newlife-js/Wiki/wiki/Vue-%EB%A9%94%EB%AA%A8%EC%9E%A5)
-
-* [Vue 중급](https://github.com/newlife-js/Wiki/wiki/Vue-%EC%A4%91%EA%B8%89)
