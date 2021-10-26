@@ -15,3 +15,4 @@ find . -depth -name '* *' -execdir rename 's/ /_/g' {} +
 
 ### 4. 결과
 <kbd><img src="https://user-images.githubusercontent.com/86472107/138825467-32372664-4f88-486e-a672-69441ea9c98f.png"/></kbd>
+<kbd><img src="https://user-images.githubusercontent.com/86472107/138825576-e7e51973-1da9-45b8-839b-e0d9b49cf5a0.png"/></kbd>
