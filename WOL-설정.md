@@ -2,7 +2,7 @@
 원격으로 컴퓨터를 부팅하기 위해서는 WOL 설정이 필요하다.
 
 [참고](https://typingdog.tistory.com/98)
-- Ubuntu 18버전부터는 /etc/network/interfaces 파일이 안 먹히기 때문에,
+- Ubuntu 18버전부터는 /etc/network/interfaces 파일이 안 먹히기 때문에,  
 netplan에서 wakeonlan: true 설정과  
 wakeonlan을 g로 만들어주기 위한 서비스를 등록해야 한다.  
 
