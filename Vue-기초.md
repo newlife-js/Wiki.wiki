@@ -276,7 +276,7 @@ data가 바뀌었을 때 logic을 구현할 수도 있지만,
 * 설치 : ```npm install -g @vue/cli```
 
 ```
-vue create '프로젝트 폴더 위치'
+vue create '프로젝트 이름'
 ```
 ※cli 4.X 버전에서는 create했을 때 2버전을 선택해야함.
 ```
@@ -293,7 +293,7 @@ npm run serve
 ### Vue 프로젝트 파일 구조
 <kbd><img src="https://user-images.githubusercontent.com/86472107/138274037-eb1ba7c1-f015-44ae-991b-b5b3b1a35043.png"/></kbd>
 
-1. 빌드된 파일은 public/index.html의 body에 inject됨.
+1. 빌드된 파일은 public/index.html의 body에 inject됨.  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/138103673-d7b47a77-079c-4a33-9f55-36584667dc20.png"/></kbd>
 
 2. @src/main.js
