@@ -11,3 +11,7 @@ find . -depth -name '* *' -execdir rename 's/ /_/g' {} +
    
 ### 3. extension 설치
  - share album, videojs
+
+
+### 4. 결과
+<kbd><img src="https://user-images.githubusercontent.com/86472107/138825467-32372664-4f88-486e-a672-69441ea9c98f.png"/></kbd>
