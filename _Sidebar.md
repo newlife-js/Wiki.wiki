@@ -5,6 +5,7 @@
     * [Piwigo 세팅](https://github.com/newlife-js/Wiki/wiki/Piwigo-%EC%84%B8%ED%8C%85)
     * [WOL 설정](https://github.com/newlife-js/Wiki/wiki/WOL-%EC%84%A4%EC%A0%95)
   * [JavaScript](https://github.com/newlife-js/Wiki/wiki/JavaScript)
+    * [Vue 공부](https://github.com/newlife-js/Wiki/wiki/Vue-%EA%B3%B5%EB%B6%80)
   * [교육](https://github.com/newlife-js/Wiki/wiki/%EA%B5%90%EC%9C%A1)
     * [Associate Architect](https://github.com/newlife-js/Wiki/wiki/Associate-Architect)
   * [기타](https://github.com/newlife-js/Wiki/wiki/%EA%B8%B0%ED%83%80)
