@@ -91,13 +91,14 @@ vue-cli에서 기본적으로 설정해줌.
 
 #### 2. Arrow Function
  - 함수를 정의할 때 function 키워드를 사용하지 않고 **=>** 로 대체(콜백 함수의 문법 간결화)
- - 콜백 인자가 하나일 경우에는 괄호( ) 생략 가능
+ - 콜백 인자가 하나일 경우에는 괄호( ) 생략 가능  
 예 1)
 ```js
+// ES5
 var sum = function(a, b) {
   return a + b;
 }
-
+// ES6
 var sum = (a, b) => {
   return a + b;
 }
@@ -105,9 +106,34 @@ var sum = (a, b) => {
 
 예 2)
 ```js
+// ES5
 arr.forEach(function(value) {
   console.log(values);
 });
-
+// ES6
 arr.forEach(value => console.log(value));
 ```
+
+#### Enhanced Object literals
+ - 객체의 속성을 메서드로 사용할 대 function 예약어를 생략하고 생성 가능
+```js
+// ES5
+var dictionary = {
+  lookup: function() {
+    console.log('');
+  }
+};
+// ES6
+var dictionary = {
+  lookup() {
+    console.log('');
+  }
+}
+
+ - 객체의 속셩명과 값 명이 동일할 때 축약 가능
+```js
+var figures = 10;
+var dictionary = {
+  // figures: figures
+  figures
+};
