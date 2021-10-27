@@ -163,6 +163,7 @@ var dictionary = {
  - 컴포넌트 -> 비동기 로직 -> 동기 로직 -> 상태  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139020390-4f6c2c9a-947e-4391-a389-94ed654f011d.png" /></kbd>
 
+***
 ### 사용법
 1. 설치 : ```sh npm install vuex --save```
 2. @store.js
@@ -186,6 +187,7 @@ new Vue({
 }).$mount('#app')
 ```
 
+***
 ### Vuex 기술 요소
 #### 1. state
 - 여러 컴포넌트에 공유되는 데이터 data
@@ -218,7 +220,7 @@ getters: {
 - state 값을 변경하는 이벤트 로직, 메서드 methods(state 변경하는 유일한 방법)
 - method의 첫번째 인자 무조건 **state**
 - commit('mutation 이름')으로 동작
-- 여러 값을 넘겨주고 싶을 때는 객체 형태로 전달(payload)
+- 여러 값을 넘겨주고 싶을 때는 객체 형태로 전달(payload)  
 **※ state를 직접 변경하면 어떤 컴포넌트에서 state를 변경했는지 추적하기 어렵기 때문에 mutation을 이용함**
 ```js
 state: { num: 10 },
@@ -235,7 +237,7 @@ this.$store.commit('sumNumbers', 20);
 ```
 
 ### 4. actions
-- 비동기 처리 로직을 선언하는 메서드 async methods
+- 비동기 처리 로직을 선언하는 메서드 async methods  
 ※ 언제 어느 컴포넌트에서 state를 호출하고 변경했는지 확인 어렵기 때문에 actions 사용
 ```js
 mutations: {
