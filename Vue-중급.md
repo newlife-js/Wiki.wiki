@@ -319,3 +319,10 @@ export default {
   }
 }
 ```
+
+*** 
+### store 모듈화
+getters, muations, actions를 각각의 파일에 정의한 후 export { } 해줌
+const와 arrow function으로 정의해야 함
+
+modules를 이용해 각각의 모듈을 하나의 js파일로 합칠 수 있음
