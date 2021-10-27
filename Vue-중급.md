@@ -220,7 +220,7 @@ getters: {
 - state 값을 변경하는 이벤트 로직, 메서드 methods(state 변경하는 유일한 방법)
 - method의 첫번째 인자 무조건 **state**
 - commit('mutation 이름')으로 동작
-- 여러 값을 넘겨주고 싶을 때는 객체 형태로 전달(payload)  
+- 여러 값을 넘겨주고 싶을 때는 객체 형태로 전달(payload)
 **※ state를 직접 변경하면 어떤 컴포넌트에서 state를 변경했는지 추적하기 어렵기 때문에 mutation을 이용함**
 ```js
 state: { num: 10 },
@@ -264,12 +264,9 @@ this.$store.dispatch('fetchProductData');
 ## Helper
 Vuex의 속성들을 쉽게 사용하는 방법(map~)  
 store.js의 속성들을 .vue에서 import하여 쉽게 사용  
-함수의 parameter를 선언할 필요도 없음
+함수의 parameter를 선언할 필요도 없음 (parameter를 지정하지 않기 때문에 v-on parameter 넘길 때도 객체 형태로 되어있는지 확인해야 함)
 ```js
-import { mapState } from 'vuex'
-import { mapGetters } from 'vuex'
-import { mapMutations } from 'vuex'
-import { mapActions } from 'vuex'
+import { mapState, mapGetters, mapMutations, mapActions } from 'vuex'
 
 export default {
   computed() { ...mapState(['num'], ...mapGetters(['countedNum']) },
@@ -295,3 +292,29 @@ state: {
 
 ※ 해당 vue에서 사용하는 이름이 다를 경우에는  
 ...mapGetters({ 컴포넌트 속성명 : 'store 속성명'}) 와 같이 객체로 나타냄
+
+예)
+```js
+export default {
+  methods: {
+    ...mapMutations({
+      removeTodo : 'removeOneItem',
+      toggleComplete: 'toggleOneItem'
+    })
+    // removeTodo(todoItem, index) {
+    //   // this.$emit('removeItem', todoItem, index);
+    //   this.$store.commit('removeOneItem', {todoItem, index});
+    // },
+    // toggleComplete(todoItem, index) {
+    //   // this.$emit('toggleItem', todoItem, index);
+    //   this.$store.commit('toggleOneItem', {todoItem, index});
+    // }
+  },
+  computed: {
+    ...mapGetters(['storedTodoItems'])
+    // storedTodoItems(): {
+    //   return this.$store.getters.storedTodoItems;
+    // }
+  }
+}
+```
