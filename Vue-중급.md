@@ -129,7 +129,7 @@ var dictionary = {
     console.log('');
   }
 }
-
+```
  - 객체의 속셩명과 값 명이 동일할 때 축약 가능
 ```js
 var figures = 10;
@@ -137,3 +137,9 @@ var dictionary = {
   // figures: figures
   figures
 };
+```
+
+#### Modules
+ - JS 모듈 로더 라이브러리(AMD, Commons JS) 기능을 js 언어 자체에서 지원
+ - 호출되기 전까지는 코드 실행과 동작을 하지 않음
+ - export -> import
