@@ -65,3 +65,7 @@ component 안의 내용을 사용할 때 재정의할 수 있도록 하는 tag
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139004005-0960d092-f676-46f5-8346-fc21ef77c1c1.png" /></kbd>
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139004119-67950548-b5b3-4cb8-b3d4-2fc6d1d97015.png" /></kbd>
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139004205-e0f1d21f-85d3-434d-911f-a502b53cd1ad.png" /></kbd>
+
+***
+### transition
+[transition](https://vuejs.org/v2/guide/transitions.html)
