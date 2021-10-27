@@ -89,3 +89,25 @@ vue-cli에서 기본적으로 설정해줌.
  - let : 한번 선언한 값에 대해서 다시 선언할 수 없음(재할당은 가능)
 
 
+#### 2. Arrow Function
+ - 함수를 정의할 때 function 키워드를 사용하지 않고 **=>** 로 대체(콜백 함수의 문법 간결화)
+ - 콜백 인자가 하나일 경우에는 괄호( ) 생략 가능
+예 1)
+```js
+var sum = function(a, b) {
+  return a + b;
+}
+
+var sum = (a, b) => {
+  return a + b;
+}
+```
+
+예 2)
+```js
+arr.forEach(function(value) {
+  console.log(values);
+});
+
+arr.forEach(value => console.log(value));
+```
