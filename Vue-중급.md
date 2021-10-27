@@ -1,8 +1,9 @@
 ### FONTAWESOME
-[FONTAWESOME](https://fontawesome.com/)  
+[Website](https://fontawesome.com/)  
 icon을 무료로 이용할 수 있는 사이트  
 start for free에서 email 등록 후 kit code를 받아 index.html head 안에 삽입  
-원하는 icon 검색 후 <i class="fas fa-plus addBtn"></i> 와 같은 코드를 사용
+원하는 icon 검색 후 <i class="fas fa-plus addBtn"></i> 와 같은 코드를 사용  
+free 버전에서는 free filter 잘 적용해서 찾아 쓰기로 하자...
 
 ***
 
@@ -152,3 +153,11 @@ var dictionary = {
 #### Flux
  - MVC 패턴의 복잡한 데이터 흐름 문제를 해결하는 개발 패턴(Unidirectional data flow)
  - Action(화면에서 발생하는 이벤트) -> Dispatcher(데이터 변경 방법) -> Model(화면에 표시할 데이터) -> View(화면) -> Action
+
+### Vuex
+ - State : 컴포넌트 간에 공유하는 데이터 data()
+ - View : 데이터를 표시하는 화면 template
+ - Action : 사용자의 입력에 따라 데이터를 변경하는 methods
+<kbd><img src="https://user-images.githubusercontent.com/86472107/139020326-d4a09615-65fd-4d4e-a225-d8bbf6ca6151.png" /></kbd>
+<kbd><img src="https://user-images.githubusercontent.com/86472107/139020390-4f6c2c9a-947e-4391-a389-94ed654f011d.png" /></kbd>
+
