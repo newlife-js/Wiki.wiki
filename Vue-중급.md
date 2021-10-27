@@ -298,7 +298,8 @@ state: {
 export default {
   methods: {
     ...mapMutations({
-      removeTodo : 'removeOneItem',
+      // (parameter를 지정하지 않기 때문에 v-on parameter 넘길 때도 객체 형태로 되어있는지 확인해야 함)
+      removeTodo : 'removeOneItem', 
       toggleComplete: 'toggleOneItem'
     })
     // removeTodo(todoItem, index) {
