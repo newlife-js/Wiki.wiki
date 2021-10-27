@@ -185,3 +185,52 @@ new Vue({
   render: h => h(App),
 }).$mount('#app')
 ```
+
+### 기술 요소
+- actions : 비동기 처리 로직을 선언하는 메서드 async methods
+
+#### 1. state
+- 여러 컴포넌트에 공유되는 데이터 data
+```js
+state: {
+  message: 'hello'
+}
+<p>{{ this.$store.state.message }}</p>
+```
+
+#### 2. getters
+- 연산된 state 값을 접근하는 속성 computed
+```js
+state: {
+  num: 10
+},
+getters: {
+  getNumber(state) {
+    return state.num;
+  },
+  doubleNumber(state) {
+    return state.num * 2;
+  }
+}
+<p>{{ this.$store.getters.getNumber }}</p>
+<p>{{ this.$store.getters.doubleNumber }}</p>
+```
+
+#### 3. mutations
+- state 값을 변경하는 이벤트 로직, 메서드 methods(state 변경하는 유일한 방법)
+- method의 첫번째 인자 무조건 **state**
+- commit('mutation 이름')으로 동작
+- 여러 값을 넘겨주고 싶을 때는 객체 형태로 전달(payload)
+```js
+state: { num: 10 },
+mutations: {
+  printNumbers(state) {
+    return state.num
+  {,
+  sumNumbers(state, anotherNum) {
+    return state.num + anotherNum;
+  }
+}
+this.$store.commit('printNumbers');
+this.$store.commit('sumNumbers', 20);
+```
