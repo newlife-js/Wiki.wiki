@@ -163,3 +163,25 @@ var dictionary = {
  - 컴포넌트 -> 비동기 로직 -> 동기 로직 -> 상태  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139020390-4f6c2c9a-947e-4391-a389-94ed654f011d.png" /></kbd>
 
+### 사용법
+1. 설치 : ```sh npm install vuex --save```
+2. @store.js
+```js
+import Vue from 'vue'
+import Vuex from 'vuex'
+
+Vue.use(Vuex); // 전역에서 Vuex 사용한다는 의미
+
+export const store = new Vuex.Store({
+
+});
+```
+3. @main.js
+```js
+import { store } from './store/store'
+
+new Vue({
+  store,
+  render: h => h(App),
+}).$mount('#app')
+```
