@@ -186,9 +186,7 @@ new Vue({
 }).$mount('#app')
 ```
 
-### 기술 요소
-- actions : 비동기 처리 로직을 선언하는 메서드 async methods
-
+### Vuex 기술 요소
 #### 1. state
 - 여러 컴포넌트에 공유되는 데이터 data
 ```js
@@ -221,6 +219,7 @@ getters: {
 - method의 첫번째 인자 무조건 **state**
 - commit('mutation 이름')으로 동작
 - 여러 값을 넘겨주고 싶을 때는 객체 형태로 전달(payload)
+**※ state를 직접 변경하면 어떤 컴포넌트에서 state를 변경했는지 추적하기 어렵기 때문에 mutation을 이용함**
 ```js
 state: { num: 10 },
 mutations: {
@@ -233,4 +232,28 @@ mutations: {
 }
 this.$store.commit('printNumbers');
 this.$store.commit('sumNumbers', 20);
+```
+
+### 4. actions
+- 비동기 처리 로직을 선언하는 메서드 async methods
+※ 언제 어느 컴포넌트에서 state를 호출하고 변경했는지 확인 어렵기 때문에 actions 사용
+```js
+mutations: {
+  addCounter(state) {
+    state.counter++;
+  },
+  setData(state, data) {
+    state.product = fetchedData;
+  }
+},
+actions: {
+  delayAddCounter(context) { // context로 store의 메서드와 속성 접근
+    setTimeout(() => context.commit('addCounter'), 2000);
+  },
+  fetchProductData(context) {
+    return axios.get(url).then(response => context.commit('setData', response));
+  }
+}
+this.$store.dispatch('delayAddCounter');
+this.$store.dispatch('fetchProductData');
 ```
