@@ -259,3 +259,39 @@ actions: {
 this.$store.dispatch('delayAddCounter');
 this.$store.dispatch('fetchProductData');
 ```
+
+***
+## Helper
+Vuex의 속성들을 쉽게 사용하는 방법(map~)  
+store.js의 속성들을 .vue에서 import하여 쉽게 사용  
+함수의 parameter를 선언할 필요도 없음
+```js
+import { mapState } from 'vuex'
+import { mapGetters } from 'vuex'
+import { mapMutations } from 'vuex'
+import { mapActions } from 'vuex'
+
+export default {
+  computed() { ...mapState(['num'], ...mapGetters(['countedNum']) },
+  methods: { ...mapMutations(['clickBtn', 'addNumber']), ...mapActions(['asyncClickBtn']) }
+}
+```
+※ ...(Object Spread Operator) : 해당 객체의 속성:값 들을 그대로 넣는 것을 뜻하는 operator
+
+#### 예) mapState
+```js
+import { mapState } from 'vuex'
+
+computed() {
+  ...mapState(['num'])
+  // num () { return this.$store.state.num; }
+}
+state: {
+  num: 10
+}
+<!-- <p>{{ this.$store.state.num }}</p> -->
+<p>{{ this.num }}</p>
+```
+
+※ 해당 vue에서 사용하는 이름이 다를 경우에는  
+...mapGetters({ 컴포넌트 속성명 : 'store 속성명'}) 와 같이 객체로 나타냄
