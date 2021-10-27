@@ -68,4 +68,13 @@ component 안의 내용을 사용할 때 재정의할 수 있도록 하는 tag
 
 ***
 ### transition
-[transition](https://vuejs.org/v2/guide/transitions.html)
+[transition animation](https://vuejs.org/v2/guide/transitions.html)  
+<kbd><img src="https://user-images.githubusercontent.com/86472107/139007405-7ca414c4-3f67-4c6f-9231-ff2a6551f2d6.png" /></kbd>
+
+***
+### ES6
+ES6 = ECMAScript2015 : js 코딩을 간편하게 해주는 문법
+
+※ Babel([Website](https://babeljs.il): ES6의 문법을 각 부러우저의 호환 가능한 ES5로 변환하는 컴파일러(transpiling)  
+vue-cli에서 기본적으로 설정해줌.
+
