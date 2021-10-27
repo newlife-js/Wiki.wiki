@@ -157,7 +157,9 @@ var dictionary = {
 ### Vuex
  - State : 컴포넌트 간에 공유하는 데이터 data()
  - View : 데이터를 표시하는 화면 template
- - Action : 사용자의 입력에 따라 데이터를 변경하는 methods
-<kbd><img src="https://user-images.githubusercontent.com/86472107/139020326-d4a09615-65fd-4d4e-a225-d8bbf6ca6151.png" /></kbd>
+ - Action : 사용자의 입력에 따라 데이터를 변경하는 methods  
+<kbd><img src="https://user-images.githubusercontent.com/86472107/139020326-d4a09615-65fd-4d4e-a225-d8bbf6ca6151.png" /></kbd>  
+
+ - 컴포넌트 -> 비동기 로직 -> 동기 로직 -> 상태  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139020390-4f6c2c9a-947e-4391-a389-94ed654f011d.png" /></kbd>
 
