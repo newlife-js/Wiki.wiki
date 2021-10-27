@@ -72,24 +72,24 @@ component 안의 내용을 사용할 때 재정의할 수 있도록 하는 tag
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139007405-7ca414c4-3f67-4c6f-9231-ff2a6551f2d6.png" /></kbd>
 
 ***
-### ES6
+## ES6
 ES6 = ECMAScript2015 : js 코딩을 간편하게 해주는 문법
 
 ※ Babel([Website](https://babeljs.il): ES6의 문법을 각 부러우저의 호환 가능한 ES5로 변환하는 컴파일러(transpiling)  
 vue-cli에서 기본적으로 설정해줌.
 
-#### 1. const & let : 새로운 변수 선언 방식
-##### 기존(ES5)
+### 1. const & let : 새로운 변수 선언 방식
+#### 기존(ES5)
  - {}에 상관없이 스코프 설정됨
  - Hoisting : 선언한 함수와 변수를 해석기가 가장 상단에 있는 것처럼 인식(라인 순서와 관계 없이 함수선언식과 변수를 위한 메모리 공간을 먼저 확보함)
-##### ES6
+#### ES6
  - 블록 단위 {}로 변수의 범위가 제한
  - const : 한번 선언한 값에 대해서 변경할 수 없음  
    하지만, 객체나 배열의 내부는 변경 가능
  - let : 한번 선언한 값에 대해서 다시 선언할 수 없음(재할당은 가능)
 
 
-#### 2. Arrow Function
+### 2. Arrow Function
  - 함수를 정의할 때 function 키워드를 사용하지 않고 **=>** 로 대체(콜백 함수의 문법 간결화)
  - 콜백 인자가 하나일 경우에는 괄호( ) 생략 가능  
 예 1)
@@ -114,7 +114,7 @@ arr.forEach(function(value) {
 arr.forEach(value => console.log(value));
 ```
 
-#### Enhanced Object literals
+### 3. Enhanced Object literals
  - 객체의 속성을 메서드로 사용할 대 function 예약어를 생략하고 생성 가능
 ```js
 // ES5
@@ -139,7 +139,16 @@ var dictionary = {
 };
 ```
 
-#### Modules
+### 4. Modules
  - JS 모듈 로더 라이브러리(AMD, Commons JS) 기능을 js 언어 자체에서 지원
  - 호출되기 전까지는 코드 실행과 동작을 하지 않음
  - export -> import
+
+
+***
+## Vuex
+ - 복잡한 애플리케이션의 컴포넌트들을 효율적으로 관리하는 라이브러리
+
+#### Flux
+ - MVC 패턴의 복잡한 데이터 흐름 문제를 해결하는 개발 패턴(Unidirectional data flow)
+ - Action(화면에서 발생하는 이벤트) -> Dispatcher(데이터 변경 방법) -> Model(화면에 표시할 데이터) -> View(화면) -> Action
