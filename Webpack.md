@@ -119,10 +119,14 @@ module.exports = {
     ]
   },
   plugins: [
-    new MiniCssExtractPlugin() // css를 통합된 .css파일로 extract함(main.css)
+    new MiniCssExtractPlugin()
+    // css를 통합된 .css파일로 extract함(main.css) -> index.html에 link 걸어줘야 함
   ],
 }
 ```
+
+※ html-webpack-plugin 
+tempale:에 지정한 .html 파일에 빌드 결과물을 포함함
 
 ***
 ### Webpack Dev Server
@@ -134,7 +138,8 @@ module.exports = {
   "build": "webpack"
 }
 ```
-```sh npm run dev```
+``` npm run dev```
 
 
 
+#### [Webpack 예시 파일](https://github.com/joshua1988/LearnWebpack/blob/master/exercise/webpack.config.js)
