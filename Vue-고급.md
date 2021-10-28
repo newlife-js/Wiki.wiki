@@ -12,7 +12,7 @@
 **※ Vuex에서는 action에서 바로 state를 변경하지 못하고, mutations을 거쳐야 가능하다.**
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139020390-4f6c2c9a-947e-4391-a389-94ed654f011d.png" /></kbd>
   
-     action에서 mutations로 데이터를 넘길 때는 context 키워드를 사용한다.
+action에서 mutations로 데이터를 넘길 때는 context 키워드를 사용한다.
 ```js
 export const store = new Vuex.Store({
     state: {
