@@ -19,9 +19,14 @@ package.json에 dependencies가 입력됨
 dependencies : 애플리케이션 동작에 필요한 배포용 라이브러리(jquery, vue 등)
 devDependencides : 개발용 라이브러리(webpack 등)
 
+
+#### npm i
+package.json에 의존성 맺은 모듈들을 설치해줌
+
 ***
-#### Webpack
-webpack : 프런트엔드 프레임워크에서 많이 사용되는 모듈 번들러
+### Webpack
+webpack : 프런트엔드 프레임워크에서 많이 사용되는 모듈 번들러  (HTML, CSS, JS, image 등을 병합)
+          브라우저를 위한 사전 컴파일러
 [실습 url](https://joshua1988.github.io/webpack-guide/getting-started.html#%EC%9B%B9%ED%8C%A9-%EB%A7%9B%EB%B3%B4%EA%B8%B0-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)
 ```npm i webpack webpack-cli -D```
 
@@ -38,12 +43,21 @@ npm run build를 실행하면 "build" : 에 있는 것들이 실행된다고 보
 var path = require('path');
 
 module.exports = {
-  mode: 'none',
+  mode: 'none', // none으로 해야 main.js 파일을 해석할 수 있음
   entry: './src/index.js',
-  output: {
+  output: { // webpack으로 변환한 빌드 결과 파일
     filename: 'main.js',
     path: path.resolve(__dirname, 'dist')
   }
 };
 ```
 
+#### webpack 장점
+request 수를 줄일 수 있음(개별 라이브러리마다 다 요청할 필요가 없기 때문)  
+브라우저 별로 http 요청 숫자가 제한되어 있음(크롬: 6개)  
+개발자도구 - Network에서 확인할 수 있음  
+gulp파일을 만들어서 돌리던 작업들을 자동으로 해줌
+
+#### sourcemap
+webpack.config.js에 ```devtool: 'sourec-map'``` 추가해주면  
+개발자 도구에서 source는 병합되기 전 원본 파일들로 구분되어 있음.
