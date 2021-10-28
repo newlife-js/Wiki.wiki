@@ -7,9 +7,11 @@
 비동기 호출 내부의 this는 객체 내에 있더라도 비동기 객체를 가리킨다.  
 단, 화살표 함수를 사용하면, 비동기 내부의 this도 객체의 인스턴스를 가리키게 된다.  
 
+***
 
 **※ Vuex에서는 action에서 바로 state를 변경하지 못하고, mutations을 거쳐야 가능하다.**
 <kbd><img src="https://user-images.githubusercontent.com/86472107/139020390-4f6c2c9a-947e-4391-a389-94ed654f011d.png" /></kbd>
+  
      action에서 mutations로 데이터를 넘길 때는 context 키워드를 사용한다.
 ```js
 export const store = new Vuex.Store({
