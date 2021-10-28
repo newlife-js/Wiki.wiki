@@ -16,7 +16,7 @@ node_modules 폴더 안에 설치됨
 package.json에 dependencies가 입력됨  
 --save-dev(-D) -> package.json에 devDependencies로 입력됨
 
-dependencies : 애플리케이션 동작에 필요한 배포용 라이브러리(jquery, vue 등)
+dependencies : 애플리케이션 동작에 필요한 배포용 라이브러리(jquery, vue 등)  
 devDependencides : 개발용 라이브러리(webpack 등)
 
 
@@ -73,9 +73,11 @@ webpack.config.js에 ```devtool: 'sourec-map'``` 추가해주면
 #### 2. output
 빌드된 결과물의 파일 경로
 
-#### 3. loader(module)
+#### 3. loaders(module)
+[https://webpack.js.org/loaders/](https://webpack.js.org/loaders/)
 js가 아닌 웹 자원들을 변환할 수 있도록 도와주는 속성  
 import한 웹 자원을 빌드 파일에 넣어줌  
+use: loader의 순서는 오른쪽부터.. 순서가 바뀌면 build가 안됨
 예) style-loader, css-loader
 ```js
 module: {
@@ -83,7 +85,44 @@ module: {
     {
       test: /\.css$/,
       use: ['style-loader', 'css-loader']
+      // style-loader : css style을 <head> 안에 inline으로 삽입
+      // css-loader : css파일을 import할 수 있도록 함
     }
   ]
 }
 ```
+
+#### 4. plugins
+[https://webpack.js.org/plugins/](https://webpack.js.org/plugins/)
+웹팩의 기본적인 동작에 추가적인 기능을 제공  
+빌드 결과물의 형태를 바꾸는 역할
+```js
+var path = require('path');
+var MiniCssExtractPlugin = require("mini-css-extract-plugin");
+
+module.exports = {
+  mode: 'none',
+  entry: './index.js',
+  output: {
+    filename: 'bundle.js',
+    path: path.resolve(__dirname, 'dist')
+  },
+  module: {
+    rules: [
+      {
+        test: /\.css$/,
+        use: [
+          { loader: MiniCssExtractPlugin.loader },
+          "css-loader"
+        ]
+      }
+    ]
+  },
+  plugins: [
+    new MiniCssExtractPlugin() // css를 통합된 .css파일로 extract함(main.css)
+  ],
+}
+```
+
+
+
