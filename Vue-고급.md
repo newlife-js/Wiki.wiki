@@ -33,3 +33,16 @@ export const store = new Vuex.Store({
 })
 
 ```
+
+### 동적 라우트 매칭
+<router-link> 태그 사용
+```js
+@router
+{
+   path: '/user/:id',
+   component: UserView,
+}
+
+@NewsView.vue
+<router-link v-bind:to="`/user/${item.user}`">{{ item.user }}</router-link>
+```
