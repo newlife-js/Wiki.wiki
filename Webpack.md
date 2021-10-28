@@ -124,5 +124,17 @@ module.exports = {
 }
 ```
 
+***
+### Webpack Dev Server
+코드 변경시마다 빌드 명령어를 실행하지 않아도, 저장만 하면 자동으로 빌드하고 새로고침 해줌  
+빌드 결과물은 파일이 아닌 메모리에 저장됨
+```js
+"scripts": {
+  "dev": "webpack serve",
+  "build": "webpack"
+}
+```
+```sh npm run dev```
+
 
 
