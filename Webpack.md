@@ -60,7 +60,7 @@ gulp파일을 만들어서 돌리던 작업들을 자동으로 해줌
 
 #### sourcemap
 webpack.config.js에 ```devtool: 'sourec-map'``` 추가해주면  
-개발자 도구에서 source는 병합되기 전 원본 파일들로 구분되어 있음.
+개발자 도구에서 source는 병합되기 전 원본 파일들로 구분되어 있는걸 볼 수 있음
 
 
 ***
