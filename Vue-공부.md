@@ -1,4 +1,4 @@
-인프런 Vue.js 강좌 수강
+인프런 Vue.js 강좌 수강  
 강사 : 장기효(캡틴판교)
 
 ## [Vue 기초](https://github.com/newlife-js/Wiki/wiki/Vue-%EA%B8%B0%EC%B4%88)
