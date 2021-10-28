@@ -73,7 +73,7 @@ webpack.config.js에 ```devtool: 'sourec-map'``` 추가해주면
 #### 2. output
 빌드된 결과물의 파일 경로
 
-#### 3. loaders(module)
+#### 3. loader(module)
 [https://webpack.js.org/loaders/](https://webpack.js.org/loaders/)  
 js가 아닌 웹 자원들을 변환할 수 있도록 도와주는 속성  
 import한 웹 자원을 빌드 파일에 넣어줌  
