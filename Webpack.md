@@ -2,7 +2,7 @@
 
 ### NPM
 NPM(Node Package Manager) : JS 언어를 위한 패키지 관리자  
-[Website](https://www.npmjs.com/)
+[https://www.npmjs.com/](https://www.npmjs.com/)
 
 #### * npm 장점
 library 간의 의존성, 버전 관리가 쉬움(package.json에서)
@@ -74,7 +74,7 @@ webpack.config.js에 ```devtool: 'sourec-map'``` 추가해주면
 빌드된 결과물의 파일 경로
 
 #### 3. loaders(module)
-[https://webpack.js.org/loaders/](https://webpack.js.org/loaders/)
+[https://webpack.js.org/loaders/](https://webpack.js.org/loaders/)  
 js가 아닌 웹 자원들을 변환할 수 있도록 도와주는 속성  
 import한 웹 자원을 빌드 파일에 넣어줌  
 use: loader의 순서는 오른쪽부터.. 순서가 바뀌면 build가 안됨
@@ -93,7 +93,7 @@ module: {
 ```
 
 #### 4. plugins
-[https://webpack.js.org/plugins/](https://webpack.js.org/plugins/)
+[https://webpack.js.org/plugins/](https://webpack.js.org/plugins/)  
 웹팩의 기본적인 동작에 추가적인 기능을 제공  
 빌드 결과물의 형태를 바꾸는 역할
 ```js
