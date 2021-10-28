@@ -43,7 +43,7 @@ npm run build를 실행하면 "build" : 에 있는 것들이 실행된다고 보
 var path = require('path');
 
 module.exports = {
-  mode: 'none', // none으로 해야 main.js 파일을 해석할 수 있음
+  mode: 'none', // none으로 해야 main.js 파일을 해석할 수 있음 -> 배포할땐 production으로
   entry: './src/index.js',
   output: { // webpack으로 변환한 빌드 결과 파일
     filename: 'main.js',
@@ -61,3 +61,29 @@ gulp파일을 만들어서 돌리던 작업들을 자동으로 해줌
 #### sourcemap
 webpack.config.js에 ```devtool: 'sourec-map'``` 추가해주면  
 개발자 도구에서 source는 병합되기 전 원본 파일들로 구분되어 있음.
+
+
+***
+### Webpack 주요 속성
+**entry, output, loader, plugin**
+
+#### 1. entry
+빌드하기 위해 필요한 최초 진입점
+
+#### 2. output
+빌드된 결과물의 파일 경로
+
+#### 3. loader(module)
+js가 아닌 웹 자원들을 변환할 수 있도록 도와주는 속성  
+import한 웹 자원을 빌드 파일에 넣어줌  
+예) style-loader, css-loader
+```js
+module: {
+  rules: [
+    {
+      test: /\.css$/,
+      use: ['style-loader', 'css-loader']
+    }
+  ]
+}
+```
