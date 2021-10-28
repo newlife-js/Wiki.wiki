@@ -26,7 +26,7 @@ package.json에 의존성 맺은 모듈들을 설치해줌
 ***
 ### Webpack
 webpack : 프런트엔드 프레임워크에서 많이 사용되는 모듈 번들러  (HTML, CSS, JS, image 등을 병합)
-          브라우저를 위한 사전 컴파일러
+          브라우저를 위한 사전 컴파일러  
 [실습 url](https://joshua1988.github.io/webpack-guide/getting-started.html#%EC%9B%B9%ED%8C%A9-%EB%A7%9B%EB%B3%B4%EA%B8%B0-%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC)
 ```npm i webpack webpack-cli -D```
 
