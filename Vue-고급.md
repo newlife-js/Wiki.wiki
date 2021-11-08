@@ -46,3 +46,8 @@ export const store = new Vuex.Store({
 @NewsView.vue
 <router-link v-bind:to="`/user/${item.user}`">{{ item.user }}</router-link>
 ```
+
+#### 변수 내의 html 태그를 인식하는 방법
+```js
+<div v-html="fetchedItem.content"/>
+```
