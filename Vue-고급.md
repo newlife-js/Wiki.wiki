@@ -46,6 +46,10 @@ export const store = new Vuex.Store({
 @NewsView.vue
 <router-link v-bind:to="`/user/${item.user}`">{{ item.user }}</router-link>
 ```
+:id에 들어가는 값들은
+this.$route.params.id와 같이 접근할 수 있음.
+:variable을 여러개 사용할 수도 있음.
+
 
 #### 변수 내의 html 태그를 인식하는 방법
 ```js
