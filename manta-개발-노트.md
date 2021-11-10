@@ -23,3 +23,7 @@ plugins: [new VueLoaderPlugin()]
 ```
 
 * ico -> png로 변경(favicon) 해야 함
+
+3) index.html에
+```html
+<script> src="./dist/bundle.js"></script> 추가
