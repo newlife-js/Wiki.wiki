@@ -38,6 +38,16 @@ npm i bootstrap @popperjs/core jquery -D
 npm i sass-loader@10 node-sass -D
 ```
 
+@webpack.config.js
+```
+{
+      test: /\.(sass|css|scss)$/,
+      use: [
+        'vue-style-loader', 'css-loader', 'sass-loader'
+      ]
+},
+```
+
 @App.vue
 ```
 // for css
