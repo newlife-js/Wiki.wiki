@@ -59,6 +59,14 @@ this.$route.params.id와 같이 접근할 수 있음.
 ### 이벤트 버스
 event emit을 받아서 뿌려주는 vue 객체
 
+@bus.js
+```js
+import Vue from 'vue';
+
+export default new Vue();
+```
+
+
 @App.vue
 ```js
 created() {
