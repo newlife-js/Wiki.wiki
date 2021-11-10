@@ -33,15 +33,20 @@ plugins: [new VueLoaderPlugin()]
 ### 3. bootstrap
 ```
 npm i bootstrap @popperjs/core jquery -D
-```
 
-@main.js
-```
-import 'bootstrap'
+// sass를 사용하기 위해서는
+npm i sass-loader@10 node-sass -D
 ```
 
 @App.vue
 ```
+// for css
 <style>
 @import'~bootstrap/dist/css/bootstrap.css'
 </style>
+// for sass
+<style lang="scss">
+$primary: #3782d8;
+@import'~bootstrap/scss/bootstrap';
+</style>
+```
