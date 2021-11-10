@@ -13,7 +13,8 @@ webpack dev server 사용하기로 함
 ``` npm i webpack webpack-cli webpack-dev-server vue-loader -D ```
 
 @webpack.config.js
-[예시 파일](https://github.com/joshua1988/LearnWebpack/blob/master/exercise/webpack.config.js) 참고
+[예시 파일](https://github.com/joshua1988/LearnWebpack/blob/master/exercise/webpack.config.js) 참고  
+위 참고 파일에서 사용하는 loader들은 설치해주자
  + vue-loader 설정 필요
 ```
 const VueLoaderPlugin = require('vue-loader/lib/plugin');
