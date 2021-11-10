@@ -28,7 +28,7 @@ plugins: [new VueLoaderPlugin()]
 3) index.html에
 ```html
 <script> src="./dist/bundle.js"></script> 추가
-
+```
 
 ### 3. bootstrap
 ```
