@@ -11,3 +11,5 @@ JavaScript 참고 자료
 * [Vue 공부](https://github.com/newlife-js/Wiki/wiki/Vue-%EA%B3%B5%EB%B6%80)
 
 * [Webpack](https://github.com/newlife-js/Wiki/wiki/Webpack)
+
+* [Manta 개발 노트](https://github.com/newlife-js/Wiki/wiki/manta-%EA%B0%9C%EB%B0%9C-%EB%85%B8%ED%8A%B8)
