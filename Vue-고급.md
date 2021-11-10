@@ -1,4 +1,4 @@
-### Hacker News 구현
+## Hacker News 구현
 [Hacker News](https://news.ycombinator.com/show)  
 [API](https://github.com/tastejs/hacker-news-pwas/blob/master/docs/api.md)  
 
@@ -54,4 +54,32 @@ this.$route.params.id와 같이 접근할 수 있음.
 #### 변수 내의 html 태그를 인식하는 방법
 ```js
 <div v-html="fetchedItem.content"/>
+```
+
+### 이벤트 버스
+event emit을 받아서 뿌려주는 vue 객체
+
+@App.vue
+```js
+created() {
+    bus.$on('start:spinner', this.startSpinner);
+    bus.$on('end:spinner', this.endSpinner);
+},
+beforeDestroy() {
+    bus.$off('start:spinner', this.startSpinner);
+    bus.$off('end:spinner', this.endSpinner);
+}
+```
+
+@NewsView.vue
+```js
+created() {
+    bus.$emit('start:spinner');
+    this.$store.dispatch('FETCH_NEWS')
+    .then(() => {
+      console.log('fetched');
+      bus.$emit('end:spinner');
+    })
+    .catch(error => console.log(error));
+}
 ```
