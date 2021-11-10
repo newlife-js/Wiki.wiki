@@ -19,6 +19,7 @@ webpack dev server 사용하기로 함
 
 ```
 const VueLoaderPlugin = require('vue-loader/lib/plugin');
+
 plugins: [new VueLoaderPlugin()]
 ```
 
