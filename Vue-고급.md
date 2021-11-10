@@ -91,3 +91,8 @@ created() {
     .catch(error => console.log(error));
 }
 ```
+
+### HOC(High Order Component)
+컴포넌트 로직을 재사용하기 위한 기술
+
+
