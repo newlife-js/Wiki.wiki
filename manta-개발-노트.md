@@ -21,7 +21,8 @@ const VueLoaderPlugin = require('vue-loader/lib/plugin');
 plugins: [new VueLoaderPlugin()]
 ```
 
-* ico -> png로 변경(favicon) 해야 함
+* ico -> png로 변경(favicon) 해야 함  
+* mode: none이면 process is not defined 에러 뜸.. -> development로 해주자
 
 @index.html
 ```html
