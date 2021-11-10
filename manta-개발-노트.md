@@ -14,3 +14,12 @@ webpack dev server 사용하기로 함
 ``` npm i webpack webpack-cli webpack-dev-server vue-loader -D ```
 
 2) webpack.config.js
+[예시 파일](https://github.com/joshua1988/LearnWebpack/blob/master/exercise/webpack.config.js) 참고
+ + vue-loader 설정 필요
+
+```
+const VueLoaderPlugin = require('vue-loader/lib/plugin');
+plugins: [new VueLoaderPlugin()]
+```
+
+* ico -> png로 변경(favicon) 해야 함
