@@ -44,6 +44,7 @@ npm i sass-loader@10 node-sass -D
 <style>
 @import'~bootstrap/dist/css/bootstrap.css'
 </style>
+
 // for sass
 <style lang="scss">
 $primary: #3782d8;
