@@ -7,6 +7,7 @@
   * [JavaScript](https://github.com/newlife-js/Wiki/wiki/JavaScript)
     * [Vue 공부](https://github.com/newlife-js/Wiki/wiki/Vue-%EA%B3%B5%EB%B6%80)
     * [Manta 개발노트](https://github.com/newlife-js/Wiki/wiki/manta-%EA%B0%9C%EB%B0%9C-%EB%85%B8%ED%8A%B8)
+  * [DB](https://github.com/newlife-js/Wiki/wiki/DB)
   * [교육](https://github.com/newlife-js/Wiki/wiki/%EA%B5%90%EC%9C%A1)
     * [Associate Architect](https://github.com/newlife-js/Wiki/wiki/Associate-Architect)
   * [기타](https://github.com/newlife-js/Wiki/wiki/%EA%B8%B0%ED%83%80)
