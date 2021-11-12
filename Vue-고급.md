@@ -92,7 +92,7 @@ created() {
 }
 ```
 
-※ Webpack에서는 왜인지 모르겠지만 동작이 안됨.
+#### ※ Webpack에서는 왜인지 모르겠지만 동작이 안됨.
 [참고자료](https://jsdev.kr/t/vue-js-event-bus/2926)
 @main.js
 ```js
@@ -105,6 +105,50 @@ bus대신에 this.$bus를 사용해야 한다...
 
 
 ### HOC(High Order Component)
-컴포넌트 로직을 재사용하기 위한 기술
+컴포넌트 로직을 재사용하기 위한 기술  
+
+router에 넘겨주는 component를 render에서 return하는 함수를 구현
+
+@views/CreateListView.js
+```js
+import ListView from './ListView.vue';
+
+export default function createListView(name) {
+  return {
+    name: name,
+    created() {
+      this.$bus.$emit('start:spinner');
+      this.$store.dispatch('FETCH_LIST', this.$route.name)
+      .then(() => {
+        console.log('fetched');
+        this.$bus.$emit('end:spinner');
+      })
+      .catch(error => console.log(error));
+    },
+    render(createElement) {
+      return createElement(ListView);
+    }
+  }
+}
+```
+
+@routes/index.js
+```js
+{
+            path: '/news',
+            name: 'news',
+            component: createListView('NewsView'),
+},
+{
+            path: '/ask',
+            name: 'ask',
+            component: createListView('AskView'),
+},
+{
+            path: '/jobs',
+            name: 'jobs',
+            component: createListView('JobsView'),
+},
+```
 
 
