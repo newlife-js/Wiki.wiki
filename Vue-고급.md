@@ -92,6 +92,18 @@ created() {
 }
 ```
 
+※ Webpack에서는 왜인지 모르겠지만 동작이 안됨.
+[참고자료](https://jsdev.kr/t/vue-js-event-bus/2926)
+@main.js
+```js
+Vue.prototype.$bus = new Vue();
+```
+를 new Vue 위에 등록해주고, 
+
+bus대신에 this.$bus를 사용해야 한다...  
+왜일까...
+
+
 ### HOC(High Order Component)
 컴포넌트 로직을 재사용하기 위한 기술
 
