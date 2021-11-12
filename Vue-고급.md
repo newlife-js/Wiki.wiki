@@ -107,7 +107,7 @@ bus대신에 this.$bus를 사용해야 한다...
 ### HOC(High Order Component)
 컴포넌트 로직을 재사용하기 위한 기술  
 
-router에 넘겨주는 component를 render에서 return하는 함수를 구현
+router에 넘겨주는 component를 render해서 return하는 함수를 구현
 
 @views/CreateListView.js
 ```js
@@ -150,5 +150,3 @@ export default function createListView(name) {
             component: createListView('JobsView'),
 },
 ```
-
-
