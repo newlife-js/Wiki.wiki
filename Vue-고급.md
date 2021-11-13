@@ -92,7 +92,7 @@ created() {
 }
 ```
 
-#### ※ Webpack에서는 왜인지 모르겠지만 동작이 안됨.
+** ※ 왜인지 모르겠지만 WEBPACK 어쩌구 하면서 동작이 안됨. **  
 [참고자료](https://jsdev.kr/t/vue-js-event-bus/2926)
 @main.js
 ```js
@@ -102,6 +102,7 @@ Vue.prototype.$bus = new Vue();
 
 bus대신에 this.$bus를 사용해야 한다...  
 왜일까...
+
 
 
 ### HOC(High Order Component)
@@ -150,3 +151,23 @@ export default function createListView(name) {
             component: createListView('JobsView'),
 },
 ```
+
+**※ 단점: 컴포넌트의 깊이가 깊어지면서 통신이 불편해짐...**
+
+
+### Mixin
+여러 컴포넌트 간에 공통으로 사용하고 있는 로직, 기능들을 재사용하는 방법
+
+```js
+new Vue({
+  mixins: [someMixin]
+})
+```
+
+
+### 데이터 호출 시점
+1. 컴포넌트 라이프 사이클 훅 [vuejs API 문서](https://vuejs.org/v2/api/#created)
+ - created : 컴포넌트가 생성되자마자 호출되는 로직  
+
+2. 라우터 내비게이션 가드 [강의자료](https://joshua1988.github.io/web-development/vuejs/vue-router-navigation-guards/)
+ - 특정 URL로 접근하기 전의 동작을 정의하는 속성  
