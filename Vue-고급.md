@@ -93,6 +93,8 @@ created() {
 ```
 
 ** ※ 왜인지 모르겠지만 WEBPACK 어쩌구 하면서 동작이 안됨. **  
+```_utils_bus_js__WEBPACK_IMPORTED_MODULE_7___default.a.$emit is not a function  ```
+
 [참고자료](https://jsdev.kr/t/vue-js-event-bus/2926)
 @main.js
 ```js
@@ -171,3 +173,20 @@ new Vue({
 
 2. 라우터 내비게이션 가드 [강의자료](https://joshua1988.github.io/web-development/vuejs/vue-router-navigation-guards/)
  - 특정 URL로 접근하기 전의 동작을 정의하는 속성  
+
+to: 목표 url  
+from: 이전 url  
+next를 해줘야 routing 페이지로 넘어감  
+
+@routers/index.js
+```
+{
+      path: '/news',
+      name: 'news',
+      component: createListView('NewsView'),
+      beforeEnter: (to, from, next) => {
+
+          next();
+      }
+},
+```
