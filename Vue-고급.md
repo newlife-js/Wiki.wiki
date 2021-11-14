@@ -193,7 +193,9 @@ next를 해줘야 routing 페이지로 넘어감
 ```
 
 ### Async & Await
-기존의 비동기 처리 방식에 비해 직관적인 코딩 가능  
+기존의 비동기 처리 방식에 비해 직관적인 코딩 가능   
+promise의 .then().catch() 구문을 안 쓸 수 있음  
+예외처리는 try{ } catch {error} 로 대신함  
 ```js
 async fuction fetchData()({
   try{ 
@@ -203,5 +205,23 @@ async fuction fetchData()({
   }
 }
 ```
-promise의 .then().catch() 구문을 안 쓸 수 있음  
-예외처리는 try{ } catch {error} 로 대신함  
+
+### Plugin
+모든 컴포넌트에 공통으로 적용하고 싶은 기능을 포함시키는 것  
+컴포넌트마다 동일 library를 import할 필요가 없도록 함  
+
+@main.js
+```js
+Vue.use(플러그인);
+```
+
+@plugin.js
+```js
+import chart from 'chart.js';
+
+export default {
+  install(Vue){
+     Vue.prototype.$_Chart = Chart;
+  }
+}
+```
