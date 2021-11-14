@@ -1,6 +1,6 @@
 # 개발 노트
 
-### 개발 환경
+## 개발 환경
 VS Code  
 vue + firebase + webpack + bootstrap
 
@@ -61,3 +61,7 @@ $primary: #3782d8;
 @import'~bootstrap/scss/bootstrap';
 </style>
 ```
+
+
+## Git 등록
+[Github Manta](https://github.com/newlife-js/manta)
