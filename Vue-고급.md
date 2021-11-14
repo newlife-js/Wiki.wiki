@@ -206,6 +206,7 @@ async fuction fetchData()({
 }
 ```
 
+
 ### Plugin
 모든 컴포넌트에 공통으로 적용하고 싶은 기능을 포함시키는 것  
 컴포넌트마다 동일 library를 import할 필요가 없도록 함  
@@ -224,4 +225,53 @@ export default {
      Vue.prototype.$_Chart = Chart;
   }
 }
+```
+
+
+### Component Design Pattern
+#### 1. Common
+props와 $emit 사용
+
+#### 2. Slot
+화면별 component customize
+
+#### 3. Controlled
+상위 컴포넌트에서 props 대신 v-model로 데이터를 내려보냄  
+하위 컴포넌트에서는 props로 'value'를 내려받고, $emit으로 'input'을 올려보낸다.  
+
+#### 4. Renderless
+표현하지 않는 컴포넌트(데이터 제공만 하는..)  
+
+** ※ render function **
+```js
+render : function(createElement) { // createElement -> h : hyper script를 뜻함
+  return createElement(App);
+}
+```
+
+@fetchedData.vue
+```js
+render() {
+    // 하위 컴포넌트에서 상위컴포넌트로 올린다 $scopedSlots
+    // slot -> v-slot // $scopedSlots.default -> $slots.default
+    return this.$scopedSlots.default({
+      response: this.response,
+      loading: this.loading,
+    });
+},
+```
+@App.vue
+```js
+<fetch-data url="https://jsonplaceholder.typicode.com/users/1">
+  <!-- ... response, loading 을 가져올수 있다-->
+  <div v-slot="{response, loading}">
+    <div v-if="!loading">
+      <p>{{response.name}}</p>
+      <p>{{response.email}}</p>
+    </div>
+    <div v-if="loading">
+      loading...
+    </div>
+  </div>
+</fetch-data>
 ```
