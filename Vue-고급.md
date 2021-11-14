@@ -191,3 +191,17 @@ next를 해줘야 routing 페이지로 넘어감
       }
 },
 ```
+
+### Async & Await
+기존의 비동기 처리 방식에 비해 직관적인 코딩 가능  
+```js
+async fuction fetchData()({
+  try{ 
+    var user = await getUserList(); // promise를 return하는 함수에만 await 사용할 수 있음.
+  } catch (error) {
+    console.log(error); 
+  }
+}
+```
+promise의 .then().catch() 구문을 안 쓸 수 있음  
+예외처리는 try{ } catch {error} 로 대신함  
