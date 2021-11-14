@@ -63,7 +63,7 @@ event emit을 받아서 뿌려주는 vue 객체
 ```js
 import Vue from 'vue';
 
-export default new Vue();
+export const bus = new Vue();
 ```
 
 
@@ -95,16 +95,17 @@ created() {
 ** ※ 왜인지 모르겠지만 WEBPACK 어쩌구 하면서 동작이 안됨. **  
 ```_utils_bus_js__WEBPACK_IMPORTED_MODULE_7___default.a.$emit is not a function  ```
 
-[참고자료](https://jsdev.kr/t/vue-js-event-bus/2926)
+[참고자료](https://jsdev.kr/t/vue-js-event-bus/2926)  
 @main.js
 ```js
 Vue.prototype.$bus = new Vue();
 ```
 를 new Vue 위에 등록해주고, 
-
 bus대신에 this.$bus를 사용해야 한다...  
 왜일까...
 
+router 객체에서는 this.$bus가 안되어서... 다른 방법을 시도해보니,  
+bus 객체를 const로 바꿔주면 또 되네
 
 
 ### HOC(High Order Component)
