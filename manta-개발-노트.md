@@ -61,7 +61,7 @@ $primary: #3782d8;
 @import'~bootstrap/scss/bootstrap';
 </style>
 ```
-
+***
 
 ## Git 등록
 [Github Manta](https://github.com/newlife-js/manta)
