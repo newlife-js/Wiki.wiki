@@ -8,3 +8,14 @@
 파일에 VUE_로 시작하는 설정들을 작성하면 됨
 .env.development와 .env에 공통되는 환경변수가 존재한다면, env.development의 변수가 우선 적용됨  
 .env.development(production)에 없는 변수가 .env에 존재한다면 그 변수 적용됨  
+
+#### 코드 스플리팅
+웹 사이트 로드시에 모든 컴포넌트를 로드하면 웹 사이트 로딩속도가 느리다.  
+이를 해결하기 위해 사용할 때 로드하도록 하는 코드 스플리팅 사용
+@router/index.js
+```js
+{
+  path: 'login',
+  component: () =? import('@/view/LoginPage.vue'),
+}
+```
