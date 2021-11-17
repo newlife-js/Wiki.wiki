@@ -1,11 +1,15 @@
 # 개발 노트
 
+
 <details>
- <summary>Summary Goes Here</summary>
- ...this is hidden, collapsable content...
+ <summary>## [개발 항목]()</summary>
+1. 
+2. 
+3.
+4. 
 </details>
 
-## [개발 항목]()
+
 
 ## 환경 세팅
 
