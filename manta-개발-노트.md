@@ -1,5 +1,5 @@
-## <details>
- <summary>개발 항목</summary>
+<details>
+ <summary>**# 개발 항목**</summary>
 1. 
 2. 
 3.
