@@ -1,8 +1,5 @@
-# 개발 노트
-
-
 <details>
- <summary>## [개발 항목]()</summary>
+ <summary><h2>개발 항목</h2></summary>
 1. 
 2. 
 3.
