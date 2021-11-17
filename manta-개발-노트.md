@@ -65,3 +65,17 @@ $primary: #3782d8;
 
 ## Git 등록
 [Github Manta](https://github.com/newlife-js/manta)
+
+
+#### 절대경로 @ 설정
+강의의 jsconfig.json 파일 수정 방법을 시도해보았지만 실패...
+webpack.config.js 파일의 resolve 속성에 추가하니 성공
+```js
+resolve: {
+    alias: {
+      'vue$': 'vue/dist/vue.esm.js',
+      '@': path.join(__dirname, './src/')  <--- 여기
+    },
+    extensions: ['*', '.js', '.vue', '.json', '.scss']
+},
+```
