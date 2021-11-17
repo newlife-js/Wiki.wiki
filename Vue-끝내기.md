@@ -16,6 +16,6 @@
 ```js
 {
   path: 'login',
-  component: () =? import('@/view/LoginPage.vue'),
+  component: () => import('@/view/LoginPage.vue'),
 }
 ```
