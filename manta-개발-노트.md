@@ -3,10 +3,14 @@
   <h2>개발 항목</h2>
  </summary>
 
-1. 
-2. 
-3.
-4. 
+### 1. Auth
+ 1) login
+ 2) register
+ 3) update profile(displayName, photoURL)
+
+### 2. 
+### 3.
+### 4. 
 </details>
 
 
