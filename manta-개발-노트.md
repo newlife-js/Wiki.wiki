@@ -1,13 +1,17 @@
 # 개발 노트
 
-## 개발 환경
+## [개발 항목]()
+
+## 환경 세팅
+
+### 개발 환경
 VS Code  
 vue + firebase + webpack + bootstrap
 
-### 1. vue
+#### 1. vue
 ``` vue create manta-test ```
 
-### 2. webpack
+#### 2. webpack
 webpack dev server 사용하기로 함  
 
 ``` npm i webpack webpack-cli webpack-dev-server vue-loader -D ```
@@ -30,7 +34,7 @@ plugins: [new VueLoaderPlugin()]
 <script> src="./dist/bundle.js"></script> 
 ```
 
-### 3. bootstrap
+#### 3. bootstrap
 ```
 npm i bootstrap @popperjs/core jquery -D
 
@@ -63,7 +67,7 @@ $primary: #3782d8;
 ```
 ***
 
-## Git 등록
+### Git 등록
 [Github Manta](https://github.com/newlife-js/manta)
 
 
