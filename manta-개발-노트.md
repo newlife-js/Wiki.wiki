@@ -10,7 +10,7 @@
    - photoURL이 null일 때는 update 안됨.
    - 삭제 버튼 만들어야 할 듯
    - 기본 photo 추가
-   - photoname 변경해야 할듯(user마다 같은 이름을 쓰면 안될듯)
+   - photoname 변경(uid)
 ### 2. 
 ### 3.
 ### 4. 
