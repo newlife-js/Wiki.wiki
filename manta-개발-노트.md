@@ -1,5 +1,5 @@
 <details>
- <summary><h2>개발 항목</h2></summary>
+ <h2><summary>개발 항목</summary></h2>
 1. 
 2. 
 3.
