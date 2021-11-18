@@ -22,3 +22,13 @@
 
 #### axios.interceptors
 request나 response 전에 로직 수행하도록 하는 기능
+
+#### cookie
+새로고침 후에도 로그인 인증 값을 보존하기 위해서는 cookie에 저장해서 꺼내쓸 수 있도록 해야 함.
+```js
+document.cookie = // set
+return document.cookie // get
+```
+
+#### icon
+[](ionic.io//ionicons)
