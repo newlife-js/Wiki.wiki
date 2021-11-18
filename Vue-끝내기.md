@@ -31,4 +31,4 @@ return document.cookie // get
 ```
 
 #### icon
-[ionic.io/ionicons](ionic.io/ionicons)
+[ionic.io/ionicons](https://ionic.io/ionicons)
