@@ -19,3 +19,6 @@
   component: () => import('@/view/LoginPage.vue'),
 }
 ```
+
+#### axios.interceptors
+request나 response 전에 로직 수행하도록 하는 기능
