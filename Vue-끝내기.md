@@ -50,3 +50,7 @@ new Vue 전에
 ```js
 vue.filter('필터함수', 함수)
 ```
+
+#### router meta 속성
+router 페이지의 속성들을 적용하기 위해서
+meta라는 object에 속성들을 정의할 수 있다.
