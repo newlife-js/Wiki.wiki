@@ -11,6 +11,7 @@
 
 #### 코드 스플리팅
 웹 사이트 로드시에 모든 컴포넌트를 로드하면 웹 사이트 로딩속도가 느리다.  
+
 이를 해결하기 위해 사용할 때 로드하도록 하는 코드 스플리팅 사용
 @router/index.js
 ```js
@@ -32,3 +33,20 @@ return document.cookie // get
 
 #### icon
 [ionic.io/ionicons](https://ionic.io/ionicons)
+
+#### filter
+데이터 포맷팅을 위해서 filter를 사용(ex: 날짜 형식)  
+```js
+{{ 변수 | 필터함수 }}
+
+filters: {
+  필터함수 : function(value) {
+  }
+```
+
+전역으로 사용하기 위해서는
+@main.js
+new Vue 전에
+```js
+vue.filter('필터함수', 함수)
+```
