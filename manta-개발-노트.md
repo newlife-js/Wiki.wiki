@@ -108,3 +108,8 @@ resolve: {
 
 #### bootstrap form-inline
 v5부터 form-inline 대신 row col class사용
+
+#### firebase 배포
+```firebase deploy --only hosting```
+dist 폴더가 public 폴더 안에 있어야 하네...  
+왜인지는 아직 잘 모르겠음...  
