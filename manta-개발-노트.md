@@ -115,5 +115,5 @@ dist 폴더가 public 폴더 안에 있어야 하네...
 왜인지는 아직 잘 모르겠음...  
 
 #### date picker
-[https://vcalendar.io/?ref=madewithvuejs.com](https://vcalendar.io/?ref=madewithvuejs.com)
+[https://vcalendar.io/?ref=madewithvuejs.com](https://vcalendar.io/?ref=madewithvuejs.com)  
 ```npm i v-calendar```
