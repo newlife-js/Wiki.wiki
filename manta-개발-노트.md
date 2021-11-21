@@ -12,7 +12,7 @@
     - 기본 photo 추가
     - photoname 변경(uid)
 ### 2. LogBook
- 1) post 
+ 1) register
 ### 3.
 ### 4. 
 </details>
