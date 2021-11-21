@@ -13,6 +13,8 @@
     - photoname 변경(uid)
 ### 2. LogBook
  1) register
+    - 틀 구성
+    - multiple 사진 업로드 및 preview
 ### 3.
 ### 4. 
 </details>
