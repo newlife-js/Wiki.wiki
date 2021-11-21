@@ -117,3 +117,12 @@ dist 폴더가 public 폴더 안에 있어야 하네...
 #### date picker
 [https://vcalendar.io/?ref=madewithvuejs.com](https://vcalendar.io/?ref=madewithvuejs.com)  
 ```npm i v-calendar```
+
+@main.js
+```js
+import VCalendar from 'v-calendar';
+
+Vue.use(VCalendar, {
+  componentPrefix: 'vc',  // Use <vc-calendar /> instead of <v-calendar />
+});
+```
