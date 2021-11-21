@@ -16,19 +16,16 @@ const collectionRef = collection(db, "collection경로");
 collection경로는 홀수개로 이루어져야 함.
 
 
-### 3. setDoc
+### 3. doc 추가 및 수정
+```js
+addDoc(collectionRef, data)
+```
 ```js
 setDoc(docRef, data, {merge:true});
 ```
 
 
-### 4. addDoc
-```js
-addDoc(collectionRef, data)
-```
-
-
-### 5. getDoc
+### 4. doc 읽기
 ```js
 const snapShot = await getDoc(docRef);
 if(snapshot.exists()){
@@ -36,12 +33,26 @@ if(snapshot.exists()){
 }
 ```
 
+#### 쿼리
+```js
+query = query(
+  collection(db, "collection경로"),
+  where('필드명', '==', 'value'),
+  limit(10)
+);
+const querySnapshot = await getDocs(query);
+querySnapshot.forEach((snap) => {
+  console.log(JSON.stringify(snap.data());
+}
+```
 
 ### onSnapshot : document 변경 감지
 ```js
-onSnapshot(docRef, snapshot) =? {
+unsubscribeSnapshot = onSnapshot(docRef, snapshot) => {
   if(snapshot.exists()){
     console.log(JSON.stringify(snapShot.data()));
   }
 }
 ```
+onSnapshot의 리턴값은 함수로, unsubscribe하는 데 쓰임  
+```unsubscribeSnapshot();```
