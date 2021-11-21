@@ -11,7 +11,8 @@
    - 삭제 버튼 만들어야 할 듯
    - 기본 photo 추가
    - photoname 변경(uid)
-### 2. 
+### 2. LogBook
+ 1) post 
 ### 3.
 ### 4. 
 </details>
@@ -99,3 +100,9 @@ resolve: {
     extensions: ['*', '.js', '.vue', '.json', '.scss']
 },
 ```
+
+#### bootstrap sizing
+<kbd><img src="https://user-images.githubusercontent.com/86472107/142747068-17d6d7b9-5563-44f8-9a79-d7dd7e3c4b81.png"/></kbd>
+
+#### bootstrap form-inline
+v5부터 form-inline 대신 row col class사용
