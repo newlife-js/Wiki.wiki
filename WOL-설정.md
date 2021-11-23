@@ -6,6 +6,8 @@
 netplan에서 wakeonlan: true 설정과  
 wakeonlan을 g로 만들어주기 위한 서비스를 등록해야 한다.  
 
+지금은 이게 제일 잘 맞는 버전인듯 [참고](https://linuxtut.com/en/a01adbf17d846beb4605/)  
+
 IPTIME 관리자 - 보안기능 - 공유기 접속/보안관리에서 원격관리포트를 설정해준 후  
 특수기능 - WOL기능에서 홈서버를 등록하면 된다.  
 
