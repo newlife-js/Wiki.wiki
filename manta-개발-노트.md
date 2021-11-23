@@ -17,6 +17,9 @@
     - multiple 사진 업로드 및 preview
 ### 3.
 ### 4. 
+### 기타
+   - spinner 추가
+   - vuex 적용
 </details>
 
 
@@ -126,3 +129,10 @@ Vue.use(VCalendar, {
   componentPrefix: 'vc',  // Use <vc-calendar /> instead of <v-calendar />
 });
 ```
+
+#### spinner
+[참고](https://www.npmjs.com/package/vue-spinner)
+
+
+#### Vuex 주의사항
+state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
