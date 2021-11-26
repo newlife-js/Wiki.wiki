@@ -117,6 +117,7 @@ resolve: {
 },
 ```
 </details>
+
 <details>
  <summary>
   <h3>2. vue</h3>
@@ -126,9 +127,14 @@ resolve: {
 ### 1) vuex
 state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
 
-***
+</details>
 
-## 3. UI
+<details>
+ <summary>
+  <h3>3. UI</h3>
+ </summary>
+
+
 ### 1) bootstrap
 #### bootstrap sizing
 <kbd><img src="https://user-images.githubusercontent.com/86472107/142747068-17d6d7b9-5563-44f8-9a79-d7dd7e3c4b81.png"/></kbd>
@@ -155,7 +161,6 @@ Vue.use(VCalendar, {
 
 </details>
 
-</details>
 <details>
  <summary>
   <h3>4. firebase</h3>
