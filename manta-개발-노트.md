@@ -14,8 +14,6 @@
  1) register
     - ~~틀 구성~~  
     - ~~multiple 사진 업로드 및 preview~~  
-### 3.
-### 4. 
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
