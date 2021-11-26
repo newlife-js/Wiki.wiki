@@ -9,7 +9,7 @@
     - ~~photoname 변경(uid)~~ 
  4) refactoring
     - ~~userVue 따로 빼서 user 정보 관리하기~~  
-    - vuex user 따로 빼기
+    - ~~vuex user 따로 빼기~~
 ### 2. LogBook
  1) register
     - ~~틀 구성~~  
