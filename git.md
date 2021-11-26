@@ -74,6 +74,13 @@ git commit --amend -m "메시지, Change-Id: <change id>"
 // 기존 커밋을 push하기 전에 수정한 내용 함께 commit
 // amend를 하지 않으면 여러 개의 commit이 올라가게 된다.
 ```
+
+#### * reset : HEAD를 다른 commit으로 이동
+```
+git reset --soft // working directory, staging area 유지
+git reset --mixed // working directory 유지, staging area reset
+git reset --hard // working directory, staging area reset
+```
 ***
 
 ### 7. push
@@ -89,4 +96,16 @@ remote branch의 initial revision은 parent commit의 id
 ***
 
 ### 8. fetch & pull
-remote repository의 변경 
+remote repository의 변경 사항 가져오기  
+
+#### 8.1 fetch
+가져오기만 함 
+```
+git fetch | <repository 이름>
+```
+
+#### 8.2 pull
+가져와서 현재 HEAD에 merge 
+```
+git pull | <repository 이름> <local branch 이름>:<remote branch 이름>
+```
