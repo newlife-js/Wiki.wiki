@@ -136,3 +136,7 @@ Vue.use(VCalendar, {
 
 #### Vuex 주의사항
 state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
+
+
+#### firebase 
+
