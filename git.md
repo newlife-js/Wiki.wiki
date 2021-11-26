@@ -1,6 +1,8 @@
 ## Git 공부
 [참고](https://m.blog.naver.com/PostView.naver?blogId=codeitofficial&logNo=221946628621&proxyReferer=https:%2F%2Fm.search.naver.com%2Fsearch.naver%3Fsm%3Dmtb_hty.top%26where%3Dm%26oquery%3D%25EC%25BD%2594%25EB%2593%259C%25EC%259E%2587%2Bgit%2Bpush%2B-u%2Borigin%2Bmaster%26tqi%3Dhjtvlwprv2hsstJ3DOZssssst4G-443840%26query%3D%25EC%25BD%2594%25EB%2593%259C%25EC%259E%2587%2Bgit%2Bpush%2Borigin%2Bmaster)
 
+***
+
 ### 1. init
 ```
 git init
@@ -8,6 +10,7 @@ git init
 git config user.name ' '
 git config user.email ' '
 ```
+***
 
 ### 2-1. clone
 ``` git clone <리포지터리 url> <디렉터리>```
@@ -16,6 +19,7 @@ git config user.email ' '
 ``` git remote add <리포지터리 이름>(내가 원하는 대로, 기본은 origin) <리포지터리 url>```  
 ``` git push -u <리포지터리 이름> <branch 이름> ```  
 -u(--set-upstream) : remote repository에 branch를 생성하고 local branch가 remote branch를 tracking하도록 설정
+***
 
 ### 3. branch
 ```
@@ -23,6 +27,7 @@ git branch <branch 이름> // branch 생성
 git switch <branch 이름> // branch 이동
 git branch -d <branch 이름> // branch 삭제
 ```
+***
 
 ### 4. checkout
 checkout은 HEAD를 이동하는 역할  
@@ -47,6 +52,7 @@ git checkout -b <새로운 branch 이름> // 지금 HEAD에 새로운 branch만�
 git checkout -f -B <branch 이름> <원하는 branch 이름(remote도 가능)>
 // 기존에 존재하는 branch를 원하는 branch로 이동
 ```
+***
 
 ### 5. stage
 working space(directory)의 변경 사항을 staging Area(index)에 올리기  
@@ -57,6 +63,7 @@ git add . // 수정사항 있는 모든 파일 올리기
 git restore <파일명> // 수정 사항 되돌리기
 git reset <파일명> // stage된 파일 다시 내리기
 ```
+***
 
 ### 6. commit
 staing area에 있는 변경사항을 local repository에 올리기  
@@ -67,6 +74,7 @@ git commit --amend -m "메시지, Change-Id: <change id>"
 // 기존 커밋을 push하기 전에 수정한 내용 함께 commit
 // amend를 하지 않으면 여러 개의 commit이 올라가게 된다.
 ```
+***
 
 ### 7. push
 local repository를 remote repository로 올리기  
@@ -78,4 +86,7 @@ git push <repository 이름> <local branch 이름>:refs/for/<remote branch 이�
 
 #### * gerrit에 해당 remote branch가 생성되어 있어야 함
 remote branch의 initial revision은 parent commit의 id
+***
 
+### 8. fetch & pull
+remote repository의 변경 
