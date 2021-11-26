@@ -21,3 +21,6 @@ Vue.use(VCalendar, {
 
 #### spinner
 [참고](https://www.npmjs.com/package/vue-spinner)
+
+#### modal
+[참고](https://euvl.github.io/vue-js-modal/Intro.html#dialogs)
