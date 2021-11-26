@@ -1,4 +1,4 @@
-# Git 공부
+## Git 공부
 [참고](https://m.blog.naver.com/PostView.naver?blogId=codeitofficial&logNo=221946628621&proxyReferer=https:%2F%2Fm.search.naver.com%2Fsearch.naver%3Fsm%3Dmtb_hty.top%26where%3Dm%26oquery%3D%25EC%25BD%2594%25EB%2593%259C%25EC%259E%2587%2Bgit%2Bpush%2B-u%2Borigin%2Bmaster%26tqi%3Dhjtvlwprv2hsstJ3DOZssssst4G-443840%26query%3D%25EC%25BD%2594%25EB%2593%259C%25EC%259E%2587%2Bgit%2Bpush%2Borigin%2Bmaster)
 
 ### 1. init
@@ -35,12 +35,38 @@ HEAD만 해당 commit으로 이동(detached HEAD상태가 됨)
 git checkout <commit id>
 
 git checkout -b <새로운 branch 이름> <commit id> // 새로운 branch도 만들어줌
-git checkout -Bg <새로운 branch 이름> <commit id>
+git checkout -B <branch 이름> <commit id> // 이미 존재하는 branch를 해당 commit으로 reset(변경사항 있으면 -f로 강제할 수 있음)
 ``` 
 
 #### 4.2 branch로 checkout
 HEAD가 해당 branch가 있는 commit으로 이동
 ```
 git checkout <branch 이름>
+git checkout -b <새로운 branch 이름> // 지금 HEAD에 새로운 branch만들어서 attachg
+
+git checkout -f -B <branch 이름> <원하는 branch 이름(remote도 가능)>
+// 기존에 존재하는 branch를 원하는 branch로 이동
 ```
 
+### 5. stage
+working space(directory)의 변경 사항을 staging Area(index)에 올리기  
+```
+git add <파일명>
+git add . // 수정사항 있는 모든 파일 올리기
+
+git restore <파일명> // 수정 사항 되돌리기
+git reset <파일명> // stage된 파일 다시 내리기
+```
+
+### 6. commit
+staing area에 있는 변경사항을 local repository에 올리기  
+```
+git commit -m "메시지"
+
+git commit --amend -m "메시지, Change-Id: <change id>"
+// 기존 커밋을 push하기 전에 수정한 내용 함께 commit
+// amend를 하지 않으면 여러 개의 commit이 올라가게 된다.
+```
+
+### 7. push
+local repository를 remote repository로ㅔㅕ
