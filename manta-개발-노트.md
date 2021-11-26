@@ -9,7 +9,10 @@
     - ~~register 시에 기본 photo로 업데이트하도록~~  
  3) update profile(displayName, photoURL)
     - 삭제 버튼 만들기
-    - ~~photoname 변경(uid)~~  
+    - ~~photoname 변경(uid)~~ 
+ 4) refactoring
+    - ~~userVue 따로 빼서 user 정보 관리하기~~  
+    - vuex user 따로 빼기
 ### 2. LogBook
  1) register
     - ~~틀 구성~~  
