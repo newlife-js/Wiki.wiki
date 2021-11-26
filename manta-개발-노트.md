@@ -23,7 +23,7 @@
 
 
 ## 세부 사항 및 참고
-###[1. 환경 세팅]()
+###[1. 환경 세팅](https://github.com/newlife-js/Wiki/wiki/Manta-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 ###[2. vue]()
 ###[3. UI]()
 ###[4. firebase]()
@@ -37,8 +37,7 @@
  </summary>
 
 
-### 1) vuex
-state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
+
 
 </details>
 
