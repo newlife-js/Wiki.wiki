@@ -4,13 +4,13 @@
  </summary>
 
 ### 1. Auth
- ~~1) login~~
- 2) register
+ 1) login  
+ 2) register    
+    - ~~register 시에 기본 photo로 업데이트하도록~~  
  3) update profile(displayName, photoURL)
     - photoURL이 null일 때는 update 안됨.
     - 삭제 버튼 만들어야 할 듯
-    - 기본 photo 추가
-    - photoname 변경(uid)
+    - ~~photoname 변경(uid)~~  
 ### 2. LogBook
  1) register
     - 틀 구성
