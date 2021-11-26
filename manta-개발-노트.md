@@ -25,10 +25,11 @@
    - ~~git 등록~~  
 </details>
 
-
-
-## 환경 세팅
-
+<details>
+ <summary>
+  <h2>세부 사항 및 참고</h2>
+ </summary>
+## 1. 환경 세팅
 ### 개발 환경
 VS Code  
 vue + firebase + webpack + bootstrap
@@ -109,17 +110,23 @@ resolve: {
 },
 ```
 
+***
+
+## 2. vue
+### 1) vuex
+state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
+
+***
+
+## 3. UI
+### 1) bootstrap
 #### bootstrap sizing
 <kbd><img src="https://user-images.githubusercontent.com/86472107/142747068-17d6d7b9-5563-44f8-9a79-d7dd7e3c4b81.png"/></kbd>
 
 #### bootstrap form-inline
 v5부터 form-inline 대신 row col class사용
 
-#### firebase 배포
-```firebase deploy --only hosting```
-dist 폴더가 public 폴더 안에 있어야 하네...  
-왜인지는 아직 잘 모르겠음...  
-
+### 2) component
 #### date picker
 [https://vcalendar.io/?ref=madewithvuejs.com](https://vcalendar.io/?ref=madewithvuejs.com)  
 ```npm i v-calendar```
@@ -137,12 +144,33 @@ Vue.use(VCalendar, {
 [참고](https://www.npmjs.com/package/vue-spinner)
 
 
-#### Vuex 주의사항
-state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
 
+***
 
-#### firebase 주의사항
+## 4. firebase
+#### firebase 배포
+```firebase deploy --only hosting```
+dist 폴더가 public 폴더 안에 있어야 하네...  
+왜인지는 아직 잘 모르겠음...  
+
 photoURL이 null일 때는 update 안됨  
+
 updateProfile 후에는 onAuthChanged 작동 안함(signin, signout에만 작동하는 듯)  
-user를 state에 그냥 넣으면 vuex mutations 에러 남... -> user.toJSON() 해서 넣어줘야 함.
+
+user를 state에 그냥 넣으면 vuex mutations 에러 남... -> user.toJSON() 해서 넣어줘야 함.  
+
+***
+<details>
+
+
+
+
+
+
+
+
+
+
+
+
 
