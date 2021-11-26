@@ -4,7 +4,7 @@
  </summary>
 
 ### 1. Auth
- 1) login
+ ~~1) login~~
  2) register
  3) update profile(displayName, photoURL)
     - photoURL이 null일 때는 update 안됨.
