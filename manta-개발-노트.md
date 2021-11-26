@@ -25,38 +25,8 @@
 ## 세부 사항 및 참고
 ###[1. 환경 세팅](https://github.com/newlife-js/Wiki/wiki/Manta-%EA%B0%9C%EB%B0%9C-%ED%99%98%EA%B2%BD)
 ###[2. vue](https://github.com/newlife-js/Wiki/wiki/Manta-Vue)
-###[3. UI]()
+###[3. UI](https://github.com/newlife-js/Wiki/wiki/Manta-UI)
 ###[4. firebase]()
-
-
-
-</details>
-
-<details>
- <summary>
-  <h3></h3>
- </summary>
-
-
-#### firebase 배포
-```firebase deploy --only hosting```
-dist 폴더가 public 폴더 안에 있어야 하네...  
-왜인지는 아직 잘 모르겠음...  
-
-photoURL이 null일 때는 update 안됨  
-
-updateProfile 후에는 onAuthChanged 작동 안함(signin, signout에만 작동하는 듯)  
-
-user를 state에 그냥 넣으면 vuex mutations 에러 남... -> user.toJSON() 해서 넣어줘야 함.  
-
-</details>
-
-</details>
-
-
-
-
-
 
 
 
