@@ -105,7 +105,20 @@ git fetch | <repository 이름>
 ```
 
 #### 8.2 pull
-가져와서 현재 HEAD에 merge 
+가져와서(fetch) 현재 HEAD에 merge 
 ```
 git pull | <repository 이름> <local branch 이름>:<remote branch 이름>
 ```
+
+### 9. merge
+현재 branch에 다른 branch의 변경사항을 합치기  
+```
+git merge <다른 branch 이름>
+```
+#### * merge가 성공적으로 이루어졌을 경우에 자동 commit이 된다.
+자동 commit을 방지하기 위해서는 --no-commit 옵션을 추가하면 된다.  
+#### * fast-forward : merge하려는 branch가 현재 branch의 자손일 경우, commit 없이 해당 branch로 이동함.
+
+#### * conflict : merge하려는 branch와 같은 파일을 수정했을 경우 merge conflict가 발생한다.
+이 경우에는 해당 파일에 conflict내용이 저장되어 있는데, conflict된 내용을 처리한 후 저장한다.  
+그 후에 staging -> commit -> push를 해주어야 remote repository에 merge가 반영된다.  
