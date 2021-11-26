@@ -8,18 +8,17 @@
  2) register    
     - ~~register 시에 기본 photo로 업데이트하도록~~  
  3) update profile(displayName, photoURL)
-    - photoURL이 null일 때는 update 안됨.
-    - 삭제 버튼 만들어야 할 듯
+    - 삭제 버튼 만들기
     - ~~photoname 변경(uid)~~  
 ### 2. LogBook
  1) register
-    - 틀 구성
-    - multiple 사진 업로드 및 preview
+    - ~~틀 구성~~  
+    - ~~multiple 사진 업로드 및 preview~~  
 ### 3.
 ### 4. 
 ### 기타
-   - spinner 추가
-   - vuex 적용(어려웠음 ㅜㅜ)
+   - ~~spinner 추가~~  
+   - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
 </details>
 
 
@@ -139,6 +138,7 @@ state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 
 
 
 #### firebase 주의사항
+photoURL이 null일 때는 update 안됨  
 updateProfile 후에는 onAuthChanged 작동 안함(signin, signout에만 작동하는 듯)  
 user를 state에 그냥 넣으면 vuex mutations 에러 남... -> user.toJSON() 해서 넣어줘야 함.
 
