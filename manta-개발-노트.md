@@ -19,7 +19,7 @@
 ### 4. 
 ### 기타
    - spinner 추가
-   - vuex 적용
+   - vuex 적용(어려웠음 ㅜㅜ)
 </details>
 
 
@@ -138,5 +138,7 @@ Vue.use(VCalendar, {
 state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
 
 
-#### firebase 
+#### firebase 주의사항
+updateProfile 후에는 onAuthChanged 작동 안함(signin, signout에만 작동하는 듯)  
+user를 state에 그냥 넣으면 vuex mutations 에러 남... -> user.toJSON() 해서 넣어줘야 함.
 
