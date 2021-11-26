@@ -69,4 +69,13 @@ git commit --amend -m "메시지, Change-Id: <change id>"
 ```
 
 ### 7. push
-local repository를 remote repository로ㅔㅕ
+local repository를 remote repository로 올리기  
+```
+git push <repository 이름> <local branch 이름>:<remote branch 이름>
+git push <repository 이름> <local branch 이름>:refs/for/<remote branch 이름>
+// gerrit에서 코드 리뷰를 받기 위해서는 refs/for/를 같이 입력해주어야 함.
+```
+
+#### * gerrit에 해당 remote branch가 생성되어 있어야 함
+remote branch의 initial revision은 parent commit의 id
+
