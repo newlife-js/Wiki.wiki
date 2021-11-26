@@ -1,0 +1,23 @@
+### 1) bootstrap
+#### bootstrap sizing
+<kbd><img src="https://user-images.githubusercontent.com/86472107/142747068-17d6d7b9-5563-44f8-9a79-d7dd7e3c4b81.png"/></kbd>
+
+#### bootstrap form-inline
+v5부터 form-inline 대신 row col class사용
+
+### 2) component
+#### date picker
+[https://vcalendar.io/?ref=madewithvuejs.com](https://vcalendar.io/?ref=madewithvuejs.com)  
+```npm i v-calendar```
+
+@main.js
+```js
+import VCalendar from 'v-calendar';
+
+Vue.use(VCalendar, {
+  componentPrefix: 'vc',  // Use <vc-calendar /> instead of <v-calendar />
+});
+```
+
+#### spinner
+[참고](https://www.npmjs.com/package/vue-spinner)
