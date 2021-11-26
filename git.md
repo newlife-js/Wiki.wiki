@@ -122,3 +122,13 @@ git merge <다른 branch 이름>
 #### * conflict : merge하려는 branch와 같은 파일을 수정했을 경우 merge conflict가 발생한다.
 이 경우에는 해당 파일에 conflict내용이 저장되어 있는데, conflict된 내용을 처리한 후 저장한다.  
 그 후에 staging -> commit -> push를 해주어야 remote repository에 merge가 반영된다.  
+
+### 10. stash
+변경 사항을 임시 저장소(stack)에 저장  
+```
+git stash save // 저장
+git stash apply // 불러오기
+```
+작업 중이던 내용을 commit하지 않고 다른 branch에서 작업할 때,  
+작업 중이던 branch에 pull을 할 때 conflict 해결을 위해
+(stash save -> pull -> stash apply -> conflict 파일 수정(merge conflict과 같은 방식) -> 해결)
