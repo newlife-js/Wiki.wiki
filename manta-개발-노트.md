@@ -35,6 +35,8 @@
  <summary>
   <h3>1. 환경 세팅</h3>
  </summary>
+
+
 ### 개발 환경
 VS Code  
 vue + firebase + webpack + bootstrap
@@ -115,9 +117,12 @@ resolve: {
 },
 ```
 </details>
-***
+<details>
+ <summary>
+  <h3>2. vue</h3>
+ </summary>
 
-## 2. vue
+
 ### 1) vuex
 state, getters, mutations 등등에서 마지막 변수 or 함수 뒤에도 꼭 ,를 붙여줘야 끝까지 인식함...  
 
@@ -148,11 +153,15 @@ Vue.use(VCalendar, {
 #### spinner
 [참고](https://www.npmjs.com/package/vue-spinner)
 
+</details>
+
+</details>
+<details>
+ <summary>
+  <h3>4. firebase</h3>
+ </summary>
 
 
-***
-
-## 4. firebase
 #### firebase 배포
 ```firebase deploy --only hosting```
 dist 폴더가 public 폴더 안에 있어야 하네...  
@@ -164,8 +173,9 @@ updateProfile 후에는 onAuthChanged 작동 안함(signin, signout에만 작동
 
 user를 state에 그냥 넣으면 vuex mutations 에러 남... -> user.toJSON() 해서 넣어줘야 함.  
 
-***
-<details>
+</details>
+
+</details>
 
 
 
