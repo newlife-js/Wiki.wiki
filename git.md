@@ -12,10 +12,11 @@ git config user.email ' '
 ```
 ***
 
-### 2-1. clone
+### 2. repository 연결
+#### 2-1. clone : 기존 repository 복사 및 download
 ``` git clone <리포지터리 url> <디렉터리>```
 
-### 2-2. remote add
+#### 2-2. remote add : 작업중이던 영역을 repository에 연결
 ``` git remote add <리포지터리 이름>(내가 원하는 대로, 기본은 origin) <리포지터리 url>```  
 ``` git push -u <리포지터리 이름> <branch 이름> ```  
 -u(--set-upstream) : remote repository에 branch를 생성하고 local branch가 remote branch를 tracking하도록 설정
@@ -131,6 +132,7 @@ git merge <다른 branch 이름>
 git stash save // 저장
 git stash apply // 불러오기
 ```
-작업 중이던 내용을 commit하지 않고 다른 branch에서 작업할 때,  
+작업 중이던 내용을 commit하지 않고 다른 branch에서 작업할 때, 
+ 
 작업 중이던 branch에 pull을 할 때 conflict 해결을 위해
 (stash save -> pull -> stash apply -> conflict 파일 수정(merge conflict과 같은 방식) -> 해결)
