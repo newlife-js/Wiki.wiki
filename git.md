@@ -52,10 +52,17 @@ git checkout -b <새로운 branch 이름> // 지금 HEAD에 새로운 branch만�
 git checkout -f -B <branch 이름> <원하는 branch 이름(remote도 가능)>
 // 기존에 존재하는 branch를 원하는 branch로 이동
 ```
+
+#### * reset : HEAD가 가리키던 branch를 다른 commit으로 이동
+```
+git reset --soft // working directory, staging area 유지
+git reset --mixed // working directory 유지, staging area reset
+git reset --hard // working directory, staging area reset
+```
 ***
 
 ### 5. stage
-working space(directory)의 변경 사항을 staging Area(index)에 올리기  
+working space(directory)의 변경 사항을 staging area(index)에 올리기  
 ```
 git add <파일명>
 git add . // 수정사항 있는 모든 파일 올리기
@@ -73,13 +80,6 @@ git commit -m "메시지"
 git commit --amend -m "메시지, Change-Id: <change id>"
 // 기존 커밋을 push하기 전에 수정한 내용 함께 commit
 // amend를 하지 않으면 여러 개의 commit이 올라가게 된다.
-```
-
-#### * reset : HEAD를 다른 commit으로 이동
-```
-git reset --soft // working directory, staging area 유지
-git reset --mixed // working directory 유지, staging area reset
-git reset --hard // working directory, staging area reset
 ```
 ***
 
