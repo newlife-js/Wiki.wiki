@@ -29,7 +29,12 @@
  <summary>
   <h2>세부 사항 및 참고</h2>
  </summary>
-## 1. 환경 세팅
+
+
+<details>
+ <summary>
+  <h3>1. 환경 세팅</h3>
+ </summary>
 ### 개발 환경
 VS Code  
 vue + firebase + webpack + bootstrap
@@ -109,7 +114,7 @@ resolve: {
     extensions: ['*', '.js', '.vue', '.json', '.scss']
 },
 ```
-
+</details>
 ***
 
 ## 2. vue
