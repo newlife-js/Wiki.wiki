@@ -34,7 +34,7 @@ router.afterEach(() => {
 ***
 ## 2) 기타
  
-#### window.addEventListener에서 callback 함수를 화살표함수로 쓰지 않으면 this.~ 가 안 먹힘
+#### * window.addEventListener에서 callback 함수를 화살표함수로 쓰지 않으면 this.~ 가 안 먹힘
 ```js
 window.addEventListener('keyup', (event) =>{
   if (this.getModalName && (event.key === "Escape" || event.key === "Enter")) {
