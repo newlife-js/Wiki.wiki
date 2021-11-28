@@ -22,7 +22,7 @@
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
    - ~~git 등록~~  
    - ~~router auth check 기능 추가~~  
-   - v-modal 만들기 [참고](https://www.npmjs.com/package/vue-js-modal)
+   - ~~v-modal 만들기 [참고](https://www.npmjs.com/package/vue-js-modal)~~
    - photo view 구현
 
 
