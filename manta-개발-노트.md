@@ -14,8 +14,12 @@
  1) register
     - ~~틀 구성~~  
     - ~~multiple 사진 업로드 및 preview~~  
-    - logbook summary item 구현
-    - logbook detail 구현  
+ 2) summary view
+    - ~~logbook summary item 구현~~
+    - ~~data load~~ 
+    - ~~text ellipse~~
+    - ~~datetime filter~~
+ 3) detail view  
     
 ### 기타
    - ~~spinner 추가~~  
