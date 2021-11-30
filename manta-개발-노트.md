@@ -15,6 +15,7 @@
     - ~~틀 구성~~  
     - ~~multiple 사진 업로드 및 preview~~  
     - ~~new post button 위치 변경~~
+    - loading 표시
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
