@@ -14,7 +14,7 @@
  1) register
     - ~~틀 구성~~  
     - ~~multiple 사진 업로드 및 preview~~  
-    - new post button 위치 변경
+    - ~~new post button 위치 변경~~
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
@@ -35,7 +35,7 @@
    - ~~git 등록~~  
    - ~~router auth check 기능 추가~~  
    - ~~v-modal 만들기 [참고](https://www.npmjs.com/package/vue-js-modal)~~
-   - photo view 구현
+   - ~~ionic 사용~~
 
 
 ***
