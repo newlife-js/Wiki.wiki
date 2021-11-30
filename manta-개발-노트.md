@@ -25,7 +25,7 @@
    - database
    
 ### 4. photo view 기능 구현
-   - photoitem.vue
+   - spotlight.js 사용
    - hover
    - button
     
