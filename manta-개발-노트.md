@@ -20,6 +20,12 @@
     - ~~text ellipse~~
     - ~~datetime filter~~
  3) detail view  
+### 3. Buddy
+   - database
+   
+### 4. photo view
+   - hover
+   - button
     
 ### 기타
    - ~~spinner 추가~~  
