@@ -20,10 +20,11 @@
     - ~~text ellipse~~
     - ~~datetime filter~~
  3) detail view  
-### 3. Buddy
+### 3. Buddy 기능 구현
    - database
    
-### 4. photo view
+### 4. photo view 기능 구현
+   - photoitem.vue
    - hover
    - button
     
