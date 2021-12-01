@@ -25,9 +25,9 @@
     - ~~text ellipse~~
     - ~~datetime filter~~
     - profile 표시
-    - 삭제 버튼
- 3) detail view  
-    - 
+    - 수정, 삭제 버튼
+ 3) detail view
+    - logbook detail
  4) tour 통합 register 및 view
     - log -> 추천 기능(별점 평균, log수 등)
     - view에서는 전체 사진 보여주도록
