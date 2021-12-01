@@ -28,6 +28,14 @@ Vue.use(VCalendar, {
 
 ### 기타
 #### ion-icons
-[ionic.io/ionicons](http://ionic.io/ionicons)
-Unknown custom element라는 warning이 뜸
+[ionic.io/ionicons](http://ionic.io/ionicons)  
+Unknown custom element라는 warning이 뜸  
  -> ```Vue.config.ignoredElements = ['ion-icon']``` 추가
+```
+<ion-icon name="flash" class="thin"></ion-icon>
+<ion-icon name="flash-outline"></ion-icon>
+<ion-icon name="flash-sharp" size="large"></ion-icon>
+
+.thin {
+  --ionicon-stroke-width: 8px;
+}
