@@ -10,26 +10,40 @@
  4) refactoring
     - ~~userVue 따로 빼서 user 정보 관리하기~~  
     - ~~vuex user 따로 빼기~~
+ 5) DB 저장
 ### 2. LogBook
  1) register
     - ~~틀 구성~~  
     - ~~multiple 사진 업로드 및 preview~~  
     - ~~new post button 위치 변경~~
-    - loading 표시
+    - ~~loading 표시~~
+    - 별점
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
     - ~~text ellipse~~
     - ~~datetime filter~~
+    - profile 표시
+    - 삭제 버튼
  3) detail view  
+    - 
+ 4) tour 통합 register 및 view
+    - log -> 추천 기능(별점 평균, log수 등)
+    - view에서는 전체 사진 보여주도록
+
 ### 3. Buddy 기능 구현
-   - database
+   - ~~database: user -> buddyList~~
+   - ~~add 버튼 추가~~
+   - ~~buddy 게시물 보기~~
+   - show, delete 추가
    
 ### 4. photo view 기능 구현
    - spotlight.js 사용
    - hover
    - button
-    
+
+### 5. map 기능 구현
+   
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
