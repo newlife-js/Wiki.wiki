@@ -28,6 +28,6 @@ Vue.use(VCalendar, {
 
 ### 기타
 #### ion-icons
-[
+[ionic.io/ionicons](http://ionic.io/ionicons)
 Unknown custom element라는 warning이 뜸
  -> ```Vue.config.ignoredElements = ['ion-icon']``` 추가
