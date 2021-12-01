@@ -19,6 +19,7 @@ Vue.use(VCalendar, {
 });
 ```
 
+
 #### spinner
 [참고](https://www.npmjs.com/package/vue-spinner)
 
@@ -26,7 +27,7 @@ Vue.use(VCalendar, {
 [참고](https://euvl.github.io/vue-js-modal/Intro.html#dialogs)
 
 
-### 기타
+## 기타
 #### ion-icons
 [ionic.io/ionicons](http://ionic.io/ionicons)  
 Unknown custom element라는 warning이 뜸  
