@@ -24,3 +24,10 @@ Vue.use(VCalendar, {
 
 #### modal
 [참고](https://euvl.github.io/vue-js-modal/Intro.html#dialogs)
+
+
+### 기타
+#### ion-icons
+[
+Unknown custom element라는 warning이 뜸
+ -> ```Vue.config.ignoredElements = ['ion-icon']``` 추가
