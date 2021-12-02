@@ -24,8 +24,8 @@
     - ~~data load~~ 
     - ~~text ellipse~~
     - ~~datetime filter~~
-    - profile 표시
-    - 수정, 삭제 버튼
+    - ~~profile 표시~~
+    - 수정, 삭제 버튼(버튼은 추가, 기능은 아직)
  3) detail view
     - logbook detail
  4) tour 통합 register 및 view
@@ -46,6 +46,8 @@
    - diving point 표시(이름, 별점)
    - view 구현
 ### 6. sidebar 구현
+   - ~~틀 구현~~
+   - 스타일링
    - map / logbook / buddy
 ### 기타
    - ~~spinner 추가~~  
