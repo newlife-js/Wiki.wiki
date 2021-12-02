@@ -40,12 +40,15 @@
 ### 4. photo view 기능 구현
    - spotlight.js 사용
    - hover
-   - button
+   - 삭제 및 view button
 ### 5. map 기능 구현
-   - google map 가져오기
-   - 검색
-   - diving point 표시(이름, 별점)
+   - ~~google map 가져오기(vue2-google-maps)~~
+   - ~~검색(GmapAutocomplete)~~
+   - geocoding
+   - 컴포넌트화
+   - customized marker: diving point 표시(이름, 별점)
    - view 구현
+
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - 스타일링
