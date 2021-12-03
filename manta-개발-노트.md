@@ -17,7 +17,7 @@
     - ~~multiple 사진 업로드 및 preview~~  
     - ~~new post button 위치 변경~~
     - ~~loading 표시~~
-    - 별점
+    - 별점(vue-start-rating)
     - 투어 통합
  2) summary view
     - ~~logbook summary item 구현~~
@@ -30,6 +30,7 @@
     - 좋아요 데이터 저장
  3) detail view
     - logbook detail
+    - 생물 도감 연동
  4) tour 통합 register 및 view
     - log -> 추천 기능(별점 평균, log수 등)
     - view에서는 전체 사진 보여주도록
