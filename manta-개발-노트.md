@@ -27,7 +27,7 @@
     - ~~profile 표시~~
     - 수정, 삭제 버튼(버튼은 추가, 기능은 아직)
     - 수정, 삭제시 cloud에서 사진 삭제해야함
-    - 좋아요 데이터 저장
+    - ~~좋아요 데이터 저장~~
  3) detail view
     - logbook detail
     - 생물 도감 연동
@@ -46,7 +46,7 @@
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
-   - geocoding
+   - geocoding ??
    - 컴포넌트화
    - customized marker: diving point 표시(이름, 별점)
    - view 구현
