@@ -5,7 +5,7 @@
 .env  
 .env.development  
 .env.production  
-파일에 VUE_로 시작하는 설정들을 작성하면 됨
+파일에 VUE_APP_로 시작하는 설정들을 작성하면 됨
 .env.development와 .env에 공통되는 환경변수가 존재한다면, env.development의 변수가 우선 적용됨  
 .env.development(production)에 없는 변수가 .env에 존재한다면 그 변수 적용됨  
 
