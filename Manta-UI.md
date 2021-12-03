@@ -26,6 +26,11 @@ Vue.use(VCalendar, {
 #### modal
 [참고](https://euvl.github.io/vue-js-modal/Intro.html#dialogs)
 
+#### star-rating
+[vue-star-rating]
+
+#### Google map API
+[vue2-google-maps]
 
 ## 기타
 #### ion-icons
