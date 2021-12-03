@@ -25,6 +25,7 @@
     - ~~text ellipse~~
     - ~~datetime filter~~
     - ~~profile 표시~~
+    - ~~삭제 버튼~~
     - 수정, 삭제 버튼(버튼은 추가, 기능은 아직)
     - 수정, 삭제시 cloud에서 사진 삭제해야함
     - ~~좋아요 데이터 저장~~
@@ -38,7 +39,7 @@
    - ~~database: user -> buddyList~~
    - ~~add 버튼 추가~~
    - ~~buddy 게시물 보기~~
-   - show, delete 추가
+   - ~~show, delete 추가~~
 ### 4. photo view 기능 구현
    - spotlight.js 사용
    - hover
@@ -47,7 +48,7 @@
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
    - geocoding ??
-   - 컴포넌트화
+   - ~~컴포넌트화~~
    - customized marker: diving point 표시(이름, 별점)
    - view 구현
 
@@ -62,6 +63,7 @@
    - ~~router auth check 기능 추가~~  
    - ~~v-modal 만들기 [참고](https://www.npmjs.com/package/vue-js-modal)~~
    - ~~ionic 사용~~
+   - ~~cookie 적용~~
 
 
 ***
