@@ -27,6 +27,7 @@
     - ~~profile 표시~~
     - 수정, 삭제 버튼(버튼은 추가, 기능은 아직)
     - 수정, 삭제시 cloud에서 사진 삭제해야함
+    - 좋아요 데이터 저장
  3) detail view
     - logbook detail
  4) tour 통합 register 및 view
