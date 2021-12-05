@@ -42,3 +42,22 @@ window.addEventListener('keyup', (event) =>{
   }
 })
 ```
+
+#### Routing with data props
+route-link 이동 시에 데이터를 가져가기 위해서는 query라는 키워드 사용  
+@router-link
+```js
+<router-link :to="{path: `/logbookDetail/${logbook.lid}`, query: {logbook, buddy}}">{{ logbook.divingPoint }} </router-link>
+```
+props에 넘길 데이터를 지정할 수 있음  
+function mode를 쓰지 않고 true만 넣으면 params가 들어감  
+@router/index.js
+```js
+{
+      path: "/logbookDetail/:lid",
+      name: "logbookDetail",
+      component: () => import('@/views/Logbook/LogbookDetail.vue'),
+      meta: { auth: true, logbook: true },
+      props: route => ({ ...route.query }),
+    },
+```
