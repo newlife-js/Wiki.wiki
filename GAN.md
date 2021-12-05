@@ -11,4 +11,10 @@
 데이터에서 내재된 패턴, 규칙 등에서 학습을 통하여 특징을 구분하고 기억하는 것.  
 학습: 주어진 데이터의 평가를 통해 특징을 찾고, 특징들의 조합으로 고차원의 특징을 찾는 것  
 
+Supervised Learning - classification / regression  
+Unsupervised Learning - clustering / generative model  
+Reinforcement Learning  
+
+* Deep Neural Network : 인공신경망 계층화
+MLP -> Deep NN
 
