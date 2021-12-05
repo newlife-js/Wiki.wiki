@@ -43,6 +43,14 @@ window.addEventListener('keyup', (event) =>{
 })
 ```
 
+#### 전역 변수 사용
+.env 파일에 VUE_APP_으로 시작하는 환경변수를 등록할 수 있다고 하지만 실패... 웹팩때문인 것 같음..  
+main.js prototype에 등록함.. 
+```js
+Vue.prototype.$useGmap = true;
+// 사용은 this.$useGmap
+```
+
 #### Routing with data props
 route-link 이동 시에 데이터를 가져가기 위해서는 query라는 키워드 사용  
 @router-link
