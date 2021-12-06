@@ -20,9 +20,9 @@ Unsupervised Learning - clustering / generative model
 Reinforcement Learning  
 
 * Regression : 어떤 입력 데이터에 대해 출력에 영향을 주는 조건을 고려한 평균값 구하기  
->Linear regression : 특징의 선형결합으로 value추정  
+> Linear regression : 특징의 선형결합으로 value추정  
    - y(종속변수) 갯수 -> univariate / multivariate regression  
->Logistic regression : 분류(-♾️ ~ +♾️ 를 0~1의 확률로 변환)  
+>>Logistic regression : 분류(-♾️ ~ +♾️ 를 0~1의 확률로 변환)  
    - category 갯수 -> binomial / multinomial logistic regression  
 
 
