@@ -20,7 +20,7 @@
     - ~~loading 표시~~
     - ~~별점(vue-start-rating)~~
     - map 사용할지 클릭하도록
-    - 위치정보 이미지로부터 가져올지 선택(drop-down?)
+    - 위치정보 이미지로부터 가져올지 선택(drop-down? -> photo upload칸으로 이동)
     - 투어 통합
  2) summary view
     - ~~logbook summary item 구현~~
