@@ -24,6 +24,7 @@ Reinforcement Learning
      - y(종속변수) 갯수 -> univariate / multivariate regression  
 > Logistic regression : 분류(-♾️ ~ +♾️ 를 0~1의 확률로 변환)  
      - category 갯수 -> binomial / multinomial logistic regression  
-
+각각의 뉴런 node가 regression model로 구성된다고 생각하면 됨.  
+activation function의 종류가 linear / nonlinear / logistic 만듦  
 
 
