@@ -7,6 +7,7 @@
  3) update profile(displayName, photoURL)
     - 삭제 버튼 만들기
     - ~~photoname 변경(uid)~~ 
+    - 기본 사진들 선택할 수 있도록 목록 제공
  4) refactoring
     - ~~userVue 따로 빼서 user 정보 관리하기~~  
     - ~~vuex user 따로 빼기~~
@@ -18,6 +19,8 @@
     - ~~new post button 위치 변경~~
     - ~~loading 표시~~
     - ~~별점(vue-start-rating)~~
+    - map 사용할지 클릭하도록
+    - 위치정보 이미지로부터 가져올지 선택(drop-down?)
     - 투어 통합
  2) summary view
     - ~~logbook summary item 구현~~
@@ -26,13 +29,13 @@
     - ~~datetime filter~~
     - ~~profile 표시~~
     - ~~삭제 버튼~~
-    - 수정 버튼(버튼은 추가, 기능은 아직)
+    - ~~수정 버튼~~
     - 수정, 삭제시 cloud에서 사진 삭제해야함
     - ~~좋아요 데이터 저장~~
     - 별점 안겹치게
     - show more 기능
  3) detail view
-    - logbook detail
+    - ~~logbook detail~~
     - 생물 도감 연동
  4) tour 통합 register 및 view
     - log -> 추천 기능(별점 평균, log수 등)
@@ -42,10 +45,12 @@
    - ~~add 버튼 추가~~
    - ~~buddy 게시물 보기~~
    - ~~show, delete 추가~~
+   - add delete시 modal 띄우기
 ### 4. photo view 기능 구현
    - spotlight.js 사용
    - hover
    - 삭제 및 view button
+   - EXIF 사용해서 이미지 장소 정보 등 가져오기
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
@@ -53,11 +58,17 @@
    - ~~컴포넌트화~~
    - customized marker: diving point 표시(이름, 별점)
    - view 구현
+   - handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)
 
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - 스타일링
-   - map / logbook / buddy
+   - ~~map / logbook / buddy~~
+
+### 7. Profile
+   - profile summary
+   - tour 및 로그북 보여주기
+
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
