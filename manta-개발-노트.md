@@ -45,11 +45,11 @@
    - ~~add 버튼 추가~~
    - ~~buddy 게시물 보기~~
    - ~~show, delete 추가~~
-   - add delete시 modal 띄우기
+   - ~~add delete시 modal 띄우기~~
 ### 4. photo view 기능 구현
-   - spotlight.js 사용
-   - hover
-   - 삭제 및 view button
+   - ~~spotlight.js 사용~~
+   - ~~hover~~
+   - ~~삭제 및 view button~~
    - EXIF 사용해서 이미지 장소 정보 등 가져오기
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
