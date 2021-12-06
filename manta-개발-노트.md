@@ -32,7 +32,7 @@
     - ~~수정 버튼~~
     - 수정, 삭제시 cloud에서 사진 삭제해야함
     - ~~좋아요 데이터 저장~~
-    - 별점 안겹치게
+    - ~~별점 안겹치게~~
     - show more 기능
  3) detail view
     - ~~logbook detail~~
