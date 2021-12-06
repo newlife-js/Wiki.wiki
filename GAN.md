@@ -51,3 +51,64 @@ Loss function의 값을 최소화하는 알고리즘
 * Overfitting  
 Training Data에 최적화되어 성능이 저하되는 문제  
 모델으 ㅣ복잡도가 커질수록 Training loss는 지속적으로 감소 / Validation loss는 다시 증가  
+
+## 2. Keras
+#### 모델 설계  
+1) Sequential model  
+``` python
+model = keras.models.Sequential()
+model.add(keras.~)
+model.add(layers.~)
+~~~
+```
+2) Functional API  
+``` python
+input_x = keras.Input(shape=(28,28))
+x0 = layers.Flatten()(input_x)
+x1 = layers.Dense(~)(x0)
+output_x = layer.Dense(~)(x1)
+model = keras.Model(inputs=input_x, outputs=output_x)
+```
+3) Subclassing API
+``` python
+class MyModel(keras.Model):
+  ~~~~~
+```
+
+* visualize
+```python
+model.summary()
+keras.utils.plot_model(model, 'model.png', hsow_shapes=True)
+```
+
+#### Compile method
+1) 내장 함수의 'name'으로 지정
+``` python
+model.compile(loss='categorical_crossentropy', 
+              optimizer='Adam', 
+              metrics=['accuracy', 'mse'])
+```  
+2) 내장함수를 지정  
+``` python
+model.compile(optimizer=keras.optimizers.RMSprop(learning_rate=0.01, rho=0.9), 
+              loss=keras.losses.CategoriclCrossentropy(), 
+              metrics=[keras.metrics.CategoricalAccuracy()])
+```  
+3) 내장함수의 인스턴스로 지정  
+``` python
+opt = keras.optimizers.Adam(learning_rate=0.01(
+loss = keras.losses.SparseCategoricalCrossentropy()
+metric = keras.metrics.CategoricalAccuracy()
+model.compile(loss=loss, optimizer=opt, metrics=[metric]
+```  
+
+#### 모델 저장
+```python
+model.save('save_model') // SavedModel 포맷 저장
+keras.models.save_model(model, 'save_model') // SavedModel 포맷 저장
+
+model.save("model_save.h5") // HDF5 파일로 저장
+```
+
+#### 모델 복원
+model = keras.models.load_model('save_model')
