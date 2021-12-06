@@ -28,4 +28,26 @@ Reinforcement Learning
 각각의 뉴런 node가 regression model로 구성된다고 생각하면 됨.  
 activation function의 종류가 linear / nonlinear / logistic 만듦  
 
+> multinomial logistic regression
+  - 각 클래스에 해당할 확률의 합이 1이 되도록(softmax) y 벡터를 출력  
 
+### 학습 용어  
+Epoch: 모든 data를 한 번 학습  
+Batch size: 학습 한 번에 사용되는 dataset 크기  
+Iteration: batch_size로 학습 시행하는 것  
+1 Epoch = batch_size * #of_iteration(= #of_data / batch_size)
+
+* Cost function / Loss function  
+Cost function : 학습을 통해 최소화하려는 function
+Loss function : cost function을 구성하는 subset
+
+* Optimization Algorithm  
+Loss function의 값을 최소화하는 알고리즘  
+예) SGD, momentom, NAG, Adagrad 등  
+
+* Learning rate    
+학습 속도와 성능에 영향을 주는 hyper parameter
+
+* Overfitting  
+Training Data에 최적화되어 성능이 저하되는 문제  
+모델으 ㅣ복잡도가 커질수록 Training loss는 지속적으로 감소 / Validation loss는 다시 증가  
