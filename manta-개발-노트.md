@@ -40,6 +40,7 @@
  4) tour 통합 register 및 view
     - log -> 추천 기능(별점 평균, log수 등)
     - view에서는 전체 사진 보여주도록
+   - 시기 별 나타낼 수 있도록..
 ### 3. Buddy 기능 구현
    - ~~database: user -> buddyList~~
    - ~~add 버튼 추가~~
@@ -77,7 +78,7 @@
    - ~~v-modal 만들기 [참고](https://www.npmjs.com/package/vue-js-modal)~~
    - ~~ionic 사용~~
    - ~~cookie 적용~~
-
+   - logbook meta 데이터만 관리할 수 있도록.. firebase function 사용해야 할듯..?
 
 ***
 
