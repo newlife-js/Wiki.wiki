@@ -141,3 +141,9 @@ AutoEncoder: 압축된 표현을 찾기 위해 데이터를 압축하고 입력�
    (입력데이터를 fixed vector에 mapping)
 VAE: 압축된 표현을 대표하는 latent vector를 찾고, sampling된 latent vector에서 출력을 생성
    (입력데이터를 distribution에 mapping)
+
+* GAN(Generative Adversarial Network)
+discriminator를 통한 간접적 교육을 받는 generator로 구성  
+> NN으로 구성된 두 개의 모델이 경쟁적 학습을 통해 성능 개선  
+generator은 discriminator를 속이도록 학습(좋은 분포를 학습)  
+discriminator는 generator의 결과를 판별하도록 학습(좋은 경계를 학습)  
