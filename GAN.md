@@ -126,3 +126,18 @@ model = keras.models.load_model('save_model')
 * Conv2d : CNN Convolution layer
 * MaxPooling2D : downsampling(연산 ⬇️)
 * Conv2DTranspose : upsampling(성능 향상)
+
+
+### Generative Model
+- 학습 데이터 분포와 유사한 분포를 갖는 데이터를 생성하는 모델  
+#### 분류
+1) Explicit density : 학습데이터로부터 생성
+ - PixelRNN, PixelCNN, VAE
+2) Implicity density : random값으로부터 생성
+ - GAN, GSN
+
+* VAE(Variational AutoEncoder) 
+AutoEncoder: 압축된 표현을 찾기 위해 데이터를 압축하고 입력을 재구성하는 비지도 학습
+   (입력데이터를 fixed vector에 mapping)
+VAE: 압축된 표현을 대표하는 latent vector를 찾고, sampling된 latent vector에서 출력을 생성
+   (입력데이터를 distribution에 mapping)
