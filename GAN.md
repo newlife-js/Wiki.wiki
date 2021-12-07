@@ -112,3 +112,12 @@ model.save("model_save.h5") // HDF5 파일로 저장
 
 #### 모델 복원
 model = keras.models.load_model('save_model')
+
+
+### layers API
+* Dense
+* Activation(sigmoid, relu 등)
+* Dropout
+* Batch Normalization : 배치 단위로 통계적 특성이 다르기 때문에, 레이어 출력의 통계적 특성이 흔들림 -> 학습속도 둔화
+ => Batch 단위로 normalization하여 학습속도를 향상시킴
+
