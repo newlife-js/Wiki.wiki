@@ -1,6 +1,6 @@
 # GAN
 
-## 1. Deep Learning 개요
+### 1. Deep Learning 개요
 * 인공지능 (Artificial Intelligence)
 지식(정적) : 어떤 것에 대한 인식, 이해   
 지능(동적) : 지식을 알아내고 상황에 대응하는 능력(학습과 추론)  
@@ -52,7 +52,7 @@ Loss function의 값을 최소화하는 알고리즘
 Training Data에 최적화되어 성능이 저하되는 문제  
 모델으 ㅣ복잡도가 커질수록 Training loss는 지속적으로 감소 / Validation loss는 다시 증가  
 
-## 2. Keras
+### 2. Keras
 #### 모델 설계  
 1) Sequential model  
 ``` python
@@ -128,7 +128,7 @@ model = keras.models.load_model('save_model')
 * Conv2DTranspose : upsampling(성능 향상)
 
 
-## 3. Generative Model
+### 3. Generative Model
 - 학습 데이터 분포와 유사한 분포를 갖는 데이터를 생성하는 모델  
 ### 분류
 1) Explicit density : 학습데이터로부터 생성
@@ -136,13 +136,13 @@ model = keras.models.load_model('save_model')
 2) Implicity density : random값으로부터 생성
  - GAN, GSN
 
-### VAE(Variational AutoEncoder) 
+#### VAE(Variational AutoEncoder) 
 > AutoEncoder: 압축된 표현을 찾기 위해 데이터를 압축하고 입력을 재구성하는 비지도 학습
    (입력데이터를 fixed vector에 mapping)
 VAE: 압축된 표현을 대표하는 latent vector를 찾고, sampling된 latent vector에서 출력을 생성
    (입력데이터를 distribution에 mapping)
 
-### GAN(Generative Adversarial Network)
+#### GAN(Generative Adversarial Network)
 discriminator를 통한 간접적 교육을 받는 generator로 구성  
 > NN으로 구성된 두 개의 모델이 경쟁적 학습을 통해 성능 개선  
 generator은 discriminator를 속이도록 학습(좋은 분포를 학습)  
@@ -153,7 +153,7 @@ discriminator는 generator의 결과를 판별하도록 학습(좋은 경계를 
 * Super Resolution : 해상도 높이기 (Conditional GAN 적용)
 * Photo Inpainting : 일부가 지워진 사진 부분을 채워넣는 기술
 
-## 4. AutoEncoder / Denoise AutoEncoder
+### 4. AutoEncoder / Denoise AutoEncoder
 > Encoder: 입력 값을 구조화된 값(잠재공간ㅇ)에 맵핑하는 함수  
 Decoder:잠재 공간의 값을 다른 도메인으로 맵핑하는 함수  
 Code: 잠재 공간의 벡터를 말함.  
@@ -170,6 +170,10 @@ Latent variables: 저장된 변수
 비선형 차원 축소(특별한 고차원 데이터 처리에 강력한 도구)  
 
 * 한계:
-> Decoding 결과의 quality 낮음(latent attribute가 discrete하게 표현되면 overfitting ⬆️) -> latent attribute를 분포로 표현하자  
-Latent space에 비대칭 mapping(decoding range 불균형) -> encoder가 만드는 분포를 정규분포로 제한(encoder의 출력이 정규분포에서 벗어나면 loss가 커지도록 설계)  
-각 글자 분포의 불균형, 넓은 분포와 좁은 분포가 혼재
+> Decoding 결과의 quality 낮음(latent attribute가 discrete하게 표현되면 overfitting ⬆️)  
+  -> latent attribute를 분포로 표현하자  
+Latent space에 비대칭 mapping(decoding range 불균형)  
+  -> encoder가 만드는 분포를 정규분포로 제한(encoder의 출력이 정규분포에서 벗어나면 loss가 커지도록 설계)  
+각 글자 분포의 불균형, 넓은 분포와 좁은 분포가 혼재  
+
+### VAE(Variational Auto Encoder) 
