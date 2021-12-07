@@ -168,3 +168,8 @@ Latent variables: 저장된 변수
 핵심 속성 보존(손상된 이미지 복구)  
 주요 변동 요인을 시각화  
 비선형 차원 축소(특별한 고차원 데이터 처리에 강력한 도구)  
+
+* 한계:
+> Decoding 결과의 quality 낮음(latent attribute가 discrete하게 표현되면 overfitting ⬆️) -> latent attribute를 분포로 표현하자  
+Latent space에 비대칭 mapping(decoding range 불균형) -> encoder가 만드는 분포를 정규분포로 제한(encoder의 출력이 정규분포에서 벗어나면 loss가 커지도록 설계)  
+각 글자 분포의 불균형, 넓은 분포와 좁은 분포가 혼재
