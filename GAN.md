@@ -52,6 +52,7 @@ Loss function의 값을 최소화하는 알고리즘
 Training Data에 최적화되어 성능이 저하되는 문제  
 모델으 ㅣ복잡도가 커질수록 Training loss는 지속적으로 감소 / Validation loss는 다시 증가  
 
+***
 ### 2. Keras
 #### 모델 설계  
 1) Sequential model  
@@ -127,7 +128,7 @@ model = keras.models.load_model('save_model')
 * MaxPooling2D : downsampling(연산 ⬇️)
 * Conv2DTranspose : upsampling(성능 향상)
 
-
+***
 ### 3. Generative Model
 - 학습 데이터 분포와 유사한 분포를 갖는 데이터를 생성하는 모델  
 ### 분류
@@ -153,6 +154,7 @@ discriminator는 generator의 결과를 판별하도록 학습(좋은 경계를 
 * Super Resolution : 해상도 높이기 (Conditional GAN 적용)
 * Photo Inpainting : 일부가 지워진 사진 부분을 채워넣는 기술
 
+***
 ### 4. AutoEncoder / Denoise AutoEncoder
 > Encoder: 입력 값을 구조화된 값(잠재공간ㅇ)에 맵핑하는 함수  
 Decoder:잠재 공간의 값을 다른 도메인으로 맵핑하는 함수  
@@ -176,4 +178,6 @@ Latent space에 비대칭 mapping(decoding range 불균형)
   -> encoder가 만드는 분포를 정규분포로 제한(encoder의 출력이 정규분포에서 벗어나면 loss가 커지도록 설계)  
 각 글자 분포의 불균형, 넓은 분포와 좁은 분포가 혼재  
 
+***
 ### VAE(Variational Auto Encoder) 
+Latent variables가 갖고 있는 특징을 잘 표현하는 decoder와 data-latent variable 간에 mapping을 잘 하는 encoder의 결합  
