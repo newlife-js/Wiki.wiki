@@ -128,21 +128,21 @@ model = keras.models.load_model('save_model')
 * Conv2DTranspose : upsampling(성능 향상)
 
 
-### Generative Model
+## 3. Generative Model
 - 학습 데이터 분포와 유사한 분포를 갖는 데이터를 생성하는 모델  
-#### 분류
+### 분류
 1) Explicit density : 학습데이터로부터 생성
  - PixelRNN, PixelCNN, VAE
 2) Implicity density : random값으로부터 생성
  - GAN, GSN
 
-#### VAE(Variational AutoEncoder) 
+### VAE(Variational AutoEncoder) 
 > AutoEncoder: 압축된 표현을 찾기 위해 데이터를 압축하고 입력을 재구성하는 비지도 학습
    (입력데이터를 fixed vector에 mapping)
 VAE: 압축된 표현을 대표하는 latent vector를 찾고, sampling된 latent vector에서 출력을 생성
    (입력데이터를 distribution에 mapping)
 
-#### GAN(Generative Adversarial Network)
+### GAN(Generative Adversarial Network)
 discriminator를 통한 간접적 교육을 받는 generator로 구성  
 > NN으로 구성된 두 개의 모델이 경쟁적 학습을 통해 성능 개선  
 generator은 discriminator를 속이도록 학습(좋은 분포를 학습)  
@@ -153,7 +153,7 @@ discriminator는 generator의 결과를 판별하도록 학습(좋은 경계를 
 * Super Resolution : 해상도 높이기 (Conditional GAN 적용)
 * Photo Inpainting : 일부가 지워진 사진 부분을 채워넣는 기술
 
-### AutoEncoder / Denoise AutoEncoder
+## 4. AutoEncoder / Denoise AutoEncoder
 > Encoder: 입력 값을 구조화된 값(잠재공간ㅇ)에 맵핑하는 함수  
 Decoder:잠재 공간의 값을 다른 도메인으로 맵핑하는 함수  
 Code: 잠재 공간의 벡터를 말함.  
@@ -162,3 +162,9 @@ Code: 잠재 공간의 벡터를 말함.
 Latent space: 압축된 저차원 공간  
 Latent variables: 저장된 변수  
 적용 분야: Denoising, Super-resolution, Semantic Segmentation
+
+* 핵심 기능:
+> 고차원  -> 저차원 특징 발견  
+핵심 속성 보존(손상된 이미지 복구)  
+주요 변동 요인을 시각화  
+비선형 차원 축소(특별한 고차원 데이터 처리에 강력한 도구)  
