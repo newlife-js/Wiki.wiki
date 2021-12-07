@@ -137,7 +137,7 @@ model = keras.models.load_model('save_model')
  - GAN, GSN
 
 #### VAE(Variational AutoEncoder) 
-AutoEncoder: 압축된 표현을 찾기 위해 데이터를 압축하고 입력을 재구성하는 비지도 학습
+> AutoEncoder: 압축된 표현을 찾기 위해 데이터를 압축하고 입력을 재구성하는 비지도 학습
    (입력데이터를 fixed vector에 mapping)
 VAE: 압축된 표현을 대표하는 latent vector를 찾고, sampling된 latent vector에서 출력을 생성
    (입력데이터를 distribution에 mapping)
@@ -147,3 +147,18 @@ discriminator를 통한 간접적 교육을 받는 generator로 구성
 > NN으로 구성된 두 개의 모델이 경쟁적 학습을 통해 성능 개선  
 generator은 discriminator를 속이도록 학습(좋은 분포를 학습)  
 discriminator는 generator의 결과를 판별하도록 학습(좋은 경계를 학습)  
+
+* Image-to-Image Translation (pixel2pixel) : 다른 사진의 특징을 가져와서 입혀줌.  
+* Semantic-Image-to-Photo-Translation : semantic segmentation 이미지를 가지고 실사화 이미지를 생성  
+* Super Resolution : 해상도 높이기 (Conditional GAN 적용)
+* Photo Inpainting : 일부가 지워진 사진 부분을 채워넣는 기술
+
+### AutoEncoder / Denoise AutoEncoder
+> Encoder: 입력 값을 구조화된 값(잠재공간ㅇ)에 맵핑하는 함수  
+Decoder:잠재 공간의 값을 다른 도메인으로 맵핑하는 함수  
+Code: 잠재 공간의 벡터를 말함.  
+
+> AE는 수학적으로 PCA와 유사하지만 스스로 최적화  
+Latent space: 압축된 저차원 공간  
+Latent variables: 저장된 변수  
+적용 분야: Denoising, Super-resolution, Semantic Segmentation
