@@ -213,4 +213,19 @@ likelihood: 관찰로부터 모수를 예측하는 것
 생성 모델은 data class의 분포를 모델링  
 판별 보델은 data class의 경계를 모델링  
 
-nois
+1) noise z로부터 Generator가 G(z)라는 fake 데이터를 생성  
+2) Discriminator가 real data인 p(x)와 G(z)를 비교하여 Real일 확률(D(x))을 출력  
+
+Discriminator는 gradient ascent: max(log(D(x))
+> Real에 대해 확률이 1 -> 기대값 0(최댓값)
+  Fake에 대해 확률이 0 -> 기대값 0(최댓값)
+
+Generator는 gradient descent: min(1-log(D(G(z))) -> max(log(D(Gz))
+> Fake에 대해 D의 확률이 1 -> 기대값 -♾️  
+
+각 모델의 loss function을 따로 두어서 각자 학습  
+loss를 최소화하는 데에는 D_JS(Jesen-Shannon Divergence)를 사용(대칭적인 D_KL)  
+
+#### GAN 학습이 어려운 이유
+1) 붕괴(축소): Mode collapsing  
+모델이 multi-modal(쌍봉) 데이터 분포를 모두 커버하지 못하고 다양성을 잃어버림(쌍봉의 한쪽 봉으로 bias된 형태를 왔다리갔다리 함)  
