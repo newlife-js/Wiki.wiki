@@ -181,21 +181,28 @@ Latent space에 비대칭 mapping(decoding range 불균형)
 ***
 ### VAE(Variational Auto Encoder) 
 Latent variables가 갖고 있는 특징을 잘 표현하는 decoder와 data-latent variable 간에 mapping을 잘 하는 encoder의 결합  
-좋은 latent variables를 뽑는 것이 중요, 하지만 너무 어려우므로 좋은 encoder q(z|x)를 찾자.. -> Variational Inference 사용  
+좋은 latent variables(P(z))를 뽑는 것이 중요, 하지만 너무 어려우므로 좋은 encoder q(z|x)를 찾자.. -> Variational Inference 사용  
 
 #### Variational Inference
-복잡한 Distribution P(z|x)을 더 간단한 distribution Q(z|x)을 이용해서 근사하는 것..  
-KL divergence를 이용  
+decoder는 p(x|z)를 학습해야 하는데, prior P(z)를 알 수 없으므로, 학습이 불가능하기 떄문에 q(z|x)로 P(z)를 근사함  
+복잡한 distribution 을 더 간단한 encoder distribution q(z|x)을 이용해서 근사하는 것..  
+KL divergence를 이용(p(z)와 q(z|x) 사이의 KL Divergence를 계산하고, D_KL이 줄어드는 쪽으로 q_파이(z|x)의 파이를 조금씩 업데이트해서 최적의 P(z)와 유사한 분포를 얻음  
+-> p(x|z)를 maximize 하도록 학습하는 것을 q(z|x)를 학습하는 것으로 대체함.  
+VAE_loss = decoder_loss + encoder_loss    
 
-* Entropy: 정보량의 기대값(평균 정보량)
+* Entropy: 정보량의 기대값(평균 정보량)  
 정보량은 발생 확률과 반비례(1/p) -> -log(p)  
 기대값 -> -p*log(p)
 정보량의 합 -> -p*log(p)의 합
 
-* KL divergence: 정보 손실량의 기대값
+* KL divergence: 정보 손실량의 기대값  
 정보의 손실량: 확률분포 p와 q 사이의 정보량의 차이 -> -log(q) + log(p)  
 기대값 -> -p*log(q) + p*log(p)의 합 (= D_KL(p||q) )  
 D_KL이 최소가 되도록 q를 수정
 
-* Cross entropy
+* Cross entropy  
 D_KL의 뒷항은 q와 무관하므로, 앞 항(p*log(q)의 합)만 최소화
+
+* Maximum Likelihood Estimation  
+likelihood: 관찰로부터 모수를 예측하는 것  
+학습: 확률 관점에서 보면 Maximum Likelihood 찾는 것  
