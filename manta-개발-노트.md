@@ -19,8 +19,9 @@
     - ~~new post button 위치 변경~~
     - ~~loading 표시~~
     - ~~별점(vue-start-rating)~~
-    - map 사용할지 클릭하도록
-    - 위치정보 이미지로부터 가져올지 선택(drop-down? -> photo upload칸으로 이동)
+    - ~~map 사용할지 클릭하도록~~
+    - ~~위치정보 이미지로부터 가져올지 선택(drop-down? -> photo upload칸으로 이동)~~
+    - 생물 엔터시 박스로 만들기
     - 투어 통합
  2) summary view
     - ~~logbook summary item 구현~~
@@ -33,7 +34,7 @@
     - ~~수정, 삭제시 cloud에서 사진 삭제~~
     - ~~좋아요 데이터 저장~~
     - ~~별점 안겹치게~~
-    - show more 기능
+    - ~~show more 기능~~    
  3) detail view
     - ~~logbook detail~~
     - 생물 도감 연동
@@ -79,7 +80,7 @@
    - ~~ionic 사용~~
    - ~~cookie 적용~~
    - logbook meta 데이터만 관리할 수 있도록.. firebase function 사용해야 할듯..?
-
+   - scroll to top(window.scrollTo(0,0)
 ***
 
 
