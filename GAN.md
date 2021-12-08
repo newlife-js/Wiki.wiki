@@ -228,4 +228,14 @@ loss를 최소화하는 데에는 D_JS(Jesen-Shannon Divergence)를 사용(대�
 
 #### GAN 학습이 어려운 이유
 1) 붕괴(축소): Mode collapsing  
-모델이 multi-modal(쌍봉) 데이터 분포를 모두 커버하지 못하고 다양성을 잃어버림(쌍봉의 한쪽 봉으로 bias된 형태를 왔다리갔다리 함)  
+모델이 multi-modal(쌍봉) 데이터 분포를 모두 커버하지 못하고 다양성을 잃어버림  
+loss만을 줄이려고 하기 때문에 한쪽 봉으로만 bias됨
+
+2) Oscillation
+쌍봉의 한쪽 봉으로 bias된 형태를 왔다리갔다리 함  
+서로의 반대방향으로 학습이 진행되어 실패를 반복
+
+#### 해결책: Loss함수 개선
+- Wasserstein GAN
+- LS_GAN
+
