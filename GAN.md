@@ -181,3 +181,21 @@ Latent space에 비대칭 mapping(decoding range 불균형)
 ***
 ### VAE(Variational Auto Encoder) 
 Latent variables가 갖고 있는 특징을 잘 표현하는 decoder와 data-latent variable 간에 mapping을 잘 하는 encoder의 결합  
+좋은 latent variables를 뽑는 것이 중요, 하지만 너무 어려우므로 좋은 encoder q(z|x)를 찾자.. -> Variational Inference 사용  
+
+#### Variational Inference
+복잡한 Distribution P(z|x)을 더 간단한 distribution Q(z|x)을 이용해서 근사하는 것..  
+KL divergence를 이용  
+
+* Entropy: 정보량의 기대값(평균 정보량)
+정보량은 발생 확률과 반비례(1/p) -> -log(p)  
+기대값 -> -p*log(p)
+정보량의 합 -> -p*log(p)의 합
+
+* KL divergence: 정보 손실량의 기대값
+정보의 손실량: 확률분포 p와 q 사이의 정보량의 차이 -> -log(q) + log(p)  
+기대값 -> -p*log(q) + p*log(p)의 합 (= D_KL(p||q) )  
+D_KL이 최소가 되도록 q를 수정
+
+* Cross entropy
+D_KL의 뒷항은 q와 무관하므로, 앞 항(p*log(q)의 합)만 최소화
