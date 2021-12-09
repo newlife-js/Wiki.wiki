@@ -208,7 +208,7 @@ likelihood: 관찰로부터 모수를 예측하는 것
 학습: 확률 관점에서 보면 Maximum Likelihood 찾는 것  
 
 ***
-### 5. GAN(Generative Adversarial Network
+### 5. GAN(Generative Adversarial Network)
 어떠한 분포의 데이터도 모방 / 생성 모델과 판별 모델이 경쟁하는 구조  
 생성 모델은 data class의 분포를 모델링  
 판별 보델은 data class의 경계를 모델링  
