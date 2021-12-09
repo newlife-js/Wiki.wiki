@@ -53,6 +53,7 @@
    - ~~hover~~
    - ~~삭제 및 view button~~
    - EXIF 사용해서 이미지 장소 정보 등 가져오기
+   - photo 방향 맞추기
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
@@ -81,6 +82,7 @@
    - ~~cookie 적용~~
    - logbook meta 데이터만 관리할 수 있도록.. firebase function 사용해야 할듯..?
    - scroll to top(window.scrollTo(0,0)
+   - firebase rule 만들기
 ***
 
 
