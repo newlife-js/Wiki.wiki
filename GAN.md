@@ -239,3 +239,5 @@ loss만을 줄이려고 하기 때문에 한쪽 봉으로만 bias됨
 - Wasserstein GAN
 - LS_GAN
 
+#### CGAN(Conditinal GAN)
+DCGAN에 의해 생성된 이미지는 랜덤이므로, 특정 이미지를 제어할 수 있도록 condition(label)을 부여함
