@@ -237,7 +237,10 @@ loss만을 줄이려고 하기 때문에 한쪽 봉으로만 bias됨
 
 #### 해결책: Loss함수 개선
 - Wasserstein GAN
-- LS_GAN
+- LS_GAN : 얀ㅊ갸ㅡㅑㅜㅁ색dp ㅣㄷㅁㄴㅅ ㄴ볌ㄱㄷ ㅣㅐㄴㄴfmf wjrdyd
 
 #### CGAN(Conditinal GAN)
-DCGAN에 의해 생성된 이미지는 랜덤이므로, 특정 이미지를 제어할 수 있도록 condition(label)을 부여함
+DCGAN에 의해 생성된 이미지는 랜덤이므로, 특정 이미지를 제어할 수 있도록 condition을 부여함
+> Condition: label의 one-hot code  
+판별기: condition을 이미지와 같은 형태로 변형하여 이미지와 concatenate하여 input으로 공급  
+생성기: latent vector와 label을 결합하여 input으로 공급  
