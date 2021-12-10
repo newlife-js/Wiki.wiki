@@ -251,3 +251,19 @@ DCGAN에 의해 생성된 이미지는 랜덤이므로, 특정 이미지를 제�
 생성기는 동일하나, 판별기를 2개의 모델로 구성  
 참/거짓 구분(binary) + 이미지 라벨 판단(categorical)  
 label을 이미지에 concatenate하지 않고, 이미지에서의 출력이 sigmoid로 들어가기 전에 따로 분기하여 softmax로 출력하여 reak label과 비교  
+
+* CGAN, ACGAN으로는 원하는 정도로 기울어지고, 굵어진 숫자를 생성할 수는 없음  
+잠재공간에 정보들이 얽혀있기 때문에...
+
+#### InfoGAN
+잠재공간의 코드를 풀어서 정리해 **해석 가능한** z-vector를 추가 구성  
+Z=(z,c) z: noise vector(얽힌 코드), c: latent code(해석 가능)  
+생성기 입장에서는 z와 c를 구분하지 않음  
+loss 함수에 상호정보량 term 추가  
+상호정보량(mutual information): 두 확률변수의 의존성, 공유 entropy, I(X;Y) = D_KL(p(x,y)||p(x)p(y))  
+여기서는 I(c'; G(z,c))를 사용함, z,c로부터 생성된 이미지와 판별기 잠재코드 c'의 상호정보량
+
+#### Pix2Pix
+Image-to-Image Translation with CGAN  
+input 이미지를 새로운 domain으로 translation(스케치 -> real object 등)  
+
