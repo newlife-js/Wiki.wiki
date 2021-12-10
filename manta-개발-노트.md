@@ -21,7 +21,7 @@
     - ~~별점(vue-start-rating)~~
     - ~~map 사용할지 클릭하도록~~
     - ~~위치정보 이미지로부터 가져올지 선택(drop-down? -> photo upload칸으로 이동)~~
-    - 생물 엔터시 박스로 만들기
+    - ~~생물 엔터시 박스로 만들기~~
     - 투어 통합
  2) summary view
     - ~~logbook summary item 구현~~
