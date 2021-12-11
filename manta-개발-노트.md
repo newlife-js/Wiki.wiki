@@ -83,6 +83,7 @@
    - logbook meta 데이터만 관리할 수 있도록.. firebase function 사용해야 할듯..?
    - scroll to top(window.scrollTo(0,0))
    - firebase rule 만들기
+   - router 정보 store에 저장
 ***
 
 
