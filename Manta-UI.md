@@ -31,7 +31,8 @@ Vue.use(VCalendar, {
 
 #### Google map API
 [vue2-google-maps](https://www.npmjs.com/package/vue2-google-maps)
-[
+[picker](https://dev.to/shreyasmalewar/using-google-maps-api-for-location-picker-with-vue-2-g60)
+[info window](https://teunohooijer.com/2018/04/22/how-to-create-custom-markers-infowindows-with-vue2-google-maps/)
 
 ## 기타
 #### ion-icons
