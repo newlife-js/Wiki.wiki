@@ -32,7 +32,26 @@ router.afterEach(() => {
 ```
 
 ***
-## 2) 기타
+## 2) Javascript 문법
+### Array
+#### array concat
+```js
+newArray = arra1.concat(array2);
+newArray = arra1.concat(array2.filter((item) => array1.indexOf(item) === -1 && item !== '')); // 중복 제거
+```
+
+#### array 중복제거
+```js
+newArray = Array.from(new Set(array))
+```
+
+#### array 판별
+```js
+Array.isArray(array1)
+```
+
+***
+## 3) 기타
  
 #### * window.addEventListener에서 callback 함수를 화살표함수로 쓰지 않으면 this.~ 가 안 먹힘
 ```js
