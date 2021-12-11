@@ -57,11 +57,11 @@
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
-   - geocoding ??
+   - ~~geocoding~~
    - ~~컴포넌트화~~
-   - customized marker: diving point 표시(이름, 별점)
-   - view 구현
-   - handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)
+   - ~~customized marker: diving point 표시(이름, 별점)~~
+   - ~~view 구현~~
+   - ~~handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)~~
 
 ### 6. sidebar 구현
    - ~~틀 구현~~
@@ -81,7 +81,7 @@
    - ~~ionic 사용~~
    - ~~cookie 적용~~
    - logbook meta 데이터만 관리할 수 있도록.. firebase function 사용해야 할듯..?
-   - scroll to top(window.scrollTo(0,0)
+   - scroll to top(window.scrollTo(0,0))
    - firebase rule 만들기
 ***
 
