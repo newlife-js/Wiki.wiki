@@ -47,3 +47,7 @@ Unknown custom element라는 warning이 뜸
 .thin {
   --ionicon-stroke-width: 8px;
 }
+
+### element 함수
+#### myElement.focus() // input Tag에 커서 가도록
+#### myElement.scrollIntoView({block:'start'}) // element 위치로 스크롤 이동(스크롤의 시작 위치가)
