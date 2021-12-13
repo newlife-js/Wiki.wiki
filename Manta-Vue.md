@@ -88,3 +88,7 @@ function mode를 쓰지 않고 true만 넣으면 params가 들어감
       props: route => ({ ...route.query }),
     },
 ```
+
+#### nested router & named router
+두 개 이상의 router-view 쓰는 방법  
+[참고](http://gameb.co.kr/72)
