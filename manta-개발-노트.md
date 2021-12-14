@@ -52,8 +52,7 @@
    - ~~spotlight.js 사용~~
    - ~~hover~~
    - ~~삭제 및 view button~~
-   - EXIF 사용해서 이미지 장소 정보 등 가져오기
-   - photo 방향 맞추기
+   - ~~EXIF 사용해서 이미지 장소 정보 등 가져오기~~
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
