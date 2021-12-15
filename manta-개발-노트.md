@@ -38,10 +38,6 @@
  3) detail view
     - ~~logbook detail~~
     - 생물 도감 연동
- 4) tour 통합 register 및 view
-    - log -> 추천 기능(별점 평균, log수 등)
-    - view에서는 전체 사진 보여주도록
-    - 시기 별 나타낼 수 있도록..
 ### 3. Buddy 기능 구현
    - ~~database: user -> buddyList~~
    - ~~add 버튼 추가~~
@@ -70,6 +66,16 @@
 ### 7. Profile
    - profile summary
    - tour 및 로그북 보여주기
+### 8. Tour
+    - register
+    - summary view
+    - detail view
+    - log -> 추천 기능(별점 평균, log수 등)
+    - cascade
+### 9. Calendar
+    - 연도별
+    - 월별
+### 10. 사진 view
 
 ### 기타
    - ~~spinner 추가~~  
@@ -83,6 +89,7 @@
    - scroll to top(window.scrollTo(0,0))
    - firebase rule 만들기
    - ~~router 정보 store에 저장~~
+   - 공통 함수 refactoring
 ***
 
 
