@@ -76,10 +76,11 @@
 ### 10. 사진 view
 
 ### 11. refactoring
-   - like 공통함수로 만들기
-   - upload image 공통함수로 만들기
+   - ~~like 공통함수로 만들기~~
+   - ~~upload image 공통함수로 만들기~~
    - ~~naming 간소화(firebase 용량 위해)~~   
    - ~~image url 간소화(firebase 용량 위해)~~
+   - ~~logbook은 공통, log / tour로 나눠지도록 수정~~
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
