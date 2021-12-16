@@ -77,6 +77,11 @@
     - 월별
 ### 10. 사진 view
 
+### 11. refactoring
+    - like 공통함수로 만들기
+    - upload image 공통함수로 만들기
+    - ~~naming 간소화(firebase 용량 위해)~~   
+    - ~~image url 간소화(firebase 용량 위해)~~
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
@@ -89,7 +94,6 @@
    - scroll to top(window.scrollTo(0,0))
    - firebase rule 만들기
    - ~~router 정보 store에 저장~~
-   - 공통 함수 refactoring
 ***
 
 
