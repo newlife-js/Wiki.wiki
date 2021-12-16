@@ -57,31 +57,29 @@
    - ~~customized marker: diving point 표시(이름, 별점)~~
    - ~~view 구현~~
    - ~~handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)~~
-
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - 스타일링
    - ~~map / logbook / buddy~~
-
 ### 7. Profile
    - profile summary
    - tour 및 로그북 보여주기
 ### 8. Tour
-    - register
-    - summary view
-    - detail view
-    - log -> 추천 기능(별점 평균, log수 등)
-    - cascade
+   - register
+   - summary view
+   - detail view
+   - log -> 추천 기능(별점 평균, log수 등)
+   - cascade
 ### 9. Calendar
-    - 연도별
-    - 월별
+   - 연도별
+   - 월별
 ### 10. 사진 view
 
 ### 11. refactoring
-    - like 공통함수로 만들기
-    - upload image 공통함수로 만들기
-    - ~~naming 간소화(firebase 용량 위해)~~   
-    - ~~image url 간소화(firebase 용량 위해)~~
+   - like 공통함수로 만들기
+   - upload image 공통함수로 만들기
+   - ~~naming 간소화(firebase 용량 위해)~~   
+   - ~~image url 간소화(firebase 용량 위해)~~
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
