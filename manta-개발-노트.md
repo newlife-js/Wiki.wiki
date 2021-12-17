@@ -22,7 +22,8 @@
     - ~~map 사용할지 클릭하도록~~
     - ~~위치정보 이미지로부터 가져올지 선택(drop-down? -> photo upload칸으로 이동)~~
     - ~~생물 엔터시 박스로 만들기~~
-    - 투어 통합
+    - ~~등록 시에 tour document 만들고, collection에 기본 정보만 추가~~
+    - edit 시에 tour collection 수정되도록 해야함.
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
@@ -65,11 +66,12 @@
    - profile summary
    - tour 및 로그북 보여주기
 ### 8. Tour
-   - register
-   - summary view
+   - ~~register~~
+   - ~~summary view~~
    - detail view
    - log -> 추천 기능(별점 평균, log수 등)
    - cascade
+   - tour meta정보 저장
 ### 9. Calendar
    - 연도별
    - 월별
