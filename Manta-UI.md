@@ -18,6 +18,10 @@ Vue.use(VCalendar, {
   componentPrefix: 'vc',  // Use <vc-calendar /> instead of <v-calendar />
 });
 ```
+※ methods에서 날짜를 바꿔줘도 달력에서는 적용이 안되는 문제가 있음... range를 computed에 넣고, computed에 들어가는 속성을 바꿔줘야 함...   
+클릭으로 날짜 바뀔 때 또 에러나서.. computed할 때 setter에서 그 속성까지 바꿔주도록 해줌...  
+날짜가 바뀌어도, 달력 page가 안바뀜.. :from-page에 month, year 계산해서 넘겨줘야...  
+
 
 
 #### spinner
