@@ -69,7 +69,7 @@
    - ~~register~~
    - ~~summary view~~
    - detail view
-   - log -> 추천 기능(별점 평균, log수 등)
+   - ~~log -> 추천 기능(별점 평균, log수 등)~~
    - cascade
    - tour meta정보 저장
 ### 9. Calendar
