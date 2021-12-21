@@ -23,7 +23,7 @@
     - ~~위치정보 이미지로부터 가져올지 선택(drop-down? -> photo upload칸으로 이동)~~
     - ~~생물 엔터시 박스로 만들기~~
     - ~~등록 시에 tour document 만들고, collection에 기본 정보만 추가~~
-    - edit 시에 tour collection 수정되도록 해야함.
+    - ~~edit 시에 tour collection 수정되도록 해야함~~
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
@@ -58,6 +58,8 @@
    - ~~customized marker: diving point 표시(이름, 별점)~~
    - ~~view 구현~~
    - ~~handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)~~
+   - tour meta 불러와서.. tour별로 보여주기(아이콘 다르게 골라보자)
+   - tour 클릭 시 log 보여주기
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - 스타일링
@@ -68,13 +70,25 @@
 ### 8. Tour
    - ~~register~~
    - ~~summary view~~
-   - detail view
+   - ~~detail view~~
    - ~~log -> 추천 기능(별점 평균, log수 등)~~
    - cascade
-   - tour meta정보 저장
+   - ~~tour meta정보 저장~~
+   - log 클릭 시 detail 이동 / 없을 시에는 register로
 ### 9. Calendar
+   - 들어갈 때 tour meta 다 불러오기(너무 많은가...?)
    - 연도별
+     - 연도별 tour meta 불러오기
+     - 클릭 시 월별 표시(default는 최신 연도..?)
+     - 있는 연도만 표시하는 checkbox 만들기
    - 월별
+     - 월별 tour meta 불러오기
+     - 클릭 시 tourName 표시(default는 최신 월..?)
+   - tourName 목록 표시
+     - 클릭 시 tour detail 펼쳐지도록
+     - 추가로 log 목록 표시(meta 불러오기)
+   - log 목록 표시
+     - 클릭 시 log detail 펼쳐지도록(db에서 가져와야..?)
 ### 10. 사진 view
 
 ### 11. refactoring
@@ -91,10 +105,11 @@
    - ~~v-modal 만들기 [참고](https://www.npmjs.com/package/vue-js-modal)~~
    - ~~ionic 사용~~
    - ~~cookie 적용~~
-   - logbook meta 데이터만 관리할 수 있도록.. firebase function 사용해야 할듯..?
+   - ~~logbook meta 데이터만 관리할 수 있도록..~~
    - scroll to top(window.scrollTo(0,0))
    - firebase rule 만들기
    - ~~router 정보 store에 저장~~
+   - edit -> detail : beforeRouteLeave 써서 query 넘기자..
 ***
 
 
