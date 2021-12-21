@@ -12,7 +12,7 @@
     - ~~userVue 따로 빼서 user 정보 관리하기~~  
     - ~~vuex user 따로 빼기~~
  5) DB 저장
-### 2. LogBook
+### 2. Log
  1) register
     - ~~틀 구성~~  
     - ~~multiple 사진 업로드 및 preview~~  
@@ -75,6 +75,7 @@
    - cascade
    - ~~tour meta정보 저장~~
    - log 클릭 시 detail 이동 / 없을 시에는 register로
+   - tourName 체크
 ### 9. Calendar
    - 들어갈 때 tour meta 다 불러오기(너무 많은가...?)
    - 연도별
@@ -110,6 +111,7 @@
    - firebase rule 만들기
    - ~~router 정보 store에 저장~~
    - edit -> detail : beforeRouteLeave 써서 query 넘기자..
+   - excel import 기능
 ***
 
 
