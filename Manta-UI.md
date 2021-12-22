@@ -23,7 +23,6 @@ Vue.use(VCalendar, {
 날짜가 바뀌어도, 달력 page가 안바뀜.. :from-page에 month, year 계산해서 넘겨줘야...  
 
 
-
 #### spinner
 [참고](https://www.npmjs.com/package/vue-spinner)
 
@@ -37,6 +36,15 @@ Vue.use(VCalendar, {
 [vue2-google-maps](https://www.npmjs.com/package/vue2-google-maps)  
 [picker](https://dev.to/shreyasmalewar/using-google-maps-api-for-location-picker-with-vue-2-g60)  
 [info window](https://teunohooijer.com/2018/04/22/how-to-create-custom-markers-infowindows-with-vue2-google-maps/)  
+
+## 3) CSS
+### and
+여러 클래스가 같은 style 가지고 싶을 때는 ,로 연결  
+``` .class1, .class2 {} ```
+### :not 
+여러 클래스를 가진 element에 대해서, 클래스1은 가졌지만 클래스2는 가지지 않은 element에 대해서만 style을 적용하고 싶은 경우에는  
+``` .class1:not(.class2) { }```  
+:not 앞에 띄어쓰기 넣으면 class1의 자식 element 중 class2가 없는 애들에게 적용되니 주의  
 
 ## 기타
 #### ion-icons
@@ -57,3 +65,4 @@ Unknown custom element라는 warning이 뜸
 myElement.focus() // input Tag에 커서 가도록
 myElement.scrollIntoView({block:'start'}) // element 위치로 스크롤 이동(스크롤의 시작 위치가)
 ```
+
