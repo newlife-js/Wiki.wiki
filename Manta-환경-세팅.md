@@ -29,6 +29,10 @@ plugins: [new VueLoaderPlugin()]
 <script> src="./dist/bundle.js"></script> 
 ```
 
+* HtmlExtractPlugin 사용 시에, inject:false 옵션을 넣어주지 않으면, bundle.js가 두 번 들어가게 되어서 두 번 실행됨  
+
+
+
 #### 3. bootstrap
 ```
 npm i bootstrap @popperjs/core jquery -D
