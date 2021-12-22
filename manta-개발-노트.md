@@ -74,22 +74,22 @@
    - ~~log -> 추천 기능(별점 평균, log수 등)~~
    - cascade
    - ~~tour meta정보 저장~~
-   - log 클릭 시 detail 이동 / 없을 시에는 register로
+   - ~~log 클릭 시 detail 이동 / 없을 시에는 register로~~
    - tourName 체크
 ### 9. Calendar
-   - 들어갈 때 tour meta 다 불러오기(너무 많은가...?)
+   - ~~들어갈 때 tour meta 다 불러오기(너무 많은가...?)~~
    - 연도별
-     - 연도별 tour meta 불러오기
-     - 클릭 시 월별 표시(default는 최신 연도..?)
+     - ~~연도별 tour meta 불러오기~~
+     - ~~클릭 시 월별 표시(default는 최신 연도..?)~~
      - 있는 연도만 표시하는 checkbox 만들기
    - 월별
-     - 월별 tour meta 불러오기
-     - 클릭 시 tourName 표시(default는 최신 월..?)
+     - ~~월별 tour meta 불러오기~~
+     - ~~클릭 시 tourName 표시(default는 최신 월..?)~~
    - tourName 목록 표시
-     - 클릭 시 tour detail 펼쳐지도록
-     - 추가로 log 목록 표시(meta 불러오기)
+     - ~~클릭 시 tour detail 펼쳐지도록~~
+     - ~~추가로 log 목록 표시(meta 불러오기)~~
    - log 목록 표시
-     - 클릭 시 log detail 펼쳐지도록(db에서 가져와야..?)
+     - ~~클릭 시 log detail 펼쳐지도록(db에서 가져옴)~~
 ### 10. 사진 view
    - 최근
    - 투어 별
@@ -112,7 +112,6 @@
    - scroll to top(window.scrollTo(0,0))
    - firebase rule 만들기
    - ~~router 정보 store에 저장~~
-   - edit -> detail : beforeRouteLeave 써서 query 넘기자..
    - excel import 기능
 ***
 
