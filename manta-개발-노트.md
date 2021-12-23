@@ -114,6 +114,7 @@
    - ~~router 정보 store에 저장~~
    - excel import 기능
    - flaticon attribution 추가
+   - store tourMeta 분리 ? view별 분리?
 ***
 
 
