@@ -58,8 +58,8 @@
    - ~~customized marker: diving point 표시(이름, 별점)~~
    - ~~view 구현~~
    - ~~handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)~~
-   - tour meta 불러와서.. tour별로 보여주기(아이콘 다르게 골라보자)
-   - tour 클릭 시 log 보여주기
+   - ~~tour meta 불러와서.. tour별로 보여주기(아이콘 다르게 골라보자)~~
+   - ~~tour 클릭 시 log 보여주기~~
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - 스타일링
@@ -109,10 +109,11 @@
    - ~~ionic 사용~~
    - ~~cookie 적용~~
    - ~~logbook meta 데이터만 관리할 수 있도록..~~
-   - scroll to top(window.scrollTo(0,0))
+   - ~~scroll to top(window.scrollTo(0,0))~~
    - firebase rule 만들기
    - ~~router 정보 store에 저장~~
    - excel import 기능
+   - flaticon attribution 추가
 ***
 
 
