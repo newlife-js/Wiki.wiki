@@ -31,6 +31,17 @@ router.afterEach(() => {
 })
 ```
 
+### rootState
+store의 action에서 다른 state를 접근하려면 rootState를 사용해야 함  
+(action에서만 됨...)
+```js
+FETCH_FEED_TOURS({ commit, rootState }, limitCount=this.state.tourInitialCount) {
+      const buddyList = rootState.user.buddyList;
+      const myUid = rootState.user.user.uid;
+      return fetchTours(buddyList.concat(myUid), limitCount, false).then((tours) => commit('SET_FEED_TOURS', tours));
+},
+```
+
 ***
 ## 2) Javascript 문법
 ### Array
