@@ -45,6 +45,7 @@
    - ~~buddy 게시물 보기~~
    - ~~show, delete 추가~~
    - ~~add delete시 modal 띄우기~~
+   - buddy page에 검색 넣기
 ### 4. photo view 기능 구현
    - ~~spotlight.js 사용~~
    - ~~hover~~
@@ -60,6 +61,8 @@
    - ~~handleMapclick, handleMarkerdrag(using google maps api for location picker with vue 2)~~
    - ~~tour meta 불러와서.. tour별로 보여주기(아이콘 다르게 골라보자)~~
    - ~~tour 클릭 시 log 보여주기~~
+   - ~~zIndex 설정~~
+   - ~~marker size를 zoom에 reactive하게~~
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - 스타일링
@@ -100,6 +103,7 @@
    - ~~naming 간소화(firebase 용량 위해)~~   
    - ~~image url 간소화(firebase 용량 위해)~~
    - ~~logbook은 공통, log / tour로 나눠지도록 수정~~
+   - ~~TourLogDetail: tourDetail + logDeteail~~
 ### 기타
    - ~~spinner 추가~~  
    - ~~vuex 적용(어려웠음 ㅜㅜ)~~  
