@@ -62,6 +62,27 @@ Array.isArray(array1)
 ```
 
 ***
+
+#### array 동기 병렬 처리
+동기 동작을 forEach 안에서 할 경우에는 동기처리가 되지 않음.  
+Promise.all 문법 사용해야 함
+```js
+const fetchLogs = async (uidList, limitCount) => {
+  let docs = [];
+  const selectQuery = query(collection(db, `log`), where("uid", "in", uidList || []), orderBy("mAt", "desc"), limit(limitCount));
+  const querySnapshot = await getDocs(selectQuery);
+  const promises = querySnapshot.docs.map(doc => convertLogbookDocument(doc, 'log'));
+  docs = await Promise.all(promises);
+  return docs;
+}
+
+const convertLogbookDocument = async (doc, collection) => {
+  const logbook = decodeObjectKeys(doc.data());
+  const imageList = await getImageList(`${collection}/${logbook.uid}/${doc.id}`);
+  return {id: doc.id, imageURLs: imageList, ...logbook};
+}
+```
+[참고](https://lavrton.com/javascript-loops-how-to-handle-async-await-6252dd3c795/)
 ## 3) 기타
  
 #### * window.addEventListener에서 callback 함수를 화살표함수로 쓰지 않으면 this.~ 가 안 먹힘
