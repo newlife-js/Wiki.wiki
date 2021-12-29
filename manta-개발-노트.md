@@ -24,6 +24,7 @@
     - ~~생물 엔터시 박스로 만들기~~
     - ~~등록 시에 tour document 만들고, collection에 기본 정보만 추가~~
     - ~~edit 시에 tour collection 수정되도록 해야함~~
+    - key check
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
