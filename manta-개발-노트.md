@@ -24,7 +24,6 @@
     - ~~생물 엔터시 박스로 만들기~~
     - ~~등록 시에 tour document 만들고, collection에 기본 정보만 추가~~
     - ~~edit 시에 tour collection 수정되도록 해야함~~
-    - key check
  2) summary view
     - ~~logbook summary item 구현~~
     - ~~data load~~ 
@@ -46,7 +45,7 @@
    - ~~buddy 게시물 보기~~
    - ~~show, delete 추가~~
    - ~~add delete시 modal 띄우기~~
-   - buddy page에 검색 넣기
+   - ~~buddy page에 검색 넣기~~
 ### 4. photo view 기능 구현
    - ~~spotlight.js 사용~~
    - ~~hover~~
@@ -96,8 +95,8 @@
      - ~~클릭 시 log detail 펼쳐지도록(db에서 가져옴)~~
 ### 10. 사진 view
    - 최근
-   - 투어 별
-   - 투어 선택 시 log 별
+   - ~~투어 별~~
+   - ~~투어 선택 시 log 별~~
 ### 11. refactoring
    - ~~like 공통함수로 만들기~~
    - ~~upload image 공통함수로 만들기~~
