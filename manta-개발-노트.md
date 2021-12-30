@@ -65,7 +65,7 @@
    - ~~marker size를 zoom에 reactive하게~~
 ### 6. sidebar 구현
    - ~~틀 구현~~
-   - 스타일링
+   - ~~스타일링~~
    - ~~map / logbook / buddy~~
 ### 7. Profile
    - profile summary
@@ -78,13 +78,12 @@
    - cascade
    - ~~tour meta정보 저장~~
    - ~~log 클릭 시 detail 이동 / 없을 시에는 register로~~
-   - tourName 체크
+   - ~~tourName 체크~~
 ### 9. Calendar
    - ~~들어갈 때 tour meta 다 불러오기(너무 많은가...?)~~
    - 연도별
      - ~~연도별 tour meta 불러오기~~
      - ~~클릭 시 월별 표시(default는 최신 연도..?)~~
-     - 있는 연도만 표시하는 checkbox 만들기
    - 월별
      - ~~월별 tour meta 불러오기~~
      - ~~클릭 시 tourName 표시(default는 최신 월..?)~~
