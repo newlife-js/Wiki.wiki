@@ -51,6 +51,8 @@
    - ~~hover~~
    - ~~삭제 및 view button~~
    - ~~EXIF 사용해서 이미지 장소 정보 등 가져오기~~
+   - 이름 border 버그 수정
+   - 투어 오픈 시 스크롤 기능
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
