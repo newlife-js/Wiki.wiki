@@ -78,7 +78,7 @@
    - ~~summary view~~
    - ~~detail view~~
    - ~~log -> 추천 기능(별점 평균, log수 등)~~
-   - cascade
+   - ~~cascade~~
    - ~~tour meta정보 저장~~
    - ~~log 클릭 시 detail 이동 / 없을 시에는 register로~~
    - ~~tourName 체크~~
@@ -121,6 +121,7 @@
    - excel import 기능
    - flaticon attribution 추가
    - store tourMeta 분리 ? view별 분리?
+   - 댓글 기능
 ***
 
 
