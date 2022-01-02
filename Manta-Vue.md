@@ -125,6 +125,12 @@ function mode를 쓰지 않고 true만 넣으면 params가 들어감
 두 개 이상의 router-view 쓰는 방법  
 [참고](http://gameb.co.kr/72)
 
-### watch는 배열 내부의 변화는 감지하지 못한다.
+#### watch는 배열 내부의 변화는 감지하지 못한다.
 deep 옵션을 사용해야 하는데, 3.x버전부터 지원하는가보다..  
 [참고](https://ui.toast.com/weekly-pick/ko_20190307)
+
+#### input file에서 같은 file을 반복해서 넣을 때 @change event trigger되지 않음.
+input value를 reset해줘야 함
+```js
+this.$refs.images.value = null;
+```
