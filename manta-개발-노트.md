@@ -8,6 +8,7 @@
     - 삭제 버튼 만들기
     - ~~photoname 변경(uid)~~ 
     - 기본 사진들 선택할 수 있도록 목록 제공
+    - 비밀번호 변경
  4) refactoring
     - ~~userVue 따로 빼서 user 정보 관리하기~~  
     - ~~vuex user 따로 빼기~~
@@ -52,7 +53,7 @@
    - ~~hover~~
    - ~~삭제 및 view button~~
    - ~~EXIF 사용해서 이미지 장소 정보 등 가져오기~~
-   - 이름 border 버그 수정
+   - ~~이름 border 버그 수정~~
    - 투어 오픈 시 스크롤 기능
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
@@ -66,6 +67,7 @@
    - ~~tour 클릭 시 log 보여주기~~
    - ~~zIndex 설정~~
    - ~~marker size를 zoom에 reactive하게~~
+   - 위치 정보 있는 tour만 가져오기
 ### 6. sidebar 구현
    - ~~틀 구현~~
    - ~~스타일링~~
