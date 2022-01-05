@@ -14,4 +14,4 @@ JavaScript 참고 자료
 
 * [Manta 개발 노트](https://github.com/newlife-js/Wiki/wiki/manta-%EA%B0%9C%EB%B0%9C-%EB%85%B8%ED%8A%B8)
 
-* [객체지향 Javascript]()
+* [객체지향 Javascript](https://github.com/newlife-js/Wiki/wiki/%EA%B0%9D%EC%B2%B4%EC%A7%80%ED%96%A5-Javascript)
