@@ -71,3 +71,7 @@ class Teacher extends Person {
 }
 
 ```
+
+#### Class 특징
+hoisting(define되기 전에는 사용x -> 맨 앞에 선언해야 함) 되지 않음.  
+덮어쓰기 안됨.  
