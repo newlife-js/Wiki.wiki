@@ -54,7 +54,7 @@
    - ~~삭제 및 view button~~
    - ~~EXIF 사용해서 이미지 장소 정보 등 가져오기~~
    - ~~이름 border 버그 수정~~
-   - 투어 오픈 시 스크롤 기능
+   - ~~투어 오픈 시 스크롤 기능~~
 ### 5. map 기능 구현
    - ~~google map 가져오기(vue2-google-maps)~~
    - ~~검색(GmapAutocomplete)~~
@@ -118,11 +118,10 @@
    - ~~cookie 적용~~
    - ~~logbook meta 데이터만 관리할 수 있도록..~~
    - ~~scroll to top(window.scrollTo(0,0))~~
-   - firebase rule 만들기
+   - ~~firebase rule 만들기~~
    - ~~router 정보 store에 저장~~
-   - excel import 기능
+   - ~~excel import 기능~~
    - flaticon attribution 추가
-   - store tourMeta 분리 ? view별 분리?
    - 댓글 기능
 ***
 
