@@ -75,6 +75,8 @@
 ### 7. Profile
    - profile summary
    - tour 및 로그북 보여주기
+   - tourmeta 10개만 불러오고, load all 버튼
+   - 정렬 오름/내림 설정
 ### 8. Tour
    - ~~register~~
    - ~~summary view~~
@@ -98,9 +100,10 @@
    - log 목록 표시
      - ~~클릭 시 log detail 펼쳐지도록(db에서 가져옴)~~
 ### 10. 사진 view
-   - 최근
    - ~~투어 별~~
    - ~~투어 선택 시 log 별~~
+   - tourmeta 10개만 불러오고, load all 버튼
+   - 정렬 오름/내림 설정
 ### 11. refactoring
    - ~~like 공통함수로 만들기~~
    - ~~upload image 공통함수로 만들기~~
