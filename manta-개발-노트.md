@@ -73,7 +73,7 @@
    - ~~스타일링~~
    - ~~map / logbook / buddy~~
 ### 7. Profile
-   - profile summary
+   - profile summary(최신 tour 날짜, max 로그수)
    - tour 및 로그북 보여주기
    - tourmeta 10개만 불러오고, load all 버튼
    - 정렬 오름/내림 설정
