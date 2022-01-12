@@ -87,6 +87,7 @@
    - ~~log 클릭 시 detail 이동 / 없을 시에는 register로~~
    - ~~tourName 체크~~
    - 지도 로딩 버튼 만들기
+   - log divingpoint 변경시 tour 에도 적용되도록
 ### 9. Calendar
    - ~~들어갈 때 tour meta 다 불러오기(너무 많은가...?)~~
    - 연도별
