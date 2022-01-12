@@ -128,6 +128,7 @@
    - ~~excel import 기능~~
    - flaticon attribution 추가
    - 댓글 기능
+   - mobile에서 router.back() 안되네...
 ***
 
 
