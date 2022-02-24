@@ -7,5 +7,5 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
  - 예측만으로 문제를 해결할 수 없는 문제에 더 중요
 
 #### Taxonomy
-**Intrinsic**: shallow decision tree와 같은 sparse 선형 모델과 같은 단순한 구조로 인해 해석 가능
-**Post Hoc%**: 모델 학습 후 해석 방법 적용(Permutation Feature Importance)
+**Intrinsic**: shallow decision tree와 같은 sparse 선형 모델과 같은 단순한 구조로 인해 해석 가능  
+**Post Hoc**: 모델 학습 후 해석 방법 적용(Permutation Feature Importance)
