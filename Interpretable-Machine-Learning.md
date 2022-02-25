@@ -37,4 +37,15 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
  - Forward Selection: 특성 하나로부터 시작해서, 가장 좋은 모델을 만드는 특성들을 하나씩 추가
  - Backward Selection: 모든 특성을 넣은 모델로부터 시작해서, 가장 좋은 모델을 만들도록 특성을 하나씩 제거
 
+##### 장점: 많은 분야에서 사용되기 때문에 높은 수준의 경험과 전문지식이 있고, 최적의 가중치를 확실히 알 수 있음.
+##### 단점: 오직 선형 관계만 나타낼 수 있음(비선형성/교호작용 x)
+
+#### 2. Logistic Regression
+ - 특성들의 선형결합에 로지스틱함수를 적용
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155637748-130851ff-9b00-4316-aa0d-1ad6b199faa8.png"/></kbd>
+ - 가중치 대신 odds ratio로 해석함
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155637959-9883e4cb-65c6-477f-a926-2ab6327017ee.png"/></kbd>
+
+##### 장점: 선형 회귀의 장점과 같음 + 확률값을 얻을 수 있음
+##### 단점: 교호작용 x, 하나의 특성이 두 클래스로 완전히 분리한다면 학습되지 않음
 
