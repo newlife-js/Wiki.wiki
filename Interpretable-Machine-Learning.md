@@ -50,6 +50,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 단점: 교호작용 x, 하나의 특성이 두 클래스로 완전히 분리한다면 학습되지 않음
 
 #### 3. GLM(Generalized Linear Model), GAM(Generalized Additive Model)
-**GLM**: 모든 결과값의 유형(비선형, 음수가 없는 유형 등)을 모델링하기 위해 확장시킨 선형 모델. 선형델과 기대값을 비선형 함수를 통해서 연결.
+**GLM**: 모든 결과값의 유형(비선형, 음수가 없는 유형 등)을 모델링하기 위해 확장시킨 선형 모델  
+선형델과 기대값을 비선형 함수를 통해서 연결  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155650127-c7dfd9ed-ba02-4d8a-849e-4e09881484df.png"/></kbd>
 
