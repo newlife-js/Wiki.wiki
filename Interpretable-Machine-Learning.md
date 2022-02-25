@@ -1,29 +1,29 @@
-## Interpretable Machine Learning
+# Interpretable Machine Learning
 by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 (번역 : [TooTouch](https://tootouch.github.io/IML/introduction/))
 
-### Interpretable Machine Learning의 중요성
+## Interpretable Machine Learning의 중요성
  - 머신러닝 모델을 신뢰하지 못하는 이유: accuracy와 같은 단일 평가 지표는 현실문제에 사용하기에 불완전한 지표이기 때문
  - 예측만으로 문제를 해결할 수 없는 문제에 더 중요
 
-### Taxonomy(분류)
+## Taxonomy(분류)
 **Intrinsic**: shallow decision tree와 같은 sparse 선형 모델과 같은 단순한 구조로 인해 해석 가능  
 **Post Hoc**: 모델 학습 후 해석 방법 적용(Permutation Feature Importance)
 
-### Scope of Interpretability
+## Scope of Interpretability
 전체론적 해석가능성: Hyperplane과 같은 결과로 해석.. (3차원 이상은 인간의 상상범위 밖)  
 모듈 수준에서 전체론적 해석가능성: 단일가중치로 해석(선형모델의 가중치)  
 단일 예측치에 대한 지역적 해석가능성: 하나의 x로 예측  
 
-### Evaluation of Interpretability
+## Evaluation of Interpretability
 어플리케이션 수준: 전문적인 실제 사용자에 의해 평가받는 것  
 인간 수준: 어플리케이션 수준을 단순화하여 전문가가 아닌 사용자가 평가하는 것
 기능 수준: 모델의 클래스가 이미 인간 수준의 평가에서 평가된 경우(짧은 트리일수록 설명력이 높다 등)
 
-### Interpretable Models
+## Interpretable Models
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155634970-c196d5f0-e653-4743-bf86-2647c15a2b43.png"/></kbd>
 
-#### 1. Linear Regression
+### 1. Linear Regression
 - 가중치들과 특성값의 곱으로 예측값에 대한 기여도를 설명
 - 비선형성이나 교호작용이 많은 경우에는 적절치 못함
 - 선형성은 설명을 더 일반적이고 간단하게 만듦
@@ -40,7 +40,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 많은 분야에서 사용되기 때문에 높은 수준의 경험과 전문지식이 있고, 최적의 가중치를 확실히 알 수 있음.
 ##### 단점: 오직 선형 관계만 나타낼 수 있음(비선형성/교호작용 x)
 
-#### 2. Logistic Regression
+### 2. Logistic Regression
  - 특성들의 선형결합에 로지스틱함수를 적용  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155637748-130851ff-9b00-4316-aa0d-1ad6b199faa8.png"/></kbd>
  - 가중치 대신 odds ratio로 해석함  
@@ -49,7 +49,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 선형 회귀의 장점과 같음 + 확률값을 얻을 수 있음
 ##### 단점: 교호작용 x, 하나의 특성이 두 클래스로 완전히 분리한다면 학습되지 않음
 
-#### 3. GLM(Generalized Linear Model), GAM(Generalized Additive Model)
+### 3. GLM(Generalized Linear Model), GAM(Generalized Additive Model)
 **GLM**: 모든 결과값의 유형(비선형, 음수가 없는 유형 등)을 모델링하기 위해 확장시킨 선형 모델  
 선형델과 기대값을 비선형 함수를 통해서 연결  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155650127-c7dfd9ed-ba02-4d8a-849e-4e09881484df.png"/></kbd>
