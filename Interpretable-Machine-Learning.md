@@ -40,6 +40,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 많은 분야에서 사용되기 때문에 높은 수준의 경험과 전문지식이 있고, 최적의 가중치를 확실히 알 수 있음.
 ##### 단점: 오직 선형 관계만 나타낼 수 있음(비선형성/교호작용 x)
 
+
 ### 2. Logistic Regression
  - 특성들의 선형결합에 로지스틱함수를 적용  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155637748-130851ff-9b00-4316-aa0d-1ad6b199faa8.png"/></kbd>
@@ -49,8 +50,18 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 선형 회귀의 장점과 같음 + 확률값을 얻을 수 있음
 ##### 단점: 교호작용 x, 하나의 특성이 두 클래스로 완전히 분리한다면 학습되지 않음
 
+
 ### 3. GLM(Generalized Linear Model), GAM(Generalized Additive Model)
-**GLM**: 모든 결과값의 유형(비선형, 음수가 없는 유형 등)을 모델링하기 위해 확장시킨 선형 모델  
+**GLM**: 모든 결과값의 유형(비가우시안 분포, 음수가 없는 유형 등)을 모델링하기 위해 확장시킨 선형 모델  
 선형델과 기대값을 비선형 함수를 통해서 연결  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155650127-c7dfd9ed-ba02-4d8a-849e-4e09881484df.png"/></kbd>
 
+**GAM**: 가중치 합이 아닌, 각각의 특성별로 임의의 함수를 적용한 값의 합으로 모델링(비선형 해결 위해)
+
+##### 장점: 많은 곳에서 사용되고 있음, 해석성을 일부 유지하면서 유연한 모델로 원활하게 전환 가능
+##### 단점: 선형 모델의 너무 많은 부분을 수정하면 모델을 해석할 수 없게 됨.
+
+
+### 4. Decision Tree
+
+##### 
