@@ -22,3 +22,19 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 ### Interpretable Models
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155634970-c196d5f0-e653-4743-bf86-2647c15a2b43.png"/></kbd>
+
+#### 1. Linear Regression
+- 가중치들과 특성값의 곱으로 예측값에 대한 기여도를 설명
+- 비선형성이나 교호작용이 많은 경우에는 적절치 못함
+- 선형성은 설명을 더 일반적이고 간단하게 만듦
+
+* 너무 많은 특성들이 존재할 경우에는 선형 모델로 학습할 수 없음. -> sparsity를 적용
+##### 1) Lasso: 큰 가중치 합에 페널티를 부과해, 많은 특성들의 가중치들을 0으로 만드는 정규화 방법
+##### 2) 전처리
+ - 전문적인 지식을 이용해 **수동적으로 특성 선택**
+ - 특성과 목표값 간의 **상관관계가 임계값을 넘는 경우 선택**(특성이 서로 독립적이라고 가정)
+##### 3) 단계적(step-wise)
+ - Forward Selection: 특성 하나로부터 시작해서, 가장 좋은 모델을 만드는 특성들을 하나씩 추가
+ - Backward Selection: 모든 특성을 넣은 모델로부터 시작해서, 가장 좋은 모델을 만들도록 특성을 하나씩 제거
+
+
