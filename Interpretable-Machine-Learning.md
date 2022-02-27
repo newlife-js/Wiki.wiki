@@ -28,7 +28,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 - 비선형성이나 교호작용이 많은 경우에는 적절치 못함
 - 선형성은 설명을 더 일반적이고 간단하게 만듦
 
-* 너무 많은 특성들이 존재할 경우에는 선형 모델로 학습할 수 없음. -> sparsity를 적용
+■ 너무 많은 특성들이 존재할 경우에는 선형 모델로 학습할 수 없음. -> sparsity를 적용
 ##### 1) Lasso: 큰 가중치 합에 페널티를 부과해, 많은 특성들의 가중치들을 0으로 만드는 정규화 방법
 ##### 2) 전처리
  - 전문적인 지식을 이용해 **수동적으로 특성 선택**
@@ -72,8 +72,8 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 ### 5. Decision Rules
 - If-Then 구조로 예측하는 방식
-* support : 규칙 조건이 적용되는 관측지의 백분율(지원하는 범위)
-* accuracy: 규칙이 올바른 클래스를 예측하는 비율
+■ support : 규칙 조건이 적용되는 관측지의 백분율(지원하는 범위)
+■ accuracy: 규칙이 올바른 클래스를 예측하는 비율
 
 #### 1) OneR: 단일 특성에서 규칙을 학습
  - 적절한 간격을 선택하여 연속형 특성을 범주화
@@ -109,4 +109,4 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 - Model flexibility(어느 모델이든 적용 가능), Explanation flexibility(특정 form의 설명에 국한되지 않음), Representation flexibility(설명하는 모델 별로 다른 feature representation을 사용)  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155904189-a5e93d84-43c9-4606-b96f-1655b49fd439.png"/></kbd>
 
-* Example-based Explanation: 모델을 설명하기 위해 특정 dataset을 선택(model-agnostic에서는 feature의 summary를 create)
+■ Example-based Explanation: 모델을 설명하기 위해 특정 dataset을 선택(model-agnostic에서는 feature의 summary를 create)
