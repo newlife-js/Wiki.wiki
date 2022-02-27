@@ -106,6 +106,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ## Model-Agnostic Methods
 - 모델의 학습과 설명을 분리시켜, 학습의 종류에 제한되지 않은 설명을 제공하는 방법
 - 해석 가능한 모델만을 사용하기에는 성능이 떨어져서...
-- Model flexibility(어느 모델이든 적용 가능), Explanation flexibility(특정 form의 설명에 국한되지 않음), Representation flexibility(설명하는 모델 별로 다른 feature representation을 사용)
+- Model flexibility(어느 모델이든 적용 가능), Explanation flexibility(특정 form의 설명에 국한되지 않음), Representation flexibility(설명하는 모델 별로 다른 feature representation을 사용)  
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155904189-a5e93d84-43c9-4606-b96f-1655b49fd439.png"/></kbd>
 
-
+* Example-based Explanation: 모델을 설명하기 위해 특정 dataset을 선택(model-agnostic에서는 feature의 summary를 create)
