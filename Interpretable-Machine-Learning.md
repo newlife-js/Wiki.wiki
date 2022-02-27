@@ -91,3 +91,21 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 
 ### 6. RuleFit
+- 의사결정 규칙의 형태로 자동으로 탐지된 상호작용 효과를 포함하는 희소 선형 모델을 학습
+- 의사 결정 트리에서 상호작용을 고려한 새 특성을 자동으로 생성
+- 앙상블 등을 이용해서 최대한 만은 규칙을 만듦(노드의 예측값은 버리고, 분할 조건만 사용)
+- 만들어진 규칙들과 기존 특성을 사용해 희소 선형 모델을 만들어 가중치 추정치를 얻음
+- Lasso 모델의 가중치에 선형 항의 표준편차를 곱해서 특성 중요도를 얻음
+
+##### 예시
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155902742-b4ae35ab-6744-4d9a-92a4-68c9e058e7e1.png"/></kbd>
+
+##### 장점: 특성 상호작용을 자동으로 추가(비선형 관계 모델링), 분류 및 회귀 모두 커버 가능, 로컬 해석성 향상(개별 관측치에는 소수의 규칙만 적용)
+##### 단점: 많은 규칙을 만들어서 해석성이 저하될 수 있음.
+
+## Model-Agnostic Methods
+- 모델의 학습과 설명을 분리시켜, 학습의 종류에 제한되지 않은 설명을 제공하는 방법
+- 해석 가능한 모델만을 사용하기에는 성능이 떨어져서...
+- Model flexibility(어느 모델이든 적용 가능), Explanation flexibility(특정 form의 설명에 국한되지 않음), Representation flexibility(설명하는 모델 별로 다른 feature representation을 사용)
+
+
