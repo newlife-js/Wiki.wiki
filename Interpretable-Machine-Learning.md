@@ -124,6 +124,8 @@ PDP는 training set에 대하여 S의 값에 따라 생성되는 결과의 평�
 ##### Feature Importance
 PDP의 average curve로부터의 deviation이 클수록 중요도가 높음  
 
-##### 장점: 직관적, 
+##### 장점: 직관적, 해석이 명확, 구현하기 쉬움
+##### 단점: 현실적인 최대 특성 수가 2개(3D까지밖에 표현이 안되므로), 독립성 가정이 필요, 평균으로 인한 특이값 효과 숨겨짐
 
 
+#### 2) Accumulated Local
