@@ -115,5 +115,15 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 머신러닝 모델의 average behavior를 describe하는 방법  
 
 #### 1) Partial Dependence Plot(PDP)
-1~2가지 특성이 예측 결과에 미치는 marginal effect를 보여주는 방법
+1~2가지 특성이 예측 결과에 미치는 marginal effect를 보여주는 방법  
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155912437-4ecd8a89-755f-4a9d-81e8-3116e5c71df5.png"/></kbd>
+S는 관심 있는 특성의 집합(1~2개)이며, C는 머신러닝 모델에 사용된 다른 특성들(S의 특성들과는 상관관계 없다는 가정)  
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155912592-4801de5a-52e1-4af3-a140-bdc657336203.png"/></kbd>
+PDP는 training set에 대하여 S의 값에 따라 생성되는 결과의 평균을 그림  
+
+##### Feature Importance
+PDP의 average curve로부터의 deviation이 클수록 중요도가 높음  
+
+##### 장점: 직관적, 
+
 
