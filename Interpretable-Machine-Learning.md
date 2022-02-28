@@ -145,4 +145,12 @@ Feature간 상관관계를 측정하기 위함
 ■ H-statistics: 두 특성간 or 한 특성과 나머지 특성들의 interaction을 partial dependence를 사용하여 측정한 통계량
 
 ##### 장점: PD를 기반으로 함, 의미있는 해석력을 갖는다, 차원이 없어서 특성간/모델간 비교 가능, 모든 종류의 interaction 탐지
-##### 단점: 연산량 많음, 샘플에 따라 결과 달라짐, 
+##### 단점: 연산량 많음, 샘플에 따라 결과 달라짐
+
+
+#### 4) Functional Decomposition
+고차원 함수를 각각의 feature effect와 interaction effect의 합으로 나타내는 것.  
+
+■ (Generalized) Functional ANOVA
+■ ALE
+■ Statistical Regression Models
