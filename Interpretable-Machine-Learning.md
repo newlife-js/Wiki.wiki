@@ -110,3 +110,10 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155904189-a5e93d84-43c9-4606-b96f-1655b49fd439.png"/></kbd>
 
 ■ Example-based Explanation: 모델을 설명하기 위해 특정 dataset을 선택(model-agnostic에서는 feature의 summary를 create)
+
+### Global Model-Agnostic Methods
+머신러닝 모델의 average behavior를 describe하는 방법  
+
+#### 1) Partial Dependence Plot(PDP)
+1~2가지 특성이 예측 결과에 미치는 marginal effect를 보여주는 방법
+
