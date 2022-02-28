@@ -114,6 +114,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ### Global Model-Agnostic Methods
 머신러닝 모델의 average behavior를 describe하는 방법  
 
+
 #### 1) Partial Dependence Plot(PDP)
 1~2가지 특성이 예측 결과에 미치는 marginal effect를 보여주는 방법  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155912437-4ecd8a89-755f-4a9d-81e8-3116e5c71df5.png"/></kbd>
@@ -128,4 +129,20 @@ PDP의 average curve로부터의 deviation이 클수록 중요도가 높음
 ##### 단점: 현실적인 최대 특성 수가 2개(3D까지밖에 표현이 안되므로), 독립성 가정이 필요, 평균으로 인한 특이값 효과 숨겨짐
 
 
-#### 2) Accumulated Local
+#### 2) Accumulated Local Effects(ALE) Plot
+특성들이 머신러닝 모델의 결과 예측에 평균적으로 영향을 미치는지를 나타냄.  
+PDP보다 빠르고 unbiased(변수 간 상관관계 고려)되어 있다.
+
+- Grid를 Window로 나누어서, Window 내의 예측값의 차이를 평균내어서 grid에 따라 accumulate 한다.
+<kbd><img src="https://user-images.githubusercontent.com/86472107/155927101-f20e0c95-650e-4de8-84f3-dba1856d8ec8.png"/></kbd>
+
+##### 장점: Unbiased, Faster, 해석이 명확(zero-centered)
+##### 단점: 간격 설정 어려움(간격 많으면 불안정, 적으면 부정확)
+
+
+#### 3) Feature Interaction
+Feature간 상관관계를 측정하기 위함  
+■ H-statistics: 두 특성간 or 한 특성과 나머지 특성들의 interaction을 partial dependence를 사용하여 측정한 통계량
+
+##### 장점: PD를 기반으로 함, 의미있는 해석력을 갖는다, 차원이 없어서 특성간/모델간 비교 가능, 모든 종류의 interaction 탐지
+##### 단점: 연산량 많음, 샘플에 따라 결과 달라짐, 
