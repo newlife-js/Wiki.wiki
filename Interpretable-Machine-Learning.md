@@ -154,3 +154,11 @@ Feature간 상관관계를 측정하기 위함
 ■ (Generalized) Functional ANOVA
 ■ ALE
 ■ Statistical Regression Models
+
+
+#### 5) Permutated Feature Importance
+Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 사용
+- Training data로 모델을 학습한 뒤, test data에 permutation 적용하여 feature importance 도출
+
+##### 장점: 해석력 좋음, error ratio를 사용하기 떄문에 다른 문제들끼리 비교 가능, 특성간 interaction 고려
+##### 단점: unlabeled data에는 적용 불가, ㅍ
