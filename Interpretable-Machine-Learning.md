@@ -176,8 +176,8 @@ black box model의 예측에 근사하는 예측가능한 모델
 
 
 #### 7) Prototype and Criticism
-Prototype: 모든 data를 잘 대표하는 data instance
-Criticism: prototype에 의해 대표되지 못하는 data instance
+Prototype: 모든 data를 잘 대표하는 data instance  
+Criticism: prototype에 의해 대표되지 못하는 data instance  
 데이터의 분포에 대한 이해를 돕고, 해석가능한 모델을 만들거나, black box model을 해석하는 데 도움이 됨
 
 ■ MMD-critic: prototype과 실데이터의 분포를 비교하여, 괴리를 최소화하는 prototype을 선택하는 방법
@@ -192,4 +192,10 @@ Criticism: prototype에 의해 대표되지 못하는 data instance
 Individual Prediction에 대한 설명을 하는 방법
 
 #### 1) Individual Conditional Expectation(ICE)
+한 feature의 변화에 따라 각각의 instance의 예측이 어떻게 변화하는지를 line으로 나타냄  
+PDP는 ICE들의 평균이라고 보면 됨.  
+* centered ICE Plot: 각각의 prediction의 차이가 시작점이 다른 것 때문일 수 있으므로, 시작점을 일치시킴.
+* Derivative ICE Plot: 변화의 방향과 feature의 range 파악이 쉬움.
 
+##### 장점: 이해가 쉽고 직관적, heterogeneous relationship 찾을 수 있음.
+##### 단점: 하나의 feature만 나타낼 수 있음, correlated된 feature일 경우 어려움, 너무 많은 line이 있을 수 있음, 평균을 보기 어려움.
