@@ -24,31 +24,31 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155634970-c196d5f0-e653-4743-bf86-2647c15a2b43.png"/></kbd>
 
 ### 1. Linear Regression
-- 가중치들과 특성값의 곱으로 예측값에 대한 기여도를 설명
+- 가중치들과 feature값의 곱으로 예측값에 대한 기여도를 설명
 - 비선형성이나 교호작용이 많은 경우에는 적절치 못함
 - 선형성은 설명을 더 일반적이고 간단하게 만듦
 
-■ 너무 많은 특성들이 존재할 경우에는 선형 모델로 학습할 수 없음. -> sparsity를 적용
-##### 1) Lasso: 큰 가중치 합에 페널티를 부과해, 많은 특성들의 가중치들을 0으로 만드는 정규화 방법
+■ 너무 많은 feature들이 존재할 경우에는 선형 모델로 학습할 수 없음. -> sparsity를 적용
+##### 1) Lasso: 큰 가중치 합에 페널티를 부과해, 많은 feature들의 가중치들을 0으로 만드는 정규화 방법
 ##### 2) 전처리
- - 전문적인 지식을 이용해 **수동적으로 특성 선택**
- - 특성과 목표값 간의 **상관관계가 임계값을 넘는 경우 선택**(특성이 서로 독립적이라고 가정)
+ - 전문적인 지식을 이용해 **수동적으로 feature 선택**
+ - feature과 목표값 간의 **상관관계가 임계값을 넘는 경우 선택**(feature이 서로 독립적이라고 가정)
 ##### 3) 단계적(step-wise)
- - Forward Selection: 특성 하나로부터 시작해서, 가장 좋은 모델을 만드는 특성들을 하나씩 추가
- - Backward Selection: 모든 특성을 넣은 모델로부터 시작해서, 가장 좋은 모델을 만들도록 특성을 하나씩 제거
+ - Forward Selection: feature 하나로부터 시작해서, 가장 좋은 모델을 만드는 feature들을 하나씩 추가
+ - Backward Selection: 모든 feature를 넣은 모델로부터 시작해서, 가장 좋은 모델을 만들도록 feature를 하나씩 제거
 
 ##### 장점: 많은 분야에서 사용되기 때문에 높은 수준의 경험과 전문지식이 있고, 최적의 가중치를 확실히 알 수 있음.
 ##### 단점: 오직 선형 관계만 나타낼 수 있음(비선형성/교호작용 x)
 
 
 ### 2. Logistic Regression
- - 특성들의 선형결합에 로지스틱함수를 적용  
+ - feature들의 선형결합에 로지스틱함수를 적용  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155637748-130851ff-9b00-4316-aa0d-1ad6b199faa8.png"/></kbd>
  - 가중치 대신 odds ratio로 해석함  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155637959-9883e4cb-65c6-477f-a926-2ab6327017ee.png"/></kbd>
 
 ##### 장점: 선형 회귀의 장점과 같음 + 확률값을 얻을 수 있음
-##### 단점: 교호작용 x, 하나의 특성이 두 클래스로 완전히 분리한다면 학습되지 않음
+##### 단점: 교호작용 x, 하나의 feature가 두 클래스로 완전히 분리한다면 학습되지 않음
 
 
 ### 3. GLM(Generalized Linear Model), GAM(Generalized Additive Model)
@@ -56,18 +56,18 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 선형델과 기대값을 비선형 함수를 통해서 연결  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155650127-c7dfd9ed-ba02-4d8a-849e-4e09881484df.png"/></kbd>
 
-**GAM**: 가중치 합이 아닌, 각각의 특성별로 임의의 함수를 적용한 값의 합으로 모델링(비선형 해결 위해)
+**GAM**: 가중치 합이 아닌, 각각의 feature별로 임의의 함수를 적용한 값의 합으로 모델링(비선형 해결 위해)
 
 ##### 장점: 많은 곳에서 사용되고 있음, 해석성을 일부 유지하면서 유연한 모델로 원활하게 전환 가능
 ##### 단점: 선형 모델의 너무 많은 부분을 수정하면 모델을 해석할 수 없게 됨.
 
 
 ### 4. Decision Tree
-- impurity를 감소시키는 방향으로 특성을 구분하는 트리를 구성
-- 분할 후 감소한 impurity의 정도를 특성 중요도로 사용
+- impurity를 감소시키는 방향으로 feature을 구분하는 트리를 구성
+- 분할 후 감소한 impurity의 정도를 feature 중요도로 사용
 
-##### 장점: 특성 간 상호작용 고려하는데 적합, 해석과 시각화가 간단.
-##### 단점: 선형 관계를 다룰 수 없음. 트리가 안정적이지 않음(데이터셋, 첫 분할 특성에 따라 달라짐). 트리가 깊을수록 해석하기가 어렵다.
+##### 장점: feature 간 상호작용 고려하는데 적합, 해석과 시각화가 간단.
+##### 단점: 선형 관계를 다룰 수 없음. 트리가 안정적이지 않음(데이터셋, 첫 분할 feature에 따라 달라짐). 트리가 깊을수록 해석하기가 어렵다.
 
 
 ### 5. Decision Rules
@@ -75,9 +75,9 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ■ support : 규칙 조건이 적용되는 관측지의 백분율(지원하는 범위)
 ■ accuracy: 규칙이 올바른 클래스를 예측하는 비율
 
-#### 1) OneR: 단일 특성에서 규칙을 학습
- - 적절한 간격을 선택하여 연속형 특성을 범주화
- - 특성과 결과 사이에 교차 테이블을 만들어 가장 오류가 적은 특성을 선택
+#### 1) OneR: 단일 feature에서 규칙을 학습
+ - 적절한 간격을 선택하여 연속형 feature를 범주화
+ - feature와 결과 사이에 교차 테이블을 만들어 가장 오류가 적은 feature를 선택
 #### 2) Sequential covering: 전체 데이터 집합 규칙을 포함하는 의사결정 목록을 만들기 위해 단일 규칙을 반복적으로 학습
  - 규칙 1로 학습하고, 규칙 1에 해당하는 데이터 지점을 제거한 후, 나머지 데이터로 그 다음 규칙 2를 학습한다.
 
@@ -87,20 +87,20 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 
 ##### 장점: If-Then 규칙은 이해하기 쉬움, 예측 속도도 빠름.
-##### 단점: 회귀를 완전히 무시.특성을 범주화해야 함. 특성과 출력 간의 선형관계 설명하기 어려움.
+##### 단점: 회귀를 완전히 무시.feature을 범주화해야 함. feature과 출력 간의 선형관계 설명하기 어려움.
 
 
 ### 6. RuleFit
 - 의사결정 규칙의 형태로 자동으로 탐지된 상호작용 효과를 포함하는 희소 선형 모델을 학습
-- 의사 결정 트리에서 상호작용을 고려한 새 특성을 자동으로 생성
+- 의사 결정 트리에서 상호작용을 고려한 새 feature을 자동으로 생성
 - 앙상블 등을 이용해서 최대한 만은 규칙을 만듦(노드의 예측값은 버리고, 분할 조건만 사용)
-- 만들어진 규칙들과 기존 특성을 사용해 희소 선형 모델을 만들어 가중치 추정치를 얻음
-- Lasso 모델의 가중치에 선형 항의 표준편차를 곱해서 특성 중요도를 얻음
+- 만들어진 규칙들과 기존 feature을 사용해 희소 선형 모델을 만들어 가중치 추정치를 얻음
+- Lasso 모델의 가중치에 선형 항의 표준편차를 곱해서 feature 중요도를 얻음
 
 ##### 예시
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155902742-b4ae35ab-6744-4d9a-92a4-68c9e058e7e1.png"/></kbd>
 
-##### 장점: 특성 상호작용을 자동으로 추가(비선형 관계 모델링), 분류 및 회귀 모두 커버 가능, 로컬 해석성 향상(개별 관측치에는 소수의 규칙만 적용)
+##### 장점: feature 상호작용을 자동으로 추가(비선형 관계 모델링), 분류 및 회귀 모두 커버 가능, 로컬 해석성 향상(개별 관측치에는 소수의 규칙만 적용)
 ##### 단점: 많은 규칙을 만들어서 해석성이 저하될 수 있음.
 
 ## Model-Agnostic Methods
@@ -111,14 +111,16 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 ■ Example-based Explanation: 모델을 설명하기 위해 특정 dataset을 선택(model-agnostic에서는 feature의 summary를 create)
 
+
+***
 ### Global Model-Agnostic Methods
 머신러닝 모델의 average behavior를 describe하는 방법  
 
 
 #### 1) Partial Dependence Plot(PDP)
-1~2가지 특성이 예측 결과에 미치는 marginal effect를 보여주는 방법  
+1~2가지 feature가 예측 결과에 미치는 marginal effect를 보여주는 방법  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155912437-4ecd8a89-755f-4a9d-81e8-3116e5c71df5.png"/></kbd>
-S는 관심 있는 특성의 집합(1~2개)이며, C는 머신러닝 모델에 사용된 다른 특성들(S의 특성들과는 상관관계 없다는 가정)  
+S는 관심 있는 feature의 집합(1~2개)이며, C는 머신러닝 모델에 사용된 다른 feature들(S의 feature들과는 상관관계 없다는 가정)  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155912592-4801de5a-52e1-4af3-a140-bdc657336203.png"/></kbd>
 PDP는 training set에 대하여 S의 값에 따라 생성되는 결과의 평균을 그림  
 
@@ -126,11 +128,11 @@ PDP는 training set에 대하여 S의 값에 따라 생성되는 결과의 평�
 PDP의 average curve로부터의 deviation이 클수록 중요도가 높음  
 
 ##### 장점: 직관적, 해석이 명확, 구현하기 쉬움
-##### 단점: 현실적인 최대 특성 수가 2개(3D까지밖에 표현이 안되므로), 독립성 가정이 필요, 평균으로 인한 특이값 효과 숨겨짐
+##### 단점: 현실적인 최대 feature 수가 2개(3D까지밖에 표현이 안되므로), 독립성 가정이 필요, 평균으로 인한 특이값 효과 숨겨짐
 
 
 #### 2) Accumulated Local Effects(ALE) Plot
-특성들이 머신러닝 모델의 결과 예측에 평균적으로 영향을 미치는지를 나타냄.  
+feature들이 머신러닝 모델의 결과 예측에 평균적으로 영향을 미치는지를 나타냄.  
 PDP보다 빠르고 unbiased(변수 간 상관관계 고려)되어 있다.
 
 - Grid를 Window로 나누어서, Window 내의 예측값의 차이를 평균내어서 grid에 따라 accumulate 한다.
@@ -142,9 +144,9 @@ PDP보다 빠르고 unbiased(변수 간 상관관계 고려)되어 있다.
 
 #### 3) Feature Interaction
 Feature간 상관관계를 측정하기 위함  
-■ H-statistics: 두 특성간 or 한 특성과 나머지 특성들의 interaction을 partial dependence를 사용하여 측정한 통계량
+■ H-statistics: 두 feature간 or 한 feature과 나머지 feature들의 interaction을 partial dependence를 사용하여 측정한 통계량
 
-##### 장점: PD를 기반으로 함, 의미있는 해석력을 갖는다, 차원이 없어서 특성간/모델간 비교 가능, 모든 종류의 interaction 탐지
+##### 장점: PD를 기반으로 함, 의미있는 해석력을 갖는다, 차원이 없어서 feature간/모델간 비교 가능, 모든 종류의 interaction 탐지
 ##### 단점: 연산량 많음, 샘플에 따라 결과 달라짐
 
 
@@ -160,8 +162,8 @@ Feature간 상관관계를 측정하기 위함
 Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 사용
 - Training data로 모델을 학습한 뒤, test data에 permutation 적용하여 feature importance 도출
 
-##### 장점: 해석력 좋음, error ratio를 사용하기 떄문에 다른 문제들끼리 비교 가능, 특성간 interaction 고려
-##### 단점: unlabeled data에는 적용 불가, correlated된 특성이 있으면 unrealistic data instance에 의해 biased될 수 있음, correlated 특성을 추가하면 관련된 특성의 importance가 줄어들 수 잇음
+##### 장점: 해석력 좋음, error ratio를 사용하기 떄문에 다른 문제들끼리 비교 가능, feature간 interaction 고려
+##### 단점: unlabeled data에는 적용 불가, correlated된 feature이 있으면 unrealistic data instance에 의해 biased될 수 있음, correlated feature을 추가하면 관련된 feature의 importance가 줄어들 수 잇음
 
 
 #### 6) Global Surrogate
@@ -185,4 +187,9 @@ Criticism: prototype에 의해 대표되지 못하는 data instance
  - data density를 추정하기 위한 kernel function을 이용하여 두 분포의 차이를 계산하는 witness function을 사용
 
 
+***
+### Local Model-Agnostic Methods
+Individual Prediction에 대한 설명을 하는 방법
+
+#### 1) Individual Conditional Expectation(ICE)
 
