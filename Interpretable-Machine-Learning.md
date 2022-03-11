@@ -171,3 +171,18 @@ black box model의 예측에 근사하는 예측가능한 모델
 
 ##### 장점: flexible(어떤 해석가능한 모델이든 사용할 수 있음), 직관적, r^2로 surrogate 모델이 얼마나 잘 근사하는지를 측정할 수 있음
 ##### 단점: 데이터가 아닌 model에 대한 결론만 내릴 수 잇음, 어느 정도의 r^2가 좋은 건지가 불명확
+
+
+#### 7) Prototype and Criticism
+Prototype: 모든 data를 잘 대표하는 data instance
+Criticism: prototype에 의해 대표되지 못하는 data instance
+데이터의 분포에 대한 이해를 돕고, 해석가능한 모델을 만들거나, black box model을 해석하는 데 도움이 됨
+
+■ MMD-critic: prototype과 실데이터의 분포를 비교하여, 괴리를 최소화하는 prototype을 선택하는 방법
+ - prototype과 criticism의 갯수를 선정
+ - greedy search로 prototype 찾기
+ - greedy search로 criticism 찾기
+ - data density를 추정하기 위한 kernel function을 이용하여 두 분포의 차이를 계산하는 witness function을 사용
+
+
+
