@@ -161,4 +161,13 @@ Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 �
 - Training data로 모델을 학습한 뒤, test data에 permutation 적용하여 feature importance 도출
 
 ##### 장점: 해석력 좋음, error ratio를 사용하기 떄문에 다른 문제들끼리 비교 가능, 특성간 interaction 고려
-##### 단점: unlabeled data에는 적용 불가, ㅍ
+##### 단점: unlabeled data에는 적용 불가, correlated된 특성이 있으면 unrealistic data instance에 의해 biased될 수 있음, correlated 특성을 추가하면 관련된 특성의 importance가 줄어들 수 잇음
+
+
+#### 6) Global Surrogate
+black box model의 예측에 근사하는 예측가능한 모델
+ - black box model에 사용한 dataset을 X로, black box model의 예측을 y로 해서 linear model이나 decision tree 같은 해석가능한 모델을 학습
+ - r^2로 black box model과 surrogate model의 예측의 유사성을 측정
+
+##### 장점: flexible(어떤 해석가능한 모델이든 사용할 수 있음), 직관적, r^2로 surrogate 모델이 얼마나 잘 근사하는지를 측정할 수 있음
+##### 단점: 데이터가 아닌 model에 대한 결론만 내릴 수 잇음, 어느 정도의 r^2가 좋은 건지가 불명확
