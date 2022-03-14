@@ -199,3 +199,22 @@ PDP는 ICE들의 평균이라고 보면 됨.
 
 ##### 장점: 이해가 쉽고 직관적, heterogeneous relationship 찾을 수 있음.
 ##### 단점: 하나의 feature만 나타낼 수 있음, correlated된 feature일 경우 어려움, 너무 많은 line이 있을 수 있음, 평균을 보기 어려움.
+
+
+#### 2) Local Interpretable Model-agnostic Explanations(LIME)
+Individual prediction을 설명하기 위한 local surrogate model을 학습
+- 새로운 dataset(관심 instance에 perturbed sample 포함) 만들어 black box model을 예측하도록 학습
+- 관심 instance에 가까운 new sample에 더 큰 가중치를 줌
+- Local approximation에만 초점을 두고, global approximation을 잘할 필요는 없음
+- Loss(black box model의 prediction과의 차이)를 최소로 하는 데 초점을 두면서 model complexity에 제한을 둠
+- neighborhood의 크기를 결정하는 kernel width 조절 잘해야 함
+
+의문) 기존 모델이 perturbed sample도 잘 예측한다는 가정이 있어야 하는 것인가?  
+관심 instance는 어떻게 선정하는가?  
+
+##### 장점: black box model의 종류와 상관없이 적용 가능, 간결하고 직관적인 설명 가능, tablular,  text, image 데이터 모두 적용 가능, fidelity measure 가능, 패키지 잘 되어 있음,
+##### 단점: neighborhood의 크기를 결정하는 kernel width 선정이 어려움, Gaussian distribution에 의한 sampling의 한계(ex: correlated feature), model complexity 미리 정해야 함, instability of the explanations
+
+ 
+
+
