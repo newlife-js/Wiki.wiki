@@ -236,4 +236,13 @@ desired outcome과 couterfactual의 prediction의 차이
 ##### 단점: 다수의 counterfacutal explanation이 존재할 가능성 높음
 
 
+#### 4) Scoped Rules(Anchor)
+다른 feature가 individual prediction에 영향을 미치지 않도록 하는 특정 feature들의 decision rule을 찾는 방법
+- 특정 coverage 이상의 input space에서 특정 threshold의 precision을 만족하는 조건을 찾음
+■ Finding Anchors
+- Candidate Generation
+- Best Candidate Identification
+- Candidate Precision Validation
+- Modified Beam Search
+
 
