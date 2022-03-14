@@ -215,6 +215,25 @@ Individual prediction을 설명하기 위한 local surrogate model을 학습
 ##### 장점: black box model의 종류와 상관없이 적용 가능, 간결하고 직관적인 설명 가능, tablular,  text, image 데이터 모두 적용 가능, fidelity measure 가능, 패키지 잘 되어 있음,
 ##### 단점: neighborhood의 크기를 결정하는 kernel width 선정이 어려움, Gaussian distribution에 의한 sampling의 한계(ex: correlated feature), model complexity 미리 정해야 함, instability of the explanations
 
- 
+
+#### 3) Counterfactual Explanation
+predifined ouput에 대한 예측을 변화(ex: Y->N / 90->100)시키는 가장 작은 변화가 필요한 feature를 설명
+- feature value 변화의 크기를 작게 하는 것도 중요하지만, 변화하는 feature 갯수도 작아야 함
+- 다수의 conterfactual instance를 generate하는 게 바람직할 때도 있음
+- 그럴 듯한(현실적인) counterfactual instance를 generate해야 함
+
+■ Generating Counterfactual Explanations
+(1) Minimizing Loss by Watchter:  
+desired outcome과 couterfactual의 prediction의 차이  
++ 실제 point와 counterfactual point 사이의 거리  
+ - 단점: 적은 수의 feature만 구함, categorial feature는 다루기 어려움
+(2) Minimizing 4 Loss by Dandl:  
+desired outcome과 couterfactual의 prediction의 차이  
++ 실제 point와 counterfactual point 사이의 거리(Gower distance)  
++ 변화된 feature의 갯수 + likely feature values/combinations를 가진 couterfactual
+
+##### 장점: 해석이 명확, 새로운 counterfactual를 만들거나 / 기존 dataset 안에서 outcome이 변하게 만든 feature를 뽑거나 둘 다 가능, data나 model에 상관없이 prediction function에만 접근을 요구(무슨 말인지 모르겠음...), implementation 쉬움
+##### 단점: 다수의 counterfacutal explanation이 존재할 가능성 높음
+
 
 
