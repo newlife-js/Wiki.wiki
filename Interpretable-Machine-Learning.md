@@ -178,6 +178,8 @@ Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 �
 black box model의 예측에 근사하는 예측가능한 모델
  - black box model에 사용한 dataset을 X로, black box model의 예측을 y로 해서 linear model이나 decision tree 같은 해석가능한 모델을 학습
  - r^2로 black box model과 surrogate model의 예측의 유사성을 측정
+예) 
+![image](https://user-images.githubusercontent.com/86472107/159391295-b884611b-9765-4c25-ab5b-e95119e80be8.png)
 
 ##### 장점: flexible(어떤 해석가능한 모델이든 사용할 수 있음), 직관적, r^2로 surrogate 모델이 얼마나 잘 근사하는지를 측정할 수 있음
 ##### 단점: 데이터가 아닌 model에 대한 결론만 내릴 수 잇음, 어느 정도의 r^2가 좋은 건지가 불명확
@@ -187,6 +189,9 @@ black box model의 예측에 근사하는 예측가능한 모델
 Prototype: 모든 data를 잘 대표하는 data instance  
 Criticism: prototype에 의해 대표되지 못하는 data instance  
 데이터의 분포에 대한 이해를 돕고, 해석가능한 모델을 만들거나, black box model을 해석하는 데 도움이 됨
+![image](https://user-images.githubusercontent.com/86472107/159391339-a89dfcc7-037b-4870-b452-8746deb653c2.png)
+![image](https://user-images.githubusercontent.com/86472107/159391372-a060e8d8-4e28-4550-b178-b09e46bf3a39.png)
+
 
 ■ MMD-critic: prototype과 실데이터의 분포를 비교하여, 괴리를 최소화하는 prototype을 선택하는 방법
  - prototype과 criticism의 갯수를 선정
@@ -203,7 +208,10 @@ Individual Prediction에 대한 설명을 하는 방법
 한 feature의 변화에 따라 각각의 instance의 예측이 어떻게 변화하는지를 line으로 나타냄  
 PDP는 ICE들의 평균이라고 보면 됨.  
 * centered ICE Plot: 각각의 prediction의 차이가 시작점이 다른 것 때문일 수 있으므로, 시작점을 일치시킴.
+![image](https://user-images.githubusercontent.com/86472107/159391492-8b7d52ee-8f59-4769-a002-34d0de65047c.png)
+
 * Derivative ICE Plot: 변화의 방향과 feature의 range 파악이 쉬움.
+![image](https://user-images.githubusercontent.com/86472107/159391517-b99998f0-969f-479d-ba1f-41c77d0b9ec8.png)
 
 ##### 장점: 이해가 쉽고 직관적, heterogeneous relationship 찾을 수 있음.
 ##### 단점: 하나의 feature만 나타낼 수 있음, correlated된 feature일 경우 어려움, 너무 많은 line이 있을 수 있음, 평균을 보기 어려움.
@@ -216,6 +224,7 @@ Individual prediction을 설명하기 위한 local surrogate model을 학습
 - Local approximation에만 초점을 두고, global approximation을 잘할 필요는 없음
 - Loss(black box model의 prediction과의 차이)를 최소로 하는 데 초점을 두면서 model complexity에 제한을 둠
 - neighborhood의 크기를 결정하는 kernel width 조절 잘해야 함
+![image](https://user-images.githubusercontent.com/86472107/159391622-b788952c-8361-46ee-9c9f-d5778a7da5f1.png)
 
 의문) 기존 모델이 perturbed sample도 잘 예측한다는 가정이 있어야 하는 것인가?  
 관심 instance는 어떻게 선정하는가?  
