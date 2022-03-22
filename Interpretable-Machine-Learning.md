@@ -20,10 +20,12 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 인간 수준: 어플리케이션 수준을 단순화하여 전문가가 아닌 사용자가 평가하는 것
 기능 수준: 모델의 클래스가 이미 인간 수준의 평가에서 평가된 경우(짧은 트리일수록 설명력이 높다 등)
 
+***
 ## Interpretable Models
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155634970-c196d5f0-e653-4743-bf86-2647c15a2b43.png"/></kbd>
 
    
+
 ### 1. Linear Regression
 - 가중치들과 feature값의 곱으로 예측값에 대한 기여도를 설명
 - 비선형성이나 교호작용이 많은 경우에는 적절치 못함
