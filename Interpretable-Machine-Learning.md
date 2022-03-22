@@ -43,6 +43,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 많은 분야에서 사용되기 때문에 높은 수준의 경험과 전문지식이 있고, 최적의 가중치를 확실히 알 수 있음.
 ##### 단점: 오직 선형 관계만 나타낼 수 있음(비선형성/교호작용 x)
 
+<br/>
 
 ### 2. Logistic Regression
  - feature들의 선형결합에 로지스틱함수를 적용  
@@ -53,6 +54,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 선형 회귀의 장점과 같음 + 확률값을 얻을 수 있음
 ##### 단점: 교호작용 x, 하나의 feature가 두 클래스로 완전히 분리한다면 학습되지 않음
 
+<br/>
 
 ### 3. GLM(Generalized Linear Model), GAM(Generalized Additive Model)
 **GLM**: 모든 결과값의 유형(비가우시안 분포, 음수가 없는 유형 등)을 모델링하기 위해 확장시킨 선형 모델  
@@ -64,6 +66,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: 많은 곳에서 사용되고 있음, 해석성을 일부 유지하면서 유연한 모델로 원활하게 전환 가능
 ##### 단점: 선형 모델의 너무 많은 부분을 수정하면 모델을 해석할 수 없게 됨.
 
+<br/>
 
 ### 4. Decision Tree
 - impurity를 감소시키는 방향으로 feature을 구분하는 트리를 구성
@@ -72,6 +75,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: feature 간 상호작용 고려하는데 적합, 해석과 시각화가 간단.
 ##### 단점: 선형 관계를 다룰 수 없음. 트리가 안정적이지 않음(데이터셋, 첫 분할 feature에 따라 달라짐). 트리가 깊을수록 해석하기가 어렵다.
 
+<br/>
 
 ### 5. Decision Rules
 - If-Then 구조로 예측하는 방식
@@ -92,6 +96,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ##### 장점: If-Then 규칙은 이해하기 쉬움, 예측 속도도 빠름.
 ##### 단점: 회귀를 완전히 무시.feature을 범주화해야 함. feature과 출력 간의 선형관계 설명하기 어려움.
 
+<br/>
 
 ### 6. RuleFit
 - 의사결정 규칙의 형태로 자동으로 탐지된 상호작용 효과를 포함하는 희소 선형 모델을 학습
@@ -133,7 +138,7 @@ PDP의 average curve로부터의 deviation이 클수록 중요도가 높음
 ##### 장점: 직관적, 해석이 명확, 구현하기 쉬움
 ##### 단점: 현실적인 최대 feature 수가 2개(3D까지밖에 표현이 안되므로), 독립성 가정이 필요, 평균으로 인한 특이값 효과 숨겨짐
 
-
+<br/>
 
 #### 2) Accumulated Local Effects(ALE) Plot
 feature들이 머신러닝 모델의 결과 예측에 평균적으로 영향을 미치는지를 나타냄.  
@@ -145,7 +150,7 @@ PDP보다 빠르고 unbiased(변수 간 상관관계 고려)되어 있다.
 ##### 장점: Unbiased, Faster, 해석이 명확(zero-centered)
 ##### 단점: 간격 설정 어려움(간격 많으면 불안정, 적으면 부정확)
 
-
+<br/>
 
 #### 3) Feature Interaction
 Feature간 상관관계를 측정하기 위함  
@@ -154,7 +159,7 @@ Feature간 상관관계를 측정하기 위함
 ##### 장점: PD를 기반으로 함, 의미있는 해석력을 갖는다, 차원이 없어서 feature간/모델간 비교 가능, 모든 종류의 interaction 탐지
 ##### 단점: 연산량 많음, 샘플에 따라 결과 달라짐
 
-
+<br/>
 
 #### 4) Functional Decomposition
 고차원 함수를 각각의 feature effect와 interaction effect의 합으로 나타내는 것.  
@@ -164,7 +169,7 @@ Feature간 상관관계를 측정하기 위함
 ■ ALE
 ■ Statistical Regression Models
 
-
+<br/>
 
 #### 5) Permutation Feature Importance
 Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 사용
@@ -175,7 +180,7 @@ Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 �
 ##### 장점: 해석력 좋음, error ratio를 사용하기 떄문에 다른 문제들끼리 비교 가능, feature간 interaction 고려
 ##### 단점: unlabeled data에는 적용 불가, correlated된 feature이 있으면 unrealistic data instance에 의해 biased될 수 있음, correlated feature을 추가하면 관련된 feature의 importance가 줄어들 수 잇음
 
-
+<br/>
 
 #### 6) Global Surrogate
 black box model의 예측에 근사하는 예측가능한 모델
@@ -187,6 +192,7 @@ black box model의 예측에 근사하는 예측가능한 모델
 ##### 장점: flexible(어떤 해석가능한 모델이든 사용할 수 있음), 직관적, r^2로 surrogate 모델이 얼마나 잘 근사하는지를 측정할 수 있음
 ##### 단점: 데이터가 아닌 model에 대한 결론만 내릴 수 잇음, 어느 정도의 r^2가 좋은 건지가 불명확
 
+<br/>
 
 #### 7) Prototype and Criticism
 Prototype: 모든 data를 잘 대표하는 data instance  
@@ -219,6 +225,7 @@ PDP는 ICE들의 평균이라고 보면 됨.
 ##### 장점: 이해가 쉽고 직관적, heterogeneous relationship 찾을 수 있음.
 ##### 단점: 하나의 feature만 나타낼 수 있음, correlated된 feature일 경우 어려움, 너무 많은 line이 있을 수 있음, 평균을 보기 어려움.
 
+<br/>
 
 #### 2) Local Interpretable Model-agnostic Explanations(LIME)
 Individual prediction을 설명하기 위한 local surrogate model을 학습
@@ -235,6 +242,7 @@ Individual prediction을 설명하기 위한 local surrogate model을 학습
 ##### 장점: black box model의 종류와 상관없이 적용 가능, 간결하고 직관적인 설명 가능, tablular,  text, image 데이터 모두 적용 가능, fidelity measure 가능, 패키지 잘 되어 있음,
 ##### 단점: neighborhood의 크기를 결정하는 kernel width 선정이 어려움, Gaussian distribution에 의한 sampling의 한계(ex: correlated feature), model complexity 미리 정해야 함, instability of the explanations
 
+<br/>
 
 #### 3) Counterfactual Explanation
 predefined output에 대한 예측을 변화(ex: Y->N / 90->100)시키는 가장 작은 변화가 필요한 feature를 설명
@@ -259,6 +267,7 @@ desired outcome과 couterfactual의 prediction의 차이
 ##### 장점: 해석이 명확, 새로운 counterfactual를 만들거나 / 기존 dataset 안에서 outcome이 변하게 만든 feature를 뽑거나 둘 다 가능, data나 model에 상관없이 prediction function에만 접근을 요구(무슨 말인지 모르겠음...), implementation 쉬움
 ##### 단점: 다수의 counterfacutal explanation이 존재할 가능성 높음
 
+<br/>
 
 #### 4) Scoped Rules(Anchor)
 다른 feature가 individual prediction에 영향을 미치지 않도록 하는 특정 feature들의 decision rule을 찾는 방법
@@ -275,7 +284,7 @@ desired outcome과 couterfactual의 prediction의 차이
 ##### 장점: 해석이 쉬움, subsettable, non-linear 모델에 유효
 ##### 단점: highly configurable, require discretization, many calls to the ML model
 
-
+<br/>
 
 #### 5) Sharpley Values
 game theory에서 착안하여, single instance(game)에 대해 feature values(player)가 gain(single prediction - average prediction)에 기여하는 정도를 나타내는 방법
@@ -284,7 +293,7 @@ game theory에서 착안하여, single instance(game)에 대해 feature values(p
 ##### 장점: contrastive explanation 가능(전체 dataset/subset/single data point와도 비교 가능), solid theory 있음
 ##### 단점: 연산량 ↑, 잘못된 해석의 가능성(해당 feature가 제거되었을 대의 contribution이 아닌, feature value가 average와의 차이에 기여하는 정도를 나타냄), prediction model이 아님, feature가 correlated 되어잇으면, unrealistic data를 포함할 수 있음
 
-
+<br/>
 
 #### 6) SHAP(SHapley Additive exPlanations)
 kernel-based estimation approach for Shapley values
@@ -314,5 +323,6 @@ Tree-based model을 위한 SHAP
 위의 interpretation method들과의 차별점
 - hidden layers의 feature들을 uncover할 수 있도록
 - gradient를 interpretation에 이용할 수 있음
+<br/>
 
 #### 1) Learned Features
