@@ -287,15 +287,25 @@ game theory에서 착안하여, single instance(game)에 대해 feature values(p
 kernel-based estimation approach for Shapley values
 ![image](https://user-images.githubusercontent.com/86472107/159418879-a5068f21-3c34-465c-828a-ac9f6e8897e1.png)
 
-■ KernelSHAP
+■ KernelSHAP  
 estimates for an instance x the contributions of each feature value to the prediction
 ![image](https://user-images.githubusercontent.com/86472107/159420817-7ccf6842-4fb8-43a0-a3d6-b37a80c9e0af.png)
 
-■ TreeSHAP
+■ TreeSHAP  
 Tree-based model을 위한 SHAP  
 - marginal expectation 대신 conditional expectation을 사용
 - KernelSHAP보다 연산 complexity가 낮음(TLD^2 < TL2^M, T: # of trees, L: max # of leaves, D: max depth)
 
+예) Cervical Cancer
+![image](https://user-images.githubusercontent.com/86472107/159423362-7161d7c9-5809-4169-bdd7-50049c1083ef.png)
+![image](https://user-images.githubusercontent.com/86472107/159423456-4e9c6436-6a77-4eca-8e7a-d7007e0a85f9.png)
+![image](https://user-images.githubusercontent.com/86472107/159423874-3942eca8-82b1-41cd-8c84-c24f9c2afebb.png)
+
 참고) [SHAP graph 해석](https://moondol-ai.tistory.com/394)
 
+##### 장점: solid theoretical foundation, constrastive explanations, LIME과 Shapley values를 연결, fast implementation for tree-based models(global model interpretations를 위한 연산에 유리)
+##### 단점: KernelSHAP은 느림, KernelSHAP은 feature dependence를 무시, TreeSHAP은 unintuitive feature attribution을 만들어낼 수 있음, 잘못 해석될 수 있음
+
+***
+### Neural Network Interpretation
 
