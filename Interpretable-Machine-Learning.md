@@ -131,6 +131,7 @@ PDP의 average curve로부터의 deviation이 클수록 중요도가 높음
 ##### 단점: 현실적인 최대 feature 수가 2개(3D까지밖에 표현이 안되므로), 독립성 가정이 필요, 평균으로 인한 특이값 효과 숨겨짐
 
 
+
 #### 2) Accumulated Local Effects(ALE) Plot
 feature들이 머신러닝 모델의 결과 예측에 평균적으로 영향을 미치는지를 나타냄.  
 PDP보다 빠르고 unbiased(변수 간 상관관계 고려)되어 있다.
@@ -142,28 +143,35 @@ PDP보다 빠르고 unbiased(변수 간 상관관계 고려)되어 있다.
 ##### 단점: 간격 설정 어려움(간격 많으면 불안정, 적으면 부정확)
 
 
+
 #### 3) Feature Interaction
 Feature간 상관관계를 측정하기 위함  
 ■ H-statistics: 두 feature간 or 한 feature과 나머지 feature들의 interaction을 partial dependence를 사용하여 측정한 통계량
-
+<kbd><img src="https://user-images.githubusercontent.com/86472107/159387500-426ae530-c4a3-48bf-ad48-193d4c6507dc.png"/></kbd>
 ##### 장점: PD를 기반으로 함, 의미있는 해석력을 갖는다, 차원이 없어서 feature간/모델간 비교 가능, 모든 종류의 interaction 탐지
 ##### 단점: 연산량 많음, 샘플에 따라 결과 달라짐
 
 
+
 #### 4) Functional Decomposition
 고차원 함수를 각각의 feature effect와 interaction effect의 합으로 나타내는 것.  
+<kbd><img src="https://user-images.githubusercontent.com/86472107/159387585-2a5bcb9b-6a94-40a3-a23f-9f3cb9864ac7.png"/></kbd>
 
 ■ (Generalized) Functional ANOVA
 ■ ALE
 ■ Statistical Regression Models
 
 
-#### 5) Permutated Feature Importance
+
+#### 5) Permutation Feature Importance
 Feature의 값을 permute함에 따라 변하는 prediction error의 증가를 사용
 - Training data로 모델을 학습한 뒤, test data에 permutation 적용하여 feature importance 도출
+예) 
+![image](https://user-images.githubusercontent.com/86472107/159387719-d8cd9afa-9a7c-42bf-a4af-4456be5ef697.png)
 
 ##### 장점: 해석력 좋음, error ratio를 사용하기 떄문에 다른 문제들끼리 비교 가능, feature간 interaction 고려
 ##### 단점: unlabeled data에는 적용 불가, correlated된 feature이 있으면 unrealistic data instance에 의해 biased될 수 있음, correlated feature을 추가하면 관련된 feature의 importance가 줄어들 수 잇음
+
 
 
 #### 6) Global Surrogate
