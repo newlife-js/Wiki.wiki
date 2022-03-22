@@ -10,6 +10,7 @@
   * [DB](https://github.com/newlife-js/Wiki/wiki/DB)
   * [교육](https://github.com/newlife-js/Wiki/wiki/%EA%B5%90%EC%9C%A1)
     * [Associate Architect](https://github.com/newlife-js/Wiki/wiki/Associate-Architect)
+    * [Interpretable Machine Learning](https://github.com/newlife-js/Wiki/wiki/Interpretable-Machine-Learning)
     * [GAN](https://github.com/newlife-js/Wiki/wiki/GAN)
   * [기타](https://github.com/newlife-js/Wiki/wiki/%EA%B8%B0%ED%83%80)
     * [Wiki 이미지 삽입](https://github.com/newlife-js/Wiki/wiki/Wiki-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%BD%EC%9E%85)
