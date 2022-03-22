@@ -338,4 +338,13 @@ finding the input that maximizes the activation of that unit(individual neurons,
 - tabular data에 대해서는 unit의 activation을 최대화하는 feature의 조합을 찾는 문제
 
 ■ Network Dissection  
-CNN unit의 interpretability를 정량화하는 방법
+참고: [Network Dissection](http://netdissect.csail.mit.edu/)
+CNN unit의 interpretability를 정량화하는 방법  
+가정: Units of a neural network (like convolutional channels) learn disentangled concept
+- Broden dataset(Broadly and densely labeled data)가 필요(pixel level의 concepts을 labeling 해줘야 함)
+- image에서 top activated area를 찾아내 activation mask를 만든다.
+- 해당 activation mask와 가장 많이 일치하는 concept를 찾는다.
+![image](https://user-images.githubusercontent.com/86472107/159435371-a057b5cc-31af-4825-bc29-37215642ce5f.png)
+
+##### 장점: unique insight를 줌, unit을 concept과 자동으로 연결해줌, non-technical way로 소통 가능, class를 넘어서 concept까지 detect 가능
+##### 단점: feature visualization image는 해석 불가능한 경우가 많음, unit이 너무 많음, pixel level labeled data 필요
