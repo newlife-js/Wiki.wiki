@@ -308,4 +308,8 @@ Tree-based model을 위한 SHAP
 
 ***
 ### Neural Network Interpretation
+위의 interpretation method들과의 차별점
+- hidden layers의 feature들을 uncover할 수 있도록
+- gradient를 interpretation에 이용할 수 있음
 
+#### 1) Learned Features
