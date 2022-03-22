@@ -121,6 +121,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 
 ***
+
 ### Global Model-Agnostic Methods
 머신러닝 모델의 average behavior를 describe하는 방법  
 
