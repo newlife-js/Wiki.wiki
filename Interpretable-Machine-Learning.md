@@ -348,3 +348,20 @@ CNN unit의 interpretability를 정량화하는 방법
 
 ##### 장점: unique insight를 줌, unit을 concept과 자동으로 연결해줌, non-technical way로 소통 가능, class를 넘어서 concept까지 detect 가능
 ##### 단점: feature visualization image는 해석 불가능한 경우가 많음, unit이 너무 많음, pixel level labeled data 필요
+
+<br/>
+
+#### 2) Pixel Attribution(Only for image)
+classification과 관련 있는 pixel을 highlight하는 방법(sensitivity map, saliency map, pixel attribution map 등)
+- Vanilla Gradient
+- DeconvNet
+- Grad-CAM(Gradient-weighted Class Activation Map)
+- Guided Grad-CAM
+- SmoothGrad
+![image](https://user-images.githubusercontent.com/86472107/159442381-a33705ed-3591-4148-a8b0-049bd7c78529.png)
+![image](https://user-images.githubusercontent.com/86472107/159442407-6da2f702-82ba-45dc-8934-92693e6e9818.png)
+
+##### 장점: explanations are visual, faster to compute than mode-agnostic methods, many methods to choose from
+##### 단점: explanation이 정확한지 알기 어려움, fragile, unreliable
+
+
