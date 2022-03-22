@@ -24,7 +24,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 ## Interpretable Models
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155634970-c196d5f0-e653-4743-bf86-2647c15a2b43.png"/></kbd>
 
-\
+<br/>
 ### 1. Linear Regression
 - 가중치들과 feature값의 곱으로 예측값에 대한 기여도를 설명
 - 비선형성이나 교호작용이 많은 경우에는 적절치 못함
