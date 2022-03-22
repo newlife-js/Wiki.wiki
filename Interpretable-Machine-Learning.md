@@ -275,5 +275,27 @@ desired outcome과 couterfactual의 prediction의 차이
 
 
 #### 5) Sharpley Values
- - game theory에서 착안하여, 
+game theory에서 착안하여, single instance(game)에 대해 feature values(player)가 gain(single prediction - average prediction)에 기여하는 정도를 나타내는 방법
+** Sharpley Value ** : average of marginal contributions to all possible coalitions
+
+##### 장점: contrastive explanation 가능(전체 dataset/subset/single data point와도 비교 가능), solid theory 있음
+##### 단점: 연산량 ↑, 잘못된 해석의 가능성(해당 feature가 제거되었을 대의 contribution이 아닌, feature value가 average와의 차이에 기여하는 정도를 나타냄), prediction model이 아님, feature가 correlated 되어잇으면, unrealistic data를 포함할 수 있음
+
+
+
+#### 6) SHAP(SHapley Additive exPlanations)
+kernel-based estimation approach for Shapley values
+![image](https://user-images.githubusercontent.com/86472107/159418879-a5068f21-3c34-465c-828a-ac9f6e8897e1.png)
+
+■ KernelSHAP
+estimates for an instance x the contributions of each feature value to the prediction
+![image](https://user-images.githubusercontent.com/86472107/159420817-7ccf6842-4fb8-43a0-a3d6-b37a80c9e0af.png)
+
+■ TreeSHAP
+Tree-based model을 위한 SHAP  
+- marginal expectation 대신 conditional expectation을 사용
+- KernelSHAP보다 연산 complexity가 낮음(TLD^2 < TL2^M, T: # of trees, L: max # of leaves, D: max depth)
+
+참고) [SHAP graph 해석](https://moondol-ai.tistory.com/394)
+
 
