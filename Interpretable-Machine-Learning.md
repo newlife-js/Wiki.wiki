@@ -234,20 +234,24 @@ Individual prediction을 설명하기 위한 local surrogate model을 학습
 
 
 #### 3) Counterfactual Explanation
-predifined ouput에 대한 예측을 변화(ex: Y->N / 90->100)시키는 가장 작은 변화가 필요한 feature를 설명
+predefined output에 대한 예측을 변화(ex: Y->N / 90->100)시키는 가장 작은 변화가 필요한 feature를 설명
 - feature value 변화의 크기를 작게 하는 것도 중요하지만, 변화하는 feature 갯수도 작아야 함
-- 다수의 conterfactual instance를 generate하는 게 바람직할 때도 있음
+- 다수의 counterfactual instance를 generate하는 게 바람직할 때도 있음
 - 그럴 듯한(현실적인) counterfactual instance를 generate해야 함
 
 ■ Generating Counterfactual Explanations
 (1) Minimizing Loss by Watchter:  
 desired outcome과 couterfactual의 prediction의 차이  
 + 실제 point와 counterfactual point 사이의 거리  
+![image](https://user-images.githubusercontent.com/86472107/159392188-e0d2e590-f170-4b5c-80aa-e7d3bf4ec67b.png)
+![image](https://user-images.githubusercontent.com/86472107/159392200-2fc68bc6-29ee-4074-b44c-e9b530c4ac5c.png)
  - 단점: 적은 수의 feature만 구함, categorial feature는 다루기 어려움
+
 (2) Minimizing 4 Loss by Dandl:  
 desired outcome과 couterfactual의 prediction의 차이  
 + 실제 point와 counterfactual point 사이의 거리(Gower distance)  
-+ 변화된 feature의 갯수 + likely feature values/combinations를 가진 couterfactual
++ 변화된 feature의 갯수 + likely feature values/combinations를 가진 counterfactual
+![image](https://user-images.githubusercontent.com/86472107/159392221-045cc575-477f-40ed-84f8-f40bb231804f.png)
 
 ##### 장점: 해석이 명확, 새로운 counterfactual를 만들거나 / 기존 dataset 안에서 outcome이 변하게 만든 feature를 뽑거나 둘 다 가능, data나 model에 상관없이 prediction function에만 접근을 요구(무슨 말인지 모르겠음...), implementation 쉬움
 ##### 단점: 다수의 counterfacutal explanation이 존재할 가능성 높음
@@ -256,10 +260,19 @@ desired outcome과 couterfactual의 prediction의 차이
 #### 4) Scoped Rules(Anchor)
 다른 feature가 individual prediction에 영향을 미치지 않도록 하는 특정 feature들의 decision rule을 찾는 방법
 - 특정 coverage 이상의 input space에서 특정 threshold의 precision을 만족하는 조건을 찾음
+![image](https://user-images.githubusercontent.com/86472107/159394626-d2f51643-959d-43ee-b2dd-df6611946e5a.png)
+
 ■ Finding Anchors
 - Candidate Generation
 - Best Candidate Identification
 - Candidate Precision Validation
 - Modified Beam Search
+![image](https://user-images.githubusercontent.com/86472107/159393928-01e3b113-8a78-4fc2-a056-bf325f1fa74b.png)
 
+##### 장점: 해석이 쉬움, subsettable, non-linear 모델에 유효
+##### 단점: highly configurable, require discretization, many calls to the ML model
+
+
+
+#### 5) Sharpley Values
 
