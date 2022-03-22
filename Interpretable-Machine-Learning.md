@@ -364,4 +364,11 @@ classification과 관련 있는 pixel을 highlight하는 방법(sensitivity map,
 ##### 장점: explanations are visual, faster to compute than mode-agnostic methods, many methods to choose from
 ##### 단점: explanation이 정확한지 알기 어려움, fragile, unreliable
 
+<br/>
+
+#### 3) Detecting Concepts
+
+
+
+
 
