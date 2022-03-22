@@ -127,7 +127,7 @@ by [Christoph Molnar](https://christophm.github.io/interpretable-ml-book/)
 
 
 #### 1) Partial Dependence Plot(PDP)
-1~2가지 feature가 예측 결과에 미치는 marginal effect를 보여주는 방법  
+1,2가지 feature가 예측 결과에 미치는 marginal effect를 보여주는 방법  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155912437-4ecd8a89-755f-4a9d-81e8-3116e5c71df5.png"/></kbd>
 S는 관심 있는 feature의 집합(1~2개)이며, C는 머신러닝 모델에 사용된 다른 feature들(S의 feature들과는 상관관계 없다는 가정)  
 <kbd><img src="https://user-images.githubusercontent.com/86472107/155912592-4801de5a-52e1-4af3-a140-bdc657336203.png"/></kbd>
@@ -320,6 +320,7 @@ Tree-based model을 위한 SHAP
 ##### 단점: KernelSHAP은 느림, KernelSHAP은 feature dependence를 무시, TreeSHAP은 unintuitive feature attribution을 만들어낼 수 있음, 잘못 해석될 수 있음
 
 ***
+
 ### Neural Network Interpretation
 위의 interpretation method들과의 차별점
 - hidden layers의 feature들을 uncover할 수 있도록
@@ -327,3 +328,14 @@ Tree-based model을 위한 SHAP
 <br/>
 
 #### 1) Learned Features
+■ Feature Visualization  
+finding the input that maximizes the activation of that unit(individual neurons, channel, entire layers)  
+![image](https://user-images.githubusercontent.com/86472107/159432138-d9714004-6b57-4667-bb76-117b287fa4c7.png)
+- unit의 activation을 최대화하는 image를 찾는 optimization problem이라고 생각하면 됨    
+![image](https://user-images.githubusercontent.com/86472107/159429676-0d67e661-8a52-4cbf-b986-cad8dd0ccd5a.png)
+- 기존 데이터에서 찾을 수도 있고, 새로운 이미지를 생성할 수도 있음
+![image](https://user-images.githubusercontent.com/86472107/159430365-f7a4c3fd-a9f6-44db-a949-3cccc0c28c6a.png)
+- tabular data에 대해서는 unit의 activation을 최대화하는 feature의 조합을 찾는 문제
+
+■ Network Dissection  
+CNN unit의 interpretability를 정량화하는 방법
