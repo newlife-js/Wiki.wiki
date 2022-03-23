@@ -367,6 +367,40 @@ classification과 관련 있는 pixel을 highlight하는 방법(sensitivity map,
 <br/>
 
 #### 3) Detecting Concepts
+Neural network에 의해 학습된 latent space에 내재된 concept을 detect  
+
+■ TCAV(Testing with Concept Activation Vectors)  
+concept과 class 간의 관계를 묘사(예: 줄무늬가 얼룩말 class에 어떻게 영향을 미치는지) 
+**CAV**: numerical representation that generalizes a concept in the activation space of a NN layer
+![image](https://user-images.githubusercontent.com/86472107/159590467-00e4037c-19c7-44eb-b819-5e640c1f7935.png)
+![image](https://user-images.githubusercontent.com/86472107/159590727-5adfb8aa-9b4d-4be7-a10f-cf470caa713e.png)
+
+##### 장점: ML expertise 필요 없음, customizability(any concept), global explanations
+##### 단점: shallow NN에서는 성능 ↓, concept labeling 필요, text나 tabular data에는 적용 어렵다.
+
+■ 다른 방법들: ACE, CBM, CW
+
+<br/>
+
+#### 4) Adversarial Examples
+small perturbation을 가해서 model을 deceive하는 samples  
+(model의 취약점을 찾기 위한 것인 듯)  
+- Fast gradient sign method
+- 1-pixel attack
+- Adversarial patch
+- Black box attack
+
+<br/>
+
+#### 5) Influential Instances
+
+
+
+
+
+
+
+
 
 
 
