@@ -393,14 +393,24 @@ small perturbation을 가해서 model을 deceive하는 samples
 <br/>
 
 #### 5) Influential Instances
+model의 parameter나 prediction을 변화시키는 instance를 찾는 것  
+(model을 debug하거나 설명하는 데 도움이 됨, problematic instance가 있거나, measurement error가 있거나 등)  
+- 해당 instance를 제거(deletion Diagnostics)하거나 loss의 가중치를 조금 크게(influence functions) 했을 때 얼마나 변하는지
+- outlier와는 다름(dataset과의 거리가 먼 것), 하지만 outlier가 influential instance가 될 수는 있음
+![image](https://user-images.githubusercontent.com/86472107/159597964-32bd2657-614b-4dcf-9aa5-bb4c69fe5bac.png)
 
+■ Deletion Diagnostics: instance를 제거하여 parameter나 prediction의 변화를 보는 것
+- DFBETA: parameter의 변화 정량화
+![image](https://user-images.githubusercontent.com/86472107/159599327-1a886200-250c-4641-b4f5-4885749c41c5.png)
+- Cook's distance: prediction의 변화 정량화
+![image](https://user-images.githubusercontent.com/86472107/159599333-b0471a3b-4b3f-4412-917a-cb192e67474d.png)
 
+■ Influence functions: loss의 가중치(e)를 조금 크게 햇을 때의 변화를 보는 것
+retraining을 하지 않고, 변화를 approximate하는 방법  
+![image](https://user-images.githubusercontent.com/86472107/159601162-677f88ff-5d26-4329-8944-6e754e08a3a6.png)
 
-
-
-
-
-
+##### 장점: model debugging, model간 비교에 사용
+##### 단점: 연산 ↑, influence functions는 2차 미분 가능한 loss function에만 가능하고 approximate일 뿐임, influential의 기준이 불명확
 
 
 
