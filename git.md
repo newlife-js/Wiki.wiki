@@ -1,9 +1,9 @@
 ## Git 공부
 [참고](https://m.blog.naver.com/PostView.naver?blogId=codeitofficial&logNo=221946628621&proxyReferer=https:%2F%2Fm.search.naver.com%2Fsearch.naver%3Fsm%3Dmtb_hty.top%26where%3Dm%26oquery%3D%25EC%25BD%2594%25EB%2593%259C%25EC%259E%2587%2Bgit%2Bpush%2B-u%2Borigin%2Bmaster%26tqi%3Dhjtvlwprv2hsstJ3DOZssssst4G-443840%26query%3D%25EC%25BD%2594%25EB%2593%259C%25EC%259E%2587%2Bgit%2Bpush%2Borigin%2Bmaster)
 
-* [Branch](https://git-scm.com/book/ko/v2/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-%EB%B8%8C%EB%9E%9C%EC%B9%98%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
+* Branch%EB%B8%8C%EB%9E%9C%EC%B9%98%EB%9E%80-%EB%AC%B4%EC%97%87%EC%9D%B8%EA%B0%80)
 ![image](https://user-images.githubusercontent.com/86472107/160022675-d3407e48-df88-4708-b743-7adfdd4cd7c0.png)
-
+출처 (https://git-scm.com/book/ko/v2/Git-%EB%B8%8C%EB%9E%9C%EC%B9%98-
 
 ***
 
