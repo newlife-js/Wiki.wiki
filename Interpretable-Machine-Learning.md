@@ -289,7 +289,7 @@ desired outcome과 couterfactual의 prediction의 차이
 
 #### 5) Sharpley Values
 game theory에서 착안하여, single instance(game)에 대해 feature values(player)가 gain(single prediction - average prediction)에 기여하는 정도를 나타내는 방법  
-** Sharpley Value ** : average of marginal contributions to all possible coalitions
+**Sharpley Value** : average of marginal contributions to all possible coalitions
 
 ##### 장점: contrastive explanation 가능(전체 dataset/subset/single data point와도 비교 가능), solid theory 있음
 ##### 단점: 연산량 ↑, 잘못된 해석의 가능성(해당 feature가 제거되었을 대의 contribution이 아닌, feature value가 average와의 차이에 기여하는 정도를 나타냄), prediction model이 아님, feature가 correlated 되어잇으면, unrealistic data를 포함할 수 있음
