@@ -1,7 +1,7 @@
 # Convolutional Neural Networks for Visual Recognition
 
 ## Image Classification
-ㅁ 어려움: 
+■ 어려움: 
  1) Viewpoint variation: camera 위치에 의한 variation
  2) Scale variation: object의 크기
  3) Deformation: object 형태의 변화
@@ -9,3 +9,30 @@
  5) Illumination conditions: 빛 조건
  6) Background clutter: 배경에 섞여들어가는 경우
  7) Intra-class variation: 같은 class에 속해 있어도 형태가 다름
+
+### Nearest Neighbor Classifier
+distance가 가장 작은 training sample의 class를 선택
+
+#### K-Nearest Neighbor Classifier
+distance가 가장 작은 K개 training samples의 class 중 가장 많은 class를 선택
+K가 클수록 smoothing되는 효과(better generalization)
+
+##### 장점: 구현과 이해가 쉬움, 학습에 시간이 안 듦
+##### 단점: test에 시간이 너무 많이 듦, pixel-based distance는 실제로 잘 안 먹힘(shift, scale variation 등), 항상 training set을 들고 있어야 함
+
+■ Cross-validation: hyperparameter를 정하기 위한 학습을 test set을 포함해서 하면, overfit 발생할 가능성이 있음 -> training set에서 validation set을 random으로 구성하는 것을 반복하며 최적의 hyperparameter를 찾아감
+
+
+***
+### Linear Classification
+#### Score function: data를 class score로 연결시켜주는 함수(여기서는 W*x + b)
+ - 학습한 후에는 training set은 버리고 score function만 가지고 있으면 됨
+ - W의 각 row가 각 class의 score function이 됨
+■ Image Preprocessing: normalization이 꼭 필요(zero-centering, 0~1 등)
+
+#### Loss(cost) function: predicted와 real class의 차이를 정량화하는 함수
+1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 $$delta (margin)만큼 크기를 원한다는 의미의 loss
+
+
+
+
