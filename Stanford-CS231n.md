@@ -35,7 +35,7 @@ K가 클수록 smoothing되는 효과(better generalization)
 
 #### Loss(cost) function: predicted와 real class의 차이를 정량화하는 함수
 1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta (margin)만큼 크기를 원한다는 의미의 loss  
-Li=∑j≠yimax(0,sj−syi+Δ)
+$$Li=∑j≠yimax(0,sj−syi+Δ)
 
 
 
