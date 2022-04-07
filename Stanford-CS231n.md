@@ -34,7 +34,7 @@ K가 클수록 smoothing되는 효과(better generalization)
 ■ Image Preprocessing: normalization이 꼭 필요(zero-centering, 0~1 등)
 
 #### Loss(cost) function: predicted와 real class의 차이를 정량화하는 함수
-1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta (margin)만큼 크기를 원한다는 의미의 loss  
+1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta; (margin)만큼 크기를 원한다는 의미의 loss  
 ![SmartSelect_20220407-145456_Chrome](https://user-images.githubusercontent.com/86472107/162129986-c572985f-82ba-473d-bc16-3c9ba5565feb.jpg)
 
 
