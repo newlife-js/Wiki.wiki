@@ -38,4 +38,10 @@ K가 클수록 smoothing되는 효과(better generalization)
 ![SmartSelect_20220407-145456_Chrome](https://user-images.githubusercontent.com/86472107/162129986-c572985f-82ba-473d-bc16-3c9ba5565feb.jpg)
 ■ Regularization: 같은 결과를 내뱉는 W들은 무한히 존재함(ex: W의 상수배)
  -> regularization loss(&lambda;R(W))를 기존 loss에 더함
+![SmartSelect_20220407-152713_Chrome](https://user-images.githubusercontent.com/86472107/162134268-57a4147d-e81c-40ce-a25c-3069939f3c2c.jpg)
+- regularization term에 의해 &Delta;의 크기는 효과가 없어짐 -> 보통 1로 고정
+
+***
+### Softmax Classifier
+
 
