@@ -37,5 +37,5 @@ K가 클수록 smoothing되는 효과(better generalization)
 1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta; (margin)만큼 크기를 원한다는 의미의 loss  
 ![SmartSelect_20220407-145456_Chrome](https://user-images.githubusercontent.com/86472107/162129986-c572985f-82ba-473d-bc16-3c9ba5565feb.jpg)
 ■ Regularization: 같은 결과를 내뱉는 W들은 무한히 존재함(ex: W의 상수배)
- -> regularization loss(&lamda;R(W))를 기존 loss에 더함
+ -> regularization loss(&lambda;R(W))를 기존 loss에 더함
 
