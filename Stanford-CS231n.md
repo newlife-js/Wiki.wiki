@@ -1,4 +1,5 @@
 # Convolutional Neural Networks for Visual Recognition
+(https://cs231n.github.io/)
 
 ## Image Classification
 ■ 어려움: 
@@ -14,7 +15,7 @@
 distance가 가장 작은 training sample의 class를 선택
 
 #### K-Nearest Neighbor Classifier
-distance가 가장 작은 K개 training samples의 class 중 가장 많은 class를 선택
+distance가 가장 작은 K개 training samples의 class 중 가장 많은 class를 선택  
 K가 클수록 smoothing되는 효과(better generalization)
 
 ##### 장점: 구현과 이해가 쉬움, 학습에 시간이 안 듦
@@ -28,11 +29,13 @@ K가 클수록 smoothing되는 효과(better generalization)
 #### Score function: data를 class score로 연결시켜주는 함수(여기서는 W*x + b)
  - 학습한 후에는 training set은 버리고 score function만 가지고 있으면 됨
  - W의 각 row가 각 class의 score function이 됨
+![image](https://user-images.githubusercontent.com/86472107/162129424-a8001b4f-118b-4203-8df6-4994147e31ea.png)
+
 ■ Image Preprocessing: normalization이 꼭 필요(zero-centering, 0~1 등)
 
 #### Loss(cost) function: predicted와 real class의 차이를 정량화하는 함수
-1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 $$delta (margin)만큼 크기를 원한다는 의미의 loss
-
+1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta (margin)만큼 크기를 원한다는 의미의 loss
+Li=∑j≠yimax(0,sj−syi+Δ)
 
 
 
