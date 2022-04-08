@@ -34,7 +34,7 @@ K가 클수록 smoothing되는 효과(better generalization)
 ■ Image Preprocessing: normalization이 꼭 필요(zero-centering, 0~1 등)
 
 #### Loss(cost) function: predicted와 real class의 차이를 정량화하는 함수
-1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta; (margin)만큼 크기를 원한다는 의미의 loss  
+1) Multiclass SVM Loss: correct class에 대한 score가 incorrect class에 대한 score보다 특정 &Delta; (margin)만큼 크기를 원한다는 의미의 loss(hinge loss)  
 ![SmartSelect_20220407-145456_Chrome](https://user-images.githubusercontent.com/86472107/162129986-c572985f-82ba-473d-bc16-3c9ba5565feb.jpg)
 ■ Regularization: 같은 결과를 내뱉는 W들은 무한히 존재함(ex: W의 상수배)
  -> regularization loss(&lambda;R(W))를 기존 loss에 더함
@@ -43,5 +43,11 @@ K가 클수록 smoothing되는 효과(better generalization)
 
 ***
 ### Softmax Classifier
+score function: softmax function  
+loss function: cross-entropy function  
+![SmartSelect_20220408-151511_Chrome](https://user-images.githubusercontent.com/86472107/162375761-8aaba6ff-7703-42c9-9a7a-db5720a46a3f.jpg)
+
+■ SVM vs Softmax
+![SmartSelect_20220408-152024_Chrome](https://user-images.githubusercontent.com/86472107/162376353-b0064a1e-cac3-4006-bebc-ec01d3f6a57a.jpg)
 
 
