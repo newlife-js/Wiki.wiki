@@ -51,10 +51,14 @@ loss function: cross-entropy function
 ![SmartSelect_20220408-152024_Chrome](https://user-images.githubusercontent.com/86472107/162376353-b0064a1e-cac3-4006-bebc-ec01d3f6a57a.jpg)
 
 ***
-## Optimization
+### Optimization
 loss를 최소화하는 W를 찾는 것
 1) Random search: W를 랜덤으로 변화시키면서 가장 loss가 작은 W를 찾음  
 2) Random local search: 랜덤으로 변화시킨 W가 loss를 줄이는 방향으로만 진행  
 3) Gradient descent: loss function의 기울기를 따라서 loss를 줄이는 방향으로 진행  
 * Mini-batch GD: 모든 dataset에 대해 loss를 계산하고 W를 업데이트하는 것은 오래 걸리므로, batch로 dataset을 나누어 mini-batch마다 업데이트
-* Stochastic GD(SGD): 
+* Stochastic GD(SGD): 1 sample마다 업데이트
+
+***
+### Back Propagation
+chain rule을 이용해 gradient를 쉽게 계산하는 방법
