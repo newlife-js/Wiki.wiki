@@ -66,4 +66,5 @@ chain rule을 이용해 gradient를 쉽게 계산하는 방법
 - 더하기: 양쪽으로 똑같이 분배
 - 곱하기: 양쪽 swap
 - max: max값을 가진 쪽으로 route, 아닌 쪽은 0
-ㅎㄷ
+
+* staged computation: chain rule을 쉽게 적용하기 위해서 식을 이해하기 쉬운 stage로 나누어 gradient를 계산
