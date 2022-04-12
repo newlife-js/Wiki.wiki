@@ -62,3 +62,8 @@ loss를 최소화하는 W를 찾는 것
 ***
 ### Back Propagation
 chain rule을 이용해 gradient를 쉽게 계산하는 방법
+![SmartSelect_20220412-175946_Chrome](https://user-images.githubusercontent.com/86472107/162922857-ab4bbf2b-5db4-44e5-b893-f2e653ab6ca0.jpg)
+- 더하기: 양쪽으로 똑같이 분배
+- 곱하기: 양쪽 swap
+- max: max값을 가진 쪽으로 route, 아닌 쪽은 0
+ㅎㄷ
