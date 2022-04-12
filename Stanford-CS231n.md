@@ -68,3 +68,15 @@ chain rule을 이용해 gradient를 쉽게 계산하는 방법
 - max: max값을 가진 쪽으로 route, 아닌 쪽은 0
 
 * staged computation: chain rule을 쉽게 적용하기 위해서 식을 이해하기 쉬운 stage로 나누어 gradient를 계산
+
+***
+### Neural Network
+model의 구조를 neuron의 연결로 구조화한 방법  
+> x: input signal(@ dendrites)
+> wx + b: @ cell body
+> f: activation function
+> f(wx+b): output signal(@ axon)
+
+❗ Linear classifier를 single neuron으로 표현 가능
+
+#### Activation function
