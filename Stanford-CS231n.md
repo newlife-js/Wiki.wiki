@@ -98,3 +98,17 @@ Neuron의 각 단계에 non-linearity를 부여하기 위한 함수
 ❕ PReLU: 각각의 neuron별로 slope를 parameter로 줌
 
 5) Maxout: max(w1x+b1, w2x+b2), ReLu의 일반화 버전
+
+❗ ReLU를 쓰되 learning rate을 신경 쓰고, Leaky ReLU나 Maxout을 시도, Sigmoid는 절대 사용하지 말고, tanh는 사용해도 ReLU보단 안 좋을 것
+
+#### Data Preprocessing
+- Mean subtraction: zero centering
+- Normalization: std로 나누기 / max-min으로 나누기
+- PCA(Principal Component Anlaysis): 차원 축소
+- Whitening: PCA된 데이터를 normalization
+
+#### Weight Initialization
+> all-zero(x): 모든 뉴런이 같은 output을 내놓는다면, backprogation도 모두 동일하게 진행됨
+> small random numbers: zero-centered된 small gaussian
+> calibrating variances: input의 숫자가 많아지면 variance도 커지므로, 1/sqrt(n)으로 calibration 해줌
+> sparse initialization: 적은 숫자의 뉴런들만 randomly connected되고, 나머지는 0
