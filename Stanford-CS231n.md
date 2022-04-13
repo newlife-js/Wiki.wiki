@@ -112,3 +112,5 @@ Neuron의 각 단계에 non-linearity를 부여하기 위한 함수
 > small random numbers: zero-centered된 small gaussian
 > calibrating variances: input의 숫자가 많아지면 variance도 커지므로, 1/sqrt(n)으로 calibration 해줌
 > sparse initialization: 적은 숫자의 뉴런들만 randomly connected되고, 나머지는 0
+
+* Batch Normalization: Fully connected layer 바로 뒤(or non_linearity 이전)에 삽입해서 
