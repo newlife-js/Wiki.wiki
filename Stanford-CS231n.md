@@ -62,6 +62,14 @@ loss를 최소화하는 W를 찾는 것
 ❗ W의 차원당 h를 더해 loss를 구해 gradient를 계산하는 numerical gradient는 효율 너무 떨어짐 -> loss function은 W의 함수이므로 공식 자체만으로 계산을 하는 analytic gradient 사용
 후에 analytic gradient와 numerical gradient이 차이가 없는 지를 확인하는 gradient check 필요
 
+🔲 단순히 gradient로만 optimization을 진행한다면 Local minima 혹은 saddle point에 갇힐 수 있음, W의 차원별로 loss의 변화 크기가 차이가 나면, 큰 차원에서는 크게 jittering하고, 작은 차원에서는 너무 천천히 움직일 수 있음. -> Momentum 적용
+- Momentum:기존 움직이던 속도에 gradient를 합한 만큼을 빼줌
+- Nesterov Momentum: Momentum에 의해 이동안 위치에서의 gradient를 반영하여 update
+- Adagrad: learning rate를 차원별 grad_squared의 historical sum의 sqrt로 나누어줌(차원별 steep/flat 차이를 해소시켜줌)
+- RMSProp: grad_squared에 decay_rate 적용
+- Adam: Momentum + AdaGrad
+
+
 ***
 ### Back Propagation
 chain rule을 이용해 gradient를 쉽게 계산하는 방법
