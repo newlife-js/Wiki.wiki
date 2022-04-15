@@ -59,6 +59,9 @@ loss를 최소화하는 W를 찾는 것
 * Mini-batch GD: 모든 dataset에 대해 loss를 계산하고 W를 업데이트하는 것은 오래 걸리므로, batch로 dataset을 나누어 mini-batch마다 업데이트
 * Stochastic GD(SGD): 1 sample마다 업데이트
 
+❗ W의 차원당 h를 더해 loss를 구해 gradient를 계산하는 numerical gradient는 효율 너무 떨어짐 -> loss function은 W의 함수이므로 공식 자체만으로 계산을 하는 analytic gradient 사용
+후에 analytic gradient와 numerical gradient이 차이가 없는 지를 확인하는 gradient check 필요
+
 ***
 ### Back Propagation
 chain rule을 이용해 gradient를 쉽게 계산하는 방법
