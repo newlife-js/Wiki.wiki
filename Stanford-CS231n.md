@@ -83,9 +83,9 @@ chain rule을 이용해 gradient를 쉽게 계산하는 방법
 ***
 ### Neural Network
 model의 구조를 neuron의 연결로 구조화한 방법  
-> x: input signal(@ dendrites)
-> wx + b: @ cell body
-> f: activation function
+> x: input signal(@ dendrites)  
+> wx + b: @ cell body  
+> f: activation function  
 > f(wx+b): output signal(@ axon)
 
 ❗ Linear classifier를 single neuron으로 표현 가능
