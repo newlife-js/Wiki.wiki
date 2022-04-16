@@ -96,16 +96,17 @@ Neuron의 각 단계에 non-linearity를 부여하기 위한 함수
 1) Sigmoid: 1/(1+e^-x) (0~1 범위)
 > saturation: 양끝에서 saturation되기 때문에 gradient가 vanishing할 수 있음, weight initialization에 주의 필요  
 > not zero-centered: neuron으로 들어오는 데이터가 모두 positive라면 backpropagation동안 w가 모두 positivie이거나 negative이기 때문에, 최적의 해를 찾기 위해 불필요한 zig-zag 방식의 weight update가 생길 수 있음.  
+
 ![image](https://user-images.githubusercontent.com/86472107/163077290-a19227ec-4837-4e1d-aed1-b1d2c4aa4781.png)
 
 2) Tanh: saturation / zero-centered
 
 3) ReLU: max(0,x)
-> saturation 문제 해결 -> 빠르게 최적의 해를 찾아감
-> sigmoid, tanh에 비해 연산이 간단
-> Dying ReLU: 음수를 가진 신호들은 살아날 수 없음...
+> saturation 문제 해결 -> 빠르게 최적의 해를 찾아감  
+> sigmoid, tanh에 비해 연산이 간단  
+> Dying ReLU: 음수를 가진 신호들은 살아날 수 없음...  
 
-4) Leaky ReLU: dying ReLU를 해결하기 위해 음수에도 기울기를 작게 줌
+4) Leaky ReLU: dying ReLU를 해결하기 위해 음수에도 기울기를 작게 줌  
 ❕ PReLU: 각각의 neuron별로 slope를 parameter로 줌
 
 5) Maxout: max(w1x+b1, w2x+b2), ReLu의 일반화 버전
