@@ -94,8 +94,8 @@ model의 구조를 neuron의 연결로 구조화한 방법
 Neuron의 각 단계에 non-linearity를 부여하기 위한 함수  
 
 1) Sigmoid: 1/(1+e^-x) (0~1 범위)
-> saturation: 양끝에서 saturation되기 때문에 gradient가 vanishing할 수 있음, weight initialization에 주의 필요
-> not zero-centered: neuron으로 들어오는 데이터가 모두 positive라면 backpropagation동안 w가 모두 positivie이거나 negative이기 때문에, 최적의 해를 찾기 위해 불필요한 zig-zag 방식의 weight update가 생길 수 있음.
+> saturation: 양끝에서 saturation되기 때문에 gradient가 vanishing할 수 있음, weight initialization에 주의 필요  
+> not zero-centered: neuron으로 들어오는 데이터가 모두 positive라면 backpropagation동안 w가 모두 positivie이거나 negative이기 때문에, 최적의 해를 찾기 위해 불필요한 zig-zag 방식의 weight update가 생길 수 있음.  
 ![image](https://user-images.githubusercontent.com/86472107/163077290-a19227ec-4837-4e1d-aed1-b1d2c4aa4781.png)
 
 2) Tanh: saturation / zero-centered
