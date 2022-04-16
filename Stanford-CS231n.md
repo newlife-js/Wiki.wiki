@@ -129,6 +129,6 @@ Neuron의 각 단계에 non-linearity를 부여하기 위한 함수
 
 * Regularization: Overfitting을 줄이기 위해 weight의 크기를 loss function에 더해서 제한하는 방법
 > L2 regularization: weight의 제곱합 * &lambda;  
-> L1 regularization(Elastic Net regularization): weight의 절대값의 합 * &lambda;, sparse하게 만드는 효과  
+> L1 regularization: weight의 절대값의 합 * &lambda;, sparse하게 만드는 효과  
 > Max norm constraints: loss function에 더하는 대신 각 뉴런에서의 weight 절대값의 합에 제한을 둠  
 > Dropout: 뉴런을 drop하지 않고 살릴 지를 확률 p로 지정해서, 특정 뉴런만 학습에 사용되도록  
