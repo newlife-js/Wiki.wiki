@@ -120,15 +120,15 @@ Neuron의 각 단계에 non-linearity를 부여하기 위한 함수
 - Whitening: PCA된 데이터를 normalization
 
 #### Weight Initialization
-> all-zero(x): 모든 뉴런이 같은 output을 내놓는다면, backprogation도 모두 동일하게 진행됨
-> small random numbers: zero-centered된 small gaussian
-> calibrating variances: input의 숫자가 많아지면 variance도 커지므로, 1/sqrt(n)으로 calibration 해줌
-> sparse initialization: 적은 숫자의 뉴런들만 randomly connected되고, 나머지는 0
+> all-zero(x): 모든 뉴런이 같은 output을 내놓는다면, backprogation도 모두 동일하게 진행됨  
+> small random numbers: zero-centered된 small gaussian  
+> calibrating variances: input의 숫자가 많아지면 variance도 커지므로, 1/sqrt(n)으로 calibration 해줌  
+> sparse initialization: 적은 숫자의 뉴런들만 randomly connected되고, 나머지는 0  
 
 * Batch Normalization: Batch 간의 layer별 데이터 분포가 달라지는 것(Internal Covariant Shift)을 방지하기 위해 fully connected layer 바로 뒤(혹은 non_linearity 이전)에 배치의 평균과 분산을 이용해 normalization을 진행
 
 * Regularization: Overfitting을 줄이기 위해 weight의 크기를 loss function에 더해서 제한하는 방법
-> L2 regularization: weight의 제곱합 * &lambda;
-> L1 regularization(Elastic Net regularization): weight의 절대값의 합 * &lambda;, sparse하게 만드는 효과
-> Max norm constraints: loss function에 더하는 대신 각 뉴런에서의 weight 절대값의 합에 제한을 둠
-> Dropout: 뉴런을 drop하지 않고 살릴 지를 확률 p로 지정해서, 특정 뉴런만 학습에 사용되도록
+> L2 regularization: weight의 제곱합 * &lambda;  
+> L1 regularization(Elastic Net regularization): weight의 절대값의 합 * &lambda;, sparse하게 만드는 효과  
+> Max norm constraints: loss function에 더하는 대신 각 뉴런에서의 weight 절대값의 합에 제한을 둠  
+> Dropout: 뉴런을 drop하지 않고 살릴 지를 확률 p로 지정해서, 특정 뉴런만 학습에 사용되도록  
