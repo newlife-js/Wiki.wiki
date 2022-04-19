@@ -7,6 +7,7 @@ import matplotlib.pyplot as plt
 
 <details>
  <summary>
+
 **※ 스타일**
 </summary>
 
