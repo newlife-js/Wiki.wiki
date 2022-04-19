@@ -60,3 +60,8 @@ ax2.plot()
  - dpi: 해상도
  - bbox_inches: 저장할 그래프의 영역
 
+#### OO-style
+figure와 axes를 명시적으로 선언해준 후에 플랏
+```python
+fig, ax = plt.subplots()
+```
