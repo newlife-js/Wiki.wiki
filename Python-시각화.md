@@ -89,10 +89,10 @@ mpl.rcParams['lines.linestyle'] = '--'
 
 ■ 텍스트  
 matplotlib은 LaTex 표현식 허용  
-![image](https://user-images.githubusercontent.com/86472107/163938869-13bd2e95-0375-4d09-adb7-8946000071c5.png)
+<img src="https://user-images.githubusercontent.com/86472107/163938869-13bd2e95-0375-4d09-adb7-8946000071c5.png" width=400/>
 
 ■ Annotate: 주석 달기  
-![image](https://user-images.githubusercontent.com/86472107/163939000-4eec5049-77e9-4d12-8de2-c7d7f0e7ca10.png)
+<img src="https://user-images.githubusercontent.com/86472107/163939000-4eec5049-77e9-4d12-8de2-c7d7f0e7ca10.png" width=400/>
 
 ***
 # Seaborn
@@ -102,12 +102,12 @@ Matplotlib에 비해 쉽고 직관적, 시각화 결과가 훨씬 보기 좋음
 pandas와 궁합이 좋아서 dataframe의 입력을 받아 그릴 수 있음  
 시각화에 필요한 통계량 계산을 내부적으로 처리  
 sample 데이터셋을 제공(sns.load_dataset())
-![image](https://user-images.githubusercontent.com/86472107/163946737-95958eec-e81b-456a-a518-dca3f7c50a66.png)
+<img src="https://user-images.githubusercontent.com/86472107/163946737-95958eec-e81b-456a-a518-dca3f7c50a66.png" width=600/>
 
 ■ Figure level plot
-![image](https://user-images.githubusercontent.com/86472107/163948174-221c848e-31dc-4b4e-806f-e382574e09a2.png)
+<img src="https://user-images.githubusercontent.com/86472107/163948174-221c848e-31dc-4b4e-806f-e382574e09a2.png" width=600/>
 
-■ Wide format 지원
+■ Wide format 지원  
 <img src="https://user-images.githubusercontent.com/86472107/163949432-852c0a8e-e36c-434f-ad71-f46a540ce7d2.png" width=600/>
 
 
