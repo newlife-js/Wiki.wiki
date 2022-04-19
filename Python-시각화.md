@@ -108,6 +108,6 @@ sample 데이터셋을 제공(sns.load_dataset())
 ![image](https://user-images.githubusercontent.com/86472107/163948174-221c848e-31dc-4b4e-806f-e382574e09a2.png)
 
 ■ Wide format 지원
-<img src="https://user-images.githubusercontent.com/86472107/163949432-852c0a8e-e36c-434f-ad71-f46a540ce7d2.png" width=800/>
+<img src="https://user-images.githubusercontent.com/86472107/163949432-852c0a8e-e36c-434f-ad71-f46a540ce7d2.png" width=600/>
 
 
