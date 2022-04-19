@@ -6,10 +6,7 @@ import matplotlib.pyplot as plt
 ```
 
 <details>
- <summary>
-
-**※ 스타일**
-</summary>
+ <summary>※ 스타일</summary>
 
 ```python
 plt.plot(x, y, 'ko--')
