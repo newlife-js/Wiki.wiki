@@ -68,4 +68,5 @@ fig, ax = plt.subplots()
 
 ■ axis limit
 equal: x축과 y축의 scale을 동일하게 맞춤
-![image](https://user-images.githubusercontent.com/86472107/163935756-4c8aa9f6-7fa8-40fb-8801-b2593cdb5716.png)
+
+![image](https://user-images.githubusercontent.com/86472107/163935863-ca90358f-2436-4a27-a69f-d8e0abe09893.png)
