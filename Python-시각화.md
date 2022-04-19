@@ -40,8 +40,8 @@ fig = plt.Figure(figsize=(10,5))
 
 ■ axes: 하나의 플롯
 ```python
-# plt.subplot(행/열/순서)
-plt.subplot(211)
+# plt.subplot(행,열,index)
+plt.subplot(211) # plt.subplot(2,1,1)
 plt.plot()
 plt.subplot(212)
 plt.plot()
@@ -60,8 +60,12 @@ ax2.plot()
  - dpi: 해상도
  - bbox_inches: 저장할 그래프의 영역
 
-#### OO-style
-figure와 axes를 명시적으로 선언해준 후에 플랏
+#### OO-style(객체지향 스타일)
+figure와 axes 객체를 명시적으로 선언해준 후에 플랏
 ```python
 fig, ax = plt.subplots()
 ```
+
+■ axis limit
+equal: x축과 y축의 scale을 동일하게 맞춤
+![image](https://user-images.githubusercontent.com/86472107/163935756-4c8aa9f6-7fa8-40fb-8801-b2593cdb5716.png)
