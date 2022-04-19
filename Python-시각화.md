@@ -14,19 +14,19 @@ plt.plot(x, y, color='k', linestyle='dashed', marker='o'
 ```
 k: 검정색(약자를 사용해도 되고, RGB 코드 사용해도 됨), o: 원모양, --: 점선
 ### color
-![image](https://user-images.githubusercontent.com/86472107/163925737-fbd11d50-1735-41f6-b03f-f343bd25ddae.png)
-![image](https://user-images.githubusercontent.com/86472107/163925667-404c1097-7cb1-408b-a223-708e0812e950.png)
+<img src="https://user-images.githubusercontent.com/86472107/163925737-fbd11d50-1735-41f6-b03f-f343bd25ddae.png" width=400/>
+<img src="https://user-images.githubusercontent.com/86472107/163925667-404c1097-7cb1-408b-a223-708e0812e950.png" width=600/>
 
 ### marker
-![image](https://user-images.githubusercontent.com/86472107/163925903-c877d32e-53bc-4743-8212-c03562198d2a.png)
-![image](https://user-images.githubusercontent.com/86472107/163925919-11641ecd-9963-484a-b439-65f1a8363518.png)
-![image](https://user-images.githubusercontent.com/86472107/163925940-40447826-a4f1-4365-a631-2a4e84115c04.png)
+<img src="https://user-images.githubusercontent.com/86472107/163925903-c877d32e-53bc-4743-8212-c03562198d2a.png" width=400/>
+<img src="https://user-images.githubusercontent.com/86472107/163925919-11641ecd-9963-484a-b439-65f1a8363518.png" width=400/>
+<img src="https://user-images.githubusercontent.com/86472107/163925940-40447826-a4f1-4365-a631-2a4e84115c04.png" width=400/>
 
 ### line
-![image](https://user-images.githubusercontent.com/86472107/163926346-85e22f40-e199-496d-aa1b-07de9100cba9.png)
+<img src="https://user-images.githubusercontent.com/86472107/163926346-85e22f40-e199-496d-aa1b-07de9100cba9.png" width=600/>
 
 ### label, title, legend
-![image](https://user-images.githubusercontent.com/86472107/163925816-cc46ec44-c191-4628-a90b-3eaf1ae3aed3.png)
+<img src="https://user-images.githubusercontent.com/86472107/163925816-cc46ec44-c191-4628-a90b-3eaf1ae3aed3.png" width=400/>
 
 </details>
 
@@ -59,7 +59,7 @@ plt.tight_layout() # subplot끼리 겹치지 않도록
 ```
 예)
 3번째 플랏은 figure를 2개로 나눈거의 2번째라는 뜻임(1번째는 그리지 않은 것)
-![image](https://user-images.githubusercontent.com/86472107/163938620-e70d9fea-dfae-48d7-a4ed-66cf6d24d8d8.png)
+<img src="https://user-images.githubusercontent.com/86472107/163938620-e70d9fea-dfae-48d7-a4ed-66cf6d24d8d8.png" width=400/>
 
 
 ■ axis: 그래프의 x축, y축에 대한 눈금(tick)과 label을 가짐  
@@ -77,7 +77,7 @@ fig, ax = plt.subplots()
 ■ axis limit  
 equal: x축과 y축의 scale을 동일하게 맞춤
 
-![image](https://user-images.githubusercontent.com/86472107/163935863-ca90358f-2436-4a27-a69f-d8e0abe09893.png)
+<img src="https://user-images.githubusercontent.com/86472107/163935863-ca90358f-2436-4a27-a69f-d8e0abe09893.png" width=400/>
 
 ■ rcParams 설정  
 matplotlib의 rc 설정은 matplotlib.rc 라고 불리는 dictionary-like 변수에 저장되어 있다.  
@@ -104,7 +104,7 @@ pandas와 궁합이 좋아서 dataframe의 입력을 받아 그릴 수 있음
 sample 데이터셋을 제공(sns.load_dataset())
 <img src="https://user-images.githubusercontent.com/86472107/163946737-95958eec-e81b-456a-a518-dca3f7c50a66.png" width=600/>
 
-■ Figure level plot
+■ Figure level plot  
 <img src="https://user-images.githubusercontent.com/86472107/163948174-221c848e-31dc-4b4e-806f-e382574e09a2.png" width=600/>
 
 ■ Wide format 지원  
