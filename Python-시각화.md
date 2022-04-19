@@ -96,5 +96,18 @@ matplotlib은 LaTex 표현식 허용
 
 ***
 # Seaborn
-Matplotlib 기반으로 다양한 색상 테마와 통계용 차트 등의 기능을 추가([seaborn.pydata.org](seaborn.pydata.org))  
-통계 기능은 Statsmodels 패키지에 의존
+Matplotlib 기반으로 다양한 색상 테마와 통계용 차트 등의 기능을 추가([seaborn.pydata.org](https://seaborn.pydata.org/))  
+통계 기능은 Statsmodels 패키지에 의존  
+Matplotlib에 비해 쉽고 직관적, 시각화 결과가 훨씬 보기 좋음  
+pandas와 궁합이 좋아서 dataframe의 입력을 받아 그릴 수 있음  
+시각화에 필요한 통계량 계산을 내부적으로 처리  
+sample 데이터셋을 제공(sns.load_dataset())
+![image](https://user-images.githubusercontent.com/86472107/163946737-95958eec-e81b-456a-a518-dca3f7c50a66.png)
+
+■ Figure level plot
+![image](https://user-images.githubusercontent.com/86472107/163948174-221c848e-31dc-4b4e-806f-e382574e09a2.png)
+
+■ Wide format 지원
+![image](https://user-images.githubusercontent.com/86472107/163949432-852c0a8e-e36c-434f-ad71-f46a540ce7d2.png)
+
+
