@@ -1,4 +1,4 @@
-## Matplotlib
+# Matplotlib
 파이썬 시각화의 기본([matplotlib.org](https://matplotlib.org/))
 
 ```python
@@ -93,3 +93,7 @@ matplotlib은 LaTex 표현식 허용
 
 ■ Annotate: 주석 달기  
 ![image](https://user-images.githubusercontent.com/86472107/163939000-4eec5049-77e9-4d12-8de2-c7d7f0e7ca10.png)
+
+***
+# Seaborn
+
