@@ -31,7 +31,32 @@ k: 검정색(약자를 사용해도 되고, RGB 코드 사용해도 됨), o: 원
 
 </details>
 
-- figure: 그림이 그려지는 캔버스(matplotlib의 기본 컨테이너)
-- axes: 하나의 플롯
-- axis: 그래프의 x축, y축에 대한 눈금(tick)과 label을 가짐
-- spines: 데이터 영역 경계를 나타내는 선
+■ figure: 그림이 그려지는 캔버스(matplotlib의 기본 컨테이너)
+> 모든 그림은 Figure 객체임  
+> 일반적으로 plot명령 등을 실행하면 자동으로 Figure를 생성함  
+```python
+fig = plt.Figure(figsize=(10,5))
+```
+
+■ axes: 하나의 플롯
+```python
+# plt.subplot(행/열/순서)
+plt.subplot(211)
+plt.plot()
+plt.subplot(212)
+plt.plot()
+```
+```python
+fig=plt.figure()
+ax1=fig.add_subplot(2,1,1)
+ax1.plot()
+ax2 = fig.add_subplot(2,1,2)
+ax2.plot()
+```
+
+■ axis: 그래프의 x축, y축에 대한 눈금(tick)과 label을 가짐
+■ spines: 데이터 영역 경계를 나타내는 선
+■ 저장: plt.savefig('figpath.png', dpi=400, bbox_inched='tight')
+ - dpi: 해상도
+ - bbox_inches: 저장할 그래프의 영역
+
