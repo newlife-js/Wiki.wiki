@@ -112,7 +112,15 @@ sample 데이터셋을 제공(sns.load_dataset())
 
 ***
 ### ※ Pandas
-[pandas plot doc](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.html)
+[pandas plot doc](https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.plot.html)  
 DataFrame을 직접 사용하여 시각화를 할 수 있음  
 plot이라는 메소드를 사용, matplotlib을 내부에서 임포트하고 있음  
 plot메소드의 kind 인수로 다양한 종류의 플롯을 하거나, df.plot.bar()와 같이 직접 메소드 사용 가능  
+
+
+***
+# Plotly
+Plotly Javascript library 기반 interactive 플랏 라이브러리([plotly.com](https://plotly.com/))
+#### 장점: 코드의 간편함, interactivity, Dashboard 작성이 용이
+
+
