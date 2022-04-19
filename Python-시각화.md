@@ -74,12 +74,12 @@ figure와 axes 객체를 명시적으로 선언해준 후에 플랏
 fig, ax = plt.subplots()
 ```
 
-■ axis limit
+■ axis limit  
 equal: x축과 y축의 scale을 동일하게 맞춤
 
 ![image](https://user-images.githubusercontent.com/86472107/163935863-ca90358f-2436-4a27-a69f-d8e0abe09893.png)
 
-■ rcParams 설정
+■ rcParams 설정  
 matplotlib의 rc 설정은 matplotlib.rc 라고 불리는 dictionary-like 변수에 저장되어 있다.  
 ```python
 import matplotlib as mpl
@@ -87,9 +87,9 @@ mpl.rcParams['lines.linewidth'] = 2
 mpl.rcParams['lines.linestyle'] = '--'
 ```
 
-■ 텍스트
-matplotlib은 LaTex 표현식 허용
+■ 텍스트  
+matplotlib은 LaTex 표현식 허용  
 ![image](https://user-images.githubusercontent.com/86472107/163938869-13bd2e95-0375-4d09-adb7-8946000071c5.png)
 
-■ Annotate: 주석 달기
+■ Annotate: 주석 달기  
 ![image](https://user-images.githubusercontent.com/86472107/163939000-4eec5049-77e9-4d12-8de2-c7d7f0e7ca10.png)
