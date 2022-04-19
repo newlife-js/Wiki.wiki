@@ -54,8 +54,8 @@ ax2 = fig.add_subplot(2,1,2)
 ax2.plot()
 ```
 
-■ axis: 그래프의 x축, y축에 대한 눈금(tick)과 label을 가짐
-■ spines: 데이터 영역 경계를 나타내는 선
+■ axis: 그래프의 x축, y축에 대한 눈금(tick)과 label을 가짐  
+■ spines: 데이터 영역 경계를 나타내는 선  
 ■ 저장: plt.savefig('figpath.png', dpi=400, bbox_inched='tight')
  - dpi: 해상도
  - bbox_inches: 저장할 그래프의 영역
