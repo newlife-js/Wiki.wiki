@@ -14,7 +14,7 @@ plt.plot(x, y, color='k', linestyle='dashed', marker='o'
 ```
 k: 검정색(약자를 사용해도 되고, RGB 코드 사용해도 됨), o: 원모양, --: 점선
 ### color
-<img src="https://user-images.githubusercontent.com/86472107/163925737-fbd11d50-1735-41f6-b03f-f343bd25ddae.png" width=400/>
+<img src="https://user-images.githubusercontent.com/86472107/163925737-fbd11d50-1735-41f6-b03f-f343bd25ddae.png" width=600/>
 <img src="https://user-images.githubusercontent.com/86472107/163925667-404c1097-7cb1-408b-a223-708e0812e950.png" width=600/>
 
 ### marker
@@ -26,7 +26,7 @@ k: 검정색(약자를 사용해도 되고, RGB 코드 사용해도 됨), o: 원
 <img src="https://user-images.githubusercontent.com/86472107/163926346-85e22f40-e199-496d-aa1b-07de9100cba9.png" width=600/>
 
 ### label, title, legend
-<img src="https://user-images.githubusercontent.com/86472107/163925816-cc46ec44-c191-4628-a90b-3eaf1ae3aed3.png" width=400/>
+<img src="https://user-images.githubusercontent.com/86472107/163925816-cc46ec44-c191-4628-a90b-3eaf1ae3aed3.png" width=600/>
 
 </details>
 
