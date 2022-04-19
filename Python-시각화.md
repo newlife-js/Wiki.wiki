@@ -96,4 +96,5 @@ matplotlib은 LaTex 표현식 허용
 
 ***
 # Seaborn
-
+Matplotlib 기반으로 다양한 색상 테마와 통계용 차트 등의 기능을 추가([seaborn.pydata.org](seaborn.pydata.org))  
+통계 기능은 Statsmodels 패키지에 의존
