@@ -12,6 +12,7 @@
     * [Associate Architect](https://github.com/newlife-js/Wiki/wiki/Associate-Architect)
     * [Interpretable Machine Learning](https://github.com/newlife-js/Wiki/wiki/Interpretable-Machine-Learning)
     * [GAN](https://github.com/newlife-js/Wiki/wiki/GAN)
+    * [Python 시각화](https://github.com/newlife-js/Wiki/wiki/Python-%EC%8B%9C%EA%B0%81%ED%99%94)
   * [기타](https://github.com/newlife-js/Wiki/wiki/%EA%B8%B0%ED%83%80)
     * [Wiki 이미지 삽입](https://github.com/newlife-js/Wiki/wiki/Wiki-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%BD%EC%9E%85)
     * [git](https://github.com/newlife-js/Wiki/wiki/git)
