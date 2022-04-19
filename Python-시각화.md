@@ -110,4 +110,8 @@ sample 데이터셋을 제공(sns.load_dataset())
 ■ Wide format 지원  
 <img src="https://user-images.githubusercontent.com/86472107/163949432-852c0a8e-e36c-434f-ad71-f46a540ce7d2.png" width=600/>
 
-
+***
+# Pandas
+DataFrame을 직접 사용하여 시각화를 할 수 있음  
+plot이라는 메소드를 사용, matplotlib을 내부에서 임포트하고 있음  
+plot메소드의 kind 인수로 다양한 종류의 플롯을 하거나, df.plot.bar()와 같이 직접 메소드 사용 가능  
