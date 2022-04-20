@@ -131,3 +131,46 @@ Plotly Javascript library 기반 interactive 플랏 라이브러리([plotly.com]
 - graph_object: 저수준 api를 통해 일일이 지정해서 그림(그래프 커스터마이징에 이점)  
 - **express**: 다양한 유형의 데이터에서 작동, 스타일 지정이 쉬운 그림 생성, graph_object 위에 구축, 가장 권장하는 방식  
 - figure_factory: express 이전에 특정 유형의 플롯을 쉽게 생성해주는 모듈(지금은 잘 사용하지 않음)  
+
+예 1) express
+```python
+import plotly.express as px
+fig = px.bar(df, x="Fruit", y="Number Eaten", color="Contestant", barmode="group")
+```
+
+예 2) graph_object
+```python
+import plotly.graph_objects as go
+fig = go.Figure()
+for contestant, group in df.groupby("Contestant"):
+    fig.add_trace(go.Bar(x=group["Fruit"], y=group["Number Eaten"], name=contestant,
+      hovertemplate="Contestant=%s<br>Fruit=%%{x}<br>Number Eaten=%%{y}<extra></extra>"% contestant))
+fig.update_layout(legend_title_text = "Contestant")
+fig.update_xaxes(title_text="Fruit")
+fig.update_yaxes(title_text="Number Eaten")
+```
+
+- add_trace: figure에 차트 추가
+- update_layout: 레이아웃의 속성 변경
+- update_traces: 여러 trace의 속성 변경
+```python
+# update_traces 를 통해서 막대그래프의 색깔을 모두 변경한다.
+fig.update_traces(marker=dict(color="RoyalBlue"),
+                  selector=dict(type="bar"))
+```
+- for_each_trace: 각 trace에 조건별로 속성 변경
+```python
+fig.for_each_trace(
+    lambda trace: trace.update(marker_symbol="square") if trace.name == "setosa" else (),
+)
+```
+
+■ subplot  
+'''python
+from plotly.subplots import make_subplots
+
+fig = make_subplots(rows=1, cols=2)
+fig.add_trace(go.Scatter(y=[4, 2, 1], mode="lines"), row=1, col=1)
+fig.add_trace(go.Bar(y=[2, 1, 3]), row=1, col=2)
+```
+※ update_traces: 열
