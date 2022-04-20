@@ -173,23 +173,35 @@ fig = make_subplots(rows=1, cols=2)
 fig.add_trace(go.Scatter(y=[4, 2, 1], mode="lines"), row=1, col=1)
 fig.add_trace(go.Bar(y=[2, 1, 3]), row=1, col=2)
 ```
-※ update_traces: 열
 
+※ pandas로도 plotly 그릴 수 있음
+[plotly docs](https://plotly.com/python/pandas-backend/)
+```python
+pd.options.plotting.backend = "plotly"
 
+df = pd.DataFrame(dict(a=[1,3,2], b=[3,2,1]))
+fig = df.plot(title="Pandas Backend Example", template="simple_white",
+              labels=dict(index="time", value="money", variable="option"))
+fig.update_yaxes(tickprefix="$")
+```
+
+***
 ### 막대 그래프
 수량 데이터 시각화(category별 빈도, 합계 등)  
 #### seaborn 
 ■ countplot: 범주별 빈도수  
 <img src="https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png" width=500/>
 
-■ barplot: 범주별 합계
+■ barplot: 범주별 합계  
 <img src="https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png" width=500/>
 ※ ci: 신뢰구간(error bar 표시)
 
-■ catplot(figure-level categorical plot)
+■ catplot(figure-level categorical plot)  
 <img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=500/>
 
-■ pointplot: 막대의 끝을 점으로, error bar를 선으로 표시
+■ pointplot: 막대의 끝을 점으로, error bar를 선으로 표시  
 <img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=500/>
 
-
+***
+### 데이터 분포 시각화
+histogram, density plot, boxplot, violin plot
