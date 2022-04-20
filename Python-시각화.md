@@ -119,7 +119,7 @@ plot메소드의 kind 인수로 다양한 종류의 플롯을 하거나, df.plot
 
 [dataframe style 참고](https://pandas.pydata.org/pandas-docs/stable/user_guide/style.html)  
 예)  
-<img src="https://user-images.githubusercontent.com/86472107/164121404-ad536dc6-2c8f-448b-806f-baa11f5e14b5.png" width=600/>
+<img src="https://user-images.githubusercontent.com/86472107/164121404-ad536dc6-2c8f-448b-806f-baa11f5e14b5.png" width=400/>
 
 
 ***
