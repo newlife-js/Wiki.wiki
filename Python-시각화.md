@@ -117,6 +117,10 @@ DataFrame을 직접 사용하여 시각화를 할 수 있음
 plot이라는 메소드를 사용, matplotlib을 내부에서 임포트하고 있음  
 plot메소드의 kind 인수로 다양한 종류의 플롯을 하거나, df.plot.bar()와 같이 직접 메소드 사용 가능  
 
+[dataframe style 참고](https://pandas.pydata.org/pandas-docs/stable/user_guide/style.html)
+예)
+<img src="https://user-images.githubusercontent.com/86472107/164121404-ad536dc6-2c8f-448b-806f-baa11f5e14b5.png" width=600/>
+
 
 ***
 # Plotly
