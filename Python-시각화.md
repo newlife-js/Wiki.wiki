@@ -166,7 +166,7 @@ fig.for_each_trace(
 ```
 
 ■ subplot  
-'''python
+```python
 from plotly.subplots import make_subplots
 
 fig = make_subplots(rows=1, cols=2)
@@ -189,5 +189,7 @@ fig.add_trace(go.Bar(y=[2, 1, 3]), row=1, col=2)
 ■ catplot(figure-level categorical plot)
 <img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=500/>
 
+■ pointplot: 막대의 끝을 점으로, error bar를 선으로 표시
+<img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=500/>
 
 
