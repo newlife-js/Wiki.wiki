@@ -180,13 +180,14 @@ fig.add_trace(go.Bar(y=[2, 1, 3]), row=1, col=2)
 수량 데이터 시각화(category별 빈도, 합계 등)  
 #### seaborn 
 ■ countplot: 범주별 빈도수  
-![image](https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png)
+<img src="https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png" width=500/>
 
 ■ barplot: 범주별 합계
-![image](https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png)
+<img src="https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png" width=500/>
 ※ ci: 신뢰구간(error bar 표시)
 
-■
+■ catplot(figure-level categorical plot)
+<img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=500/>
 
 
 
