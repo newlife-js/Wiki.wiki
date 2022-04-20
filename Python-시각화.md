@@ -125,6 +125,9 @@ plot메소드의 kind 인수로 다양한 종류의 플롯을 하거나, df.plot
 ***
 # Plotly
 Plotly Javascript library 기반 interactive 플랏 라이브러리([plotly.com](https://plotly.com/))
+복잡한 플로팅 옵션(zoom, 저장등), hovering 기능 제공  
 #### 장점: 코드의 간편함, interactivity, Dashboard 작성이 용이
 
-
+- graph_object: 저수준 api를 통해 일일이 지정해서 그림(그래프 커스터마이징에 이점)  
+- **express**: 다양한 유형의 데이터에서 작동, 스타일 지정이 쉬운 그림 생성, graph_object 위에 구축, 가장 권장하는 방식  
+- figure_factory: express 이전에 특정 유형의 플롯을 쉽게 생성해주는 모듈(지금은 잘 사용하지 않음)  
