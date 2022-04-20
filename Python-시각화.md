@@ -213,5 +213,5 @@ histogram, density plot, boxplot, violin plot
 가우시안 커널 함수를 가장 많이 사용  
 <img src="https://user-images.githubusercontent.com/86472107/164162419-c114c0ad-429d-4430-9ac3-a2989fb811ea.png" width=300/>  
 <img src="https://user-images.githubusercontent.com/86472107/164166861-24b2e26c-f11c-44ce-8232-c32ceddaf1bf.png" width=400/>
-<img src="https://user-images.githubusercontent.com/86472107/164166945-ab752094-e8d0-4262-a4b4-86ea4d9be8bc.png" width=400/>
+<img src="https://user-images.githubusercontent.com/86472107/164167257-3780710f-2102-4c17-baca-ba08cc2d458a.png" width=400/>
 
