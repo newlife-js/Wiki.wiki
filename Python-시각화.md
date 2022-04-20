@@ -204,7 +204,7 @@ fig.update_yaxes(tickprefix="$")
 
 ***
 ### 데이터 분포 시각화
-histogram, density plot, boxplot, violin plot  
+#### histogram
 <img src="https://user-images.githubusercontent.com/86472107/164166829-dd45d089-773c-4d18-b81a-50438be61279.png" width=400/>
 
 #### KDE(Kernel Density Estimation)
@@ -215,3 +215,6 @@ histogram, density plot, boxplot, violin plot
 <img src="https://user-images.githubusercontent.com/86472107/164166861-24b2e26c-f11c-44ce-8232-c32ceddaf1bf.png" width=400/>
 <img src="https://user-images.githubusercontent.com/86472107/164167257-3780710f-2102-4c17-baca-ba08cc2d458a.png" width=400/>
 
+#### Box plot
+각 범주별 연속형 수치 데이터의 분포 특성 비교  
+<img src="https://user-images.githubusercontent.com/86472107/164174221-954c896a-e2ad-4dd4-b08d-6f70d3c1bbd0.png" width=500/>
