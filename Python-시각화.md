@@ -197,10 +197,10 @@ fig.update_yaxes(tickprefix="$")
 ※ ci: 신뢰구간(error bar 표시)
 
 ■ catplot(figure-level categorical plot)  
-<img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=600/>
+<img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=500/>
 
 ■ pointplot: 막대의 끝을 점으로, error bar를 선으로 표시  
-<img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=600/>
+<img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=500/>
 
 ***
 ### 데이터 분포 시각화
