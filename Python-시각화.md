@@ -217,4 +217,5 @@ fig.update_yaxes(tickprefix="$")
 
 #### Box plot
 각 범주별 연속형 수치 데이터의 분포 특성 비교  
-<img src="https://user-images.githubusercontent.com/86472107/164174221-954c896a-e2ad-4dd4-b08d-6f70d3c1bbd0.png" width=500/>
+<img src="https://user-images.githubusercontent.com/86472107/164174221-954c896a-e2ad-4dd4-b08d-6f70d3c1bbd0.png" width=500/>  
+IQR에 1.5를 곱하는 이유눈 3시그마 정도(99.xx%)
