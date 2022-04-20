@@ -205,3 +205,9 @@ fig.update_yaxes(tickprefix="$")
 ***
 ### 데이터 분포 시각화
 histogram, density plot, boxplot, violin plot
+
+#### KDE(Kernel Density Estimation)
+관측 데이터 각각마다 데이터 값을 중심으로 하는 커널 함수 생성  
+이렇게 만들어진 커널 함수들을 모두 더한 후 전체 데이터 개수로 나눔  
+가우시안 커널 함수를 가장 많이 사용  
+<img src="https://user-images.githubusercontent.com/86472107/164162419-c114c0ad-429d-4430-9ac3-a2989fb811ea.png" width=300/>
