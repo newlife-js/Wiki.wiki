@@ -219,3 +219,7 @@ fig.update_yaxes(tickprefix="$")
 각 범주별 연속형 수치 데이터의 분포 특성 비교  
 <img src="https://user-images.githubusercontent.com/86472107/164174221-954c896a-e2ad-4dd4-b08d-6f70d3c1bbd0.png" width=500/>  
 IQR에 1.5를 곱하는 이유눈 3시그마 정도(99.xx%)
+
+#### Violin plot
+Box plot에 KDE를 같이 표현한 형태(데이터의 분포를 더 자세히 알 수 있음)  
+<img src="https://user-images.githubusercontent.com/86472107/164236211-864c387d-4009-43eb-8586-ca5ce3fa939b.png" width=500/>  
