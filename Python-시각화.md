@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 ```
 
 <details>
- <summary>※ 스타일</summary>
+ <summary>※ 스타일</summary> 
 
 ```python
 plt.plot(x, y, 'ko--')
@@ -190,17 +190,17 @@ fig.update_yaxes(tickprefix="$")
 수량 데이터 시각화(category별 빈도, 합계 등)  
 #### seaborn 
 ■ countplot: 범주별 빈도수  
-<img src="https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png" width=500/>
+<img src="https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png" width=600/>
 
 ■ barplot: 범주별 합계  
-<img src="https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png" width=500/>
+<img src="https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png" width=600/>  
 ※ ci: 신뢰구간(error bar 표시)
 
 ■ catplot(figure-level categorical plot)  
-<img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=500/>
+<img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=600/>
 
 ■ pointplot: 막대의 끝을 점으로, error bar를 선으로 표시  
-<img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=500/>
+<img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=600/>
 
 ***
 ### 데이터 분포 시각화
