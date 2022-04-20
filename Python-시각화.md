@@ -174,3 +174,19 @@ fig.add_trace(go.Scatter(y=[4, 2, 1], mode="lines"), row=1, col=1)
 fig.add_trace(go.Bar(y=[2, 1, 3]), row=1, col=2)
 ```
 ※ update_traces: 열
+
+
+### 막대 그래프
+수량 데이터 시각화(category별 빈도, 합계 등)  
+#### seaborn 
+■ countplot: 범주별 빈도수  
+![image](https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png)
+
+■ barplot: 범주별 합계
+![image](https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png)
+※ ci: 신뢰구간(error bar 표시)
+
+■
+
+
+
