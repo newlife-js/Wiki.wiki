@@ -186,20 +186,18 @@ fig.update_yaxes(tickprefix="$")
 ```
 
 ***
-### 막대 그래프
-수량 데이터 시각화(category별 빈도, 합계 등)  
-#### seaborn 
-■ countplot: 범주별 빈도수  
+### 수량 데이터 시각화
+#### countplot: 범주별 빈도수  
 <img src="https://user-images.githubusercontent.com/86472107/164152571-8f64c081-39a9-4e04-8a6f-a50ff993c251.png" width=600/>
 
-■ barplot: 범주별 합계  
+#### barplot: 범주별 합계  
 <img src="https://user-images.githubusercontent.com/86472107/164152648-4718f468-d10d-43a9-b0a8-3e77a70c650c.png" width=600/>  
 ※ ci: 신뢰구간(error bar 표시)
 
-■ catplot(figure-level categorical plot)  
+#### catplot(figure-level categorical plot)  
 <img src="https://user-images.githubusercontent.com/86472107/164152792-fdd55303-d3b7-4682-b6ba-b6b79eb0fc1e.png" width=500/>
 
-■ pointplot: 막대의 끝을 점으로, error bar를 선으로 표시  
+#### pointplot: 막대의 끝을 점으로, error bar를 선으로 표시  
 <img src="https://user-images.githubusercontent.com/86472107/164153186-ebf07fd6-fcd4-4acf-b7d9-c920d35ccb0c.png" width=500/>
 
 ***
@@ -223,3 +221,18 @@ IQR에 1.5를 곱하는 이유눈 3시그마 정도(99.xx%)
 #### Violin plot
 Box plot에 KDE를 같이 표현한 형태(데이터의 분포를 더 자세히 알 수 있음)  
 <img src="https://user-images.githubusercontent.com/86472107/164236211-864c387d-4009-43eb-8586-ca5ce3fa939b.png" width=500/>  
+
+***
+### 비율 데이터 시각화
+파이차트 / 누적 막대 그래프 / 병렬막대그래프
+※ 파이차트는 오히려 비율 비교에 비효율적일 수 있음 -> 병렬막대그래프가 효과적(ex: 연도별 회사 점유율 비교)  
+
+#### Mosaic Plot
+다변량 범주형 데이터의 비율을 효과적으로 나타내기 위한 차트
+![image](https://user-images.githubusercontent.com/86472107/164351104-70176daa-eb1a-45ce-8d30-31fd7ea9e885.png)
+
+#### Tree Map
+계층구조의 다변량 범주형 데이터 시각화  
+많은 범주 간의 부분-전체 관계 시각화  
+![image](https://user-images.githubusercontent.com/86472107/164351027-1c509491-1792-4ba6-9ece-8553829719d9.png)
+
