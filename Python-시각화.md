@@ -229,7 +229,7 @@ Box plot에 KDE를 같이 표현한 형태(데이터의 분포를 더 자세히 
 
 #### Mosaic Plot
 다변량 범주형 데이터의 비율을 효과적으로 나타내기 위한 차트  
-![image](https://user-images.githubusercontent.com/86472107/164351104-70176daa-eb1a-45ce-8d30-31fd7ea9e885.png)
+<img src="https://user-images.githubusercontent.com/86472107/164351104-70176daa-eb1a-45ce-8d30-31fd7ea9e885.png" width=500/>  
 
 #### Tree Map
 계층구조의 다변량 범주형 데이터 시각화  
@@ -237,3 +237,15 @@ Box plot에 KDE를 같이 표현한 형태(데이터의 분포를 더 자세히 
 Plotly가 편함  
 ![image](https://user-images.githubusercontent.com/86472107/164354912-619f064a-24d8-44de-9001-afa69bc49e1d.png)
 
+***
+### 정량 변수 관계 시각화
+
+**산점도**
+#### Scatter plot: 상관관계, outlier 확인  
+※ overplotting: 수치가 똑같은 관측 값이 여러 개가 한 포인트에 찍히는 것  
+-> 투명도(alpha) 적용, jittering, hexagonal binning, 밀도 등고선 그래프   
+<img src="https://user-images.githubusercontent.com/86472107/164357512-a3371d24-4e00-4eff-91e5-5ad3c2214c69.png" width=400/>  
+
+#### Strip chart: 범주별 데이터 포인트들을 일일일 점 형태로 찍어서 표시
+
+#### Sina plot: 
