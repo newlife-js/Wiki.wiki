@@ -254,3 +254,9 @@ Plotly가 편함
 #### Sina plot: strip chart/swarm plot + violin plot/box plot
 <img src="https://user-images.githubusercontent.com/86472107/164357844-a2269d4d-f8c3-4185-b02a-62b7c5bebb1e.png" width=600/>  
 
+#### Bubble chart: 산점도에 점의 크기 속성을 이용
+<img src="https://user-images.githubusercontent.com/86472107/164363982-ee950609-e9dd-44d5-9d40-4c7dd4aa9e6d.png" width=600/>  
+
+#### Pair plot: 여러 개의 연속형 변수에 대해서 각 쌍을 이루어 산점도를 그림
+<img src="https://user-images.githubusercontent.com/86472107/164364072-5a6b87e0-50fe-4ccb-bf51-e0b2d8192f55.png" width=600/>  
+
