@@ -228,11 +228,12 @@ Box plot에 KDE를 같이 표현한 형태(데이터의 분포를 더 자세히 
 ※ 파이차트는 오히려 비율 비교에 비효율적일 수 있음 -> 병렬막대그래프가 효과적(ex: 연도별 회사 점유율 비교)  
 
 #### Mosaic Plot
-다변량 범주형 데이터의 비율을 효과적으로 나타내기 위한 차트
+다변량 범주형 데이터의 비율을 효과적으로 나타내기 위한 차트  
 ![image](https://user-images.githubusercontent.com/86472107/164351104-70176daa-eb1a-45ce-8d30-31fd7ea9e885.png)
 
 #### Tree Map
 계층구조의 다변량 범주형 데이터 시각화  
 많은 범주 간의 부분-전체 관계 시각화  
-![image](https://user-images.githubusercontent.com/86472107/164351027-1c509491-1792-4ba6-9ece-8553829719d9.png)
+Plotly가 편함  
+![image](https://user-images.githubusercontent.com/86472107/164354912-619f064a-24d8-44de-9001-afa69bc49e1d.png)
 
