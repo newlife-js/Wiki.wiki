@@ -249,6 +249,9 @@ Plotly가 편함
 #### Strip chart: 범주별 데이터 포인트들을 일일일 점 형태로 찍어서 표시
 <img src="https://user-images.githubusercontent.com/86472107/164357664-4a4991c8-6470-4eb4-9752-cf925bf1f737.png" width=400/>  
 
-#### Sina plot: strip chart + violin plot
-
 #### Swarm plot
+strip chart + jittering
+
+#### Sina plot: strip chart/swarm plot + violin plot/box plot
+<img src="https://user-images.githubusercontent.com/86472107/164357844-a2269d4d-f8c3-4185-b02a-62b7c5bebb1e.png" width=400/>  
+
