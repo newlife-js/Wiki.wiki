@@ -250,7 +250,6 @@ Plotly가 편함
 #### Swarm plot: strip chart + jittering
 ![image](https://user-images.githubusercontent.com/86472107/164357918-4e773157-701d-462d-8d40-d35c823225d8.png)
 
-
 #### Sina plot: strip chart/swarm plot + violin plot/box plot
 <img src="https://user-images.githubusercontent.com/86472107/164357844-a2269d4d-f8c3-4185-b02a-62b7c5bebb1e.png" width=600/>  
 
@@ -259,4 +258,8 @@ Plotly가 편함
 
 #### Pair plot: 여러 개의 연속형 변수에 대해서 각 쌍을 이루어 산점도를 그림
 <img src="https://user-images.githubusercontent.com/86472107/164364072-5a6b87e0-50fe-4ccb-bf51-e0b2d8192f55.png" width=600/>  
+
+#### correlogram/corrgram: 상관계수 행렬을 도표화(heat map, contour map)  
+<img src="https://user-images.githubusercontent.com/86472107/164384827-959702a0-ad82-4cae-9387-59222437c393.png" width=500/>  
+
 
