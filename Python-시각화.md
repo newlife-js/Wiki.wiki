@@ -284,4 +284,6 @@ Flask, Plotly.js, React.js 위에 구축
 
 layout(전체적인 디자인)과 callback(interaction)으로 구성됨  
 ■ layout: dash_html_components(html태그와 속성 class 제공), dash_core_components(plotly 그래프, 탭, 슬라이더, 입력 등)  
-■ callback: 상호작용 제어 함수
+■ callback: 상호작용 제어 함수  
+@app.callback 데코레이터 사용
+- Input 컴포넌트의 값이 변할 때마다 Output 컴포넌트의 children을 업데이트하라고 알려주는 것
