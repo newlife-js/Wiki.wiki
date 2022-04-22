@@ -312,6 +312,7 @@ app.layout = html.Div([
 
 
 ### Streamlit
+[Streamlit Gallery](https://streamlit.io/gallery?category=streamlit-templates)
 파이썬 기반 웹 어플리케이션 개발 오픈소스  
 #### 장점: 배우기 쉽고, 개발속도 빠름, API 간단
 #### 단점: 복잡한 대화형 패턴 만들기 힘듦, 사용자정의 콜백함수 정의할 방법이 없음
@@ -330,4 +331,28 @@ st.write(pd.DataFrame({
 }))
 ```
 실행 ``` streamlit run app.py ```  
-![image](https://user-images.githubusercontent.com/86472107/164614243-6fc85307-2d8a-48f4-b0ec-ddc744cbeabe.png)
+<kbd><image src="https://user-images.githubusercontent.com/86472107/164614243-6fc85307-2d8a-48f4-b0ec-ddc744cbeabe.png"/></kbd>
+
+■ write: 문자열뿐 아니라, 데이터프레임, figure 객체 손쉽게 write  
+
+■ chart element: 다양한 library의 figure 객체 허용  
+> st.line_chart, st.bar_chart: streamlit 기본 차트  
+> st.pyplot(fig), st.plotly_chart(fig) 사용 가능  
+
+■ interactive widget: interactive 컴포넌트  
+> st.slider, st.button, st.selectbox, ...
+
+■ Layout: sidebar, columns, expander, container, empty 등 다양한 배치 요소 가능  
+
+■ Caching: 화면의 일부만 변경돼도 모든 함수가 리로드되기 때문에, 속도 향상을 위해 캐싱 가능  
+- 함수가 호출될 때마다 매개변수나 사용 변수, 본체 등의 변경사항을 확인하여, 변경도지 않으면 실행하지 않고 로컬 캐시에서 결과를 가져옴  
+```python
+@st.cache(persist=True)
+def load_data():
+    data = pd.read_csv(DATA_URL)
+    data['tweet_created'] = pd.to_datetime(data['tweet_created'])
+    return data
+
+data = load_data()
+```
+
