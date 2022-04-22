@@ -263,6 +263,14 @@ Plotly가 편함
 <img src="https://user-images.githubusercontent.com/86472107/164384827-959702a0-ad82-4cae-9387-59222437c393.png" width=500/>  
 
 ***
-※ 색약을 위한 색상표(https://remain.co.kr/page/designsystem/color-wraning.php)
+**※ 시각화시 주의해야할 것들**  
+- 색약을 위한 색상표(https://remain.co.kr/page/designsystem/color-wraning.php)
 ![image](https://user-images.githubusercontent.com/86472107/164570693-d8011103-e7e7-43f1-b299-0bf55983436f.png)
+
+- 캡션을 넣는다면 도표의 제목은 캡션과 함께 배치하도록 한다
+- 3D 차트는 가독성을 해칠 수 있으니 사용을 자제한다
+- 비율을 나타낼 때는 파이차트보다 막대차트가 가독성이 더 좋다
+
+
+
 
