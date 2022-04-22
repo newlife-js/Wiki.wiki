@@ -271,6 +271,15 @@ Plotly가 편함
 - 3D 차트는 가독성을 해칠 수 있으니 사용을 자제한다
 - 비율을 나타낼 때는 파이차트보다 막대차트가 가독성이 더 좋다
 
+***
+## Dashboard
+- plotly dash: production/enterprise 환경에 중점
+- streamlit 신속한 prototyping 생성에 중점(dash에 비해 기능은 적지만 쉽고 간단)  
 
+### Plotly Dash
+[Dash Documnet](https://dash.plotly.com/)
+Flask, Plotly.js, React.js 위에 구축
+#### 장점: 커스터마이즈된 사용자 인터페이스를 사용하여 데이터 시각화 앱을 빌드하는 데 이상적
+#### 단점: html/css에 대한 학습이 필요
 
 
