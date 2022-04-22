@@ -262,4 +262,7 @@ Plotly가 편함
 #### correlogram/corrgram: 상관계수 행렬을 도표화(heat map, contour map)  
 <img src="https://user-images.githubusercontent.com/86472107/164384827-959702a0-ad82-4cae-9387-59222437c393.png" width=500/>  
 
+***
+※ 색약을 위한 색상표(https://remain.co.kr/page/designsystem/color-wraning.php)
+![image](https://user-images.githubusercontent.com/86472107/164570693-d8011103-e7e7-43f1-b299-0bf55983436f.png)
 
