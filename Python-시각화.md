@@ -282,4 +282,6 @@ Flask, Plotly.js, React.js 위에 구축
 #### 장점: 커스터마이즈된 사용자 인터페이스를 사용하여 데이터 시각화 앱을 빌드하는 데 이상적
 #### 단점: html/css에 대한 학습이 필요
 
-
+layout(전체적인 디자인)과 callback(interaction)으로 구성됨  
+■ layout: dash_html_components(html태그와 속성 class 제공), dash_core_components(plotly 그래프, 탭, 슬라이더, 입력 등)  
+■ callback: 상호작용 제어 함수
