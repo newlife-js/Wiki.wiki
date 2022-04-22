@@ -311,3 +311,23 @@ app.layout = html.Div([
 ![image](https://user-images.githubusercontent.com/86472107/164606799-5e7eef8a-c064-4b16-a115-144bf61a20c0.png)
 
 
+### Streamlit
+파이썬 기반 웹 어플리케이션 개발 오픈소스  
+#### 장점: 배우기 쉽고, 개발속도 빠름, API 간단
+#### 단점: 복잡한 대화형 패턴 만들기 힘듦, 사용자정의 콜백함수 정의할 방법이 없음
+
+@app.py
+```python
+import streamlit as st
+import pandas as pd
+
+st.title('My first app')
+st.write("Here's our first attempt at using data to create a table:")
+st.write(pd.DataFrame({
+    'first column': [1, 2, 3, 4],
+    'second column': [10, 20, 30, 40]
+}))
+```
+실행
+``` streamlit run app.py ```
+![image](https://user-images.githubusercontent.com/86472107/164614243-6fc85307-2d8a-48f4-b0ec-ddc744cbeabe.png)
