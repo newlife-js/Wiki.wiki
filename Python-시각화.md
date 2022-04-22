@@ -285,5 +285,29 @@ Flask, Plotly.js, React.js 위에 구축
 layout(전체적인 디자인)과 callback(interaction)으로 구성됨  
 ■ layout: dash_html_components(html태그와 속성 class 제공), dash_core_components(plotly 그래프, 탭, 슬라이더, 입력 등)  
 ■ callback: 상호작용 제어 함수  
-@app.callback 데코레이터 사용
-- Input 컴포넌트의 값이 변할 때마다 Output 컴포넌트의 children을 업데이트하라고 알려주는 것
+@app.callback 데코레이터 사용  
+Input(or State) 컴포넌트의 값이 변할 때마다 Output 컴포넌트의 children을 업데이트하라고 알려주는 것  
+callback 함수의 인수는 input과 state의 순서대로 들어가야 함  
+```python
+@app.callback(Output('output-state', 'children'), 
+              Input('submit-button-state', 'n_clicks'), 
+              State('input-1-state', 'value'), 
+              State('input-2-state', 'value')) 
+def update_output(n_clicks, input1, input2): 
+    return u''' 
+    The Button has been pressed {} times, Input 1 is "{}", and Input 2 is "{}" 
+    '''.format(n_clicks, input1, input2) 
+```
+
+■ dash_table: datatable 시각화 모듈  
+```python
+app.layout = html.Div([
+    html.H3("Display DataTable"),
+    dash_table.DataTable(df.to_dict('records'), [{"name": i, "id": i} for i in df.columns],
+                         style_table={'overflowX': 'auto', 'overflowY':'auto'}, 
+                         page_size=10)
+])
+```
+![image](https://user-images.githubusercontent.com/86472107/164606799-5e7eef8a-c064-4b16-a115-144bf61a20c0.png)
+
+
