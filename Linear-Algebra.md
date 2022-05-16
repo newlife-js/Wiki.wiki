@@ -27,4 +27,14 @@ By KAIST 주재걸 교수님
 a subset of R^n closed under linear combination  
 subspace는 항상 Span으로 표현될 수 있음  
 
-**Basis of a subspace**: a set of vectors that fully spans the given subspace H and linearly independent
+**Basis of a subspace**(기저 벡터): a set of vectors that fully spans the given subspace H and linearly independent
+ - basis는 unique하지 않음  
+ - basis의 vector수는 항상 같음(**dimension**)
+
+#### Col Space(Col A):
+행렬 A의 컬럼들에 의해 span된 subspace  
+rank A = dim Col A
+
+#### Null Space:
+set of all solutions of a homogeneous linear system(Ax = 0)  
+![image](https://user-images.githubusercontent.com/86472107/168535830-46a00a31-f0d7-4774-9d7f-d12552793b25.png)
