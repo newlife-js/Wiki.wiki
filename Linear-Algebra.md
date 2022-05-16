@@ -6,5 +6,7 @@ By KAIST 주재걸 교수님
 
 ### Inverse Matrix:
 행렬 A에 곱해서 I(identity matrix)로 만드는 행렬(A^-1)
- - Linaer System의 해를 구하는 데 사용
+ - Linear System의 해를 구하는 데 사용  
 ![image](https://user-images.githubusercontent.com/86472107/168504300-f3f8fe21-7c3c-4270-9630-e7065533b01a.png)
+
+ - **detA**(ad-bc) = 0일 경우에는 Non-invertable(같은 직선 or 평행 직선이 존재하는 경우)  
