@@ -14,3 +14,7 @@ By KAIST 주재걸 교수님
 ### size(A) = m x n일 때,
 > m < n : variables > equations -> 무수히 많은 해(under-determined system)  
 > m > n : variables < equations -> 해 없음(over-determined system)
+
+### Span:
+벡터들의 모든 linear combinations의 set  
+vector 2개로는 2차원을 구성, 3개로는 3차원을 구성할 수 있음
