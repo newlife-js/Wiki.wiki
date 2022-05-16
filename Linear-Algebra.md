@@ -38,3 +38,8 @@ rank A = dim Col A
 #### Null Space:
 set of all solutions of a homogeneous linear system(Ax = 0)  
 ![image](https://user-images.githubusercontent.com/86472107/168535830-46a00a31-f0d7-4774-9d7f-d12552793b25.png)
+
+#### Orthogonal Complement
+Null space는 row space / col space와 다음과 같은 관계를 갖는다
+![image](https://user-images.githubusercontent.com/86472107/168540559-e05ea467-8804-4438-83cd-e7a9b0d78561.png)
+
