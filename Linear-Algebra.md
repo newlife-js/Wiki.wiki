@@ -12,5 +12,5 @@ By KAIST 주재걸 교수님
  - **detA**(ad-bc) = 0일 경우에는 Non-invertable(같은 직선 or 평행 직선이 존재하는 경우)  
 
 ### size(A) = m x n일 때,
-| m < n : variables > equations -> 무수히 많은 해(under-determined system)  
-| m > n : variables < equations -> 해 없음(over-determined system)
+> m < n : variables > equations -> 무수히 많은 해(under-determined system)  
+> m > n : variables < equations -> 해 없음(over-determined system)
