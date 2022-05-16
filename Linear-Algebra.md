@@ -24,4 +24,4 @@ By KAIST 주재걸 교수님
 **a1**, **a2**, **a3**가 **linearly independent**해야 유일한 해가 존재  
 
 ### Subspace:
-a subset of $R^n closed under linear combination
+a subset of &R^n closed under linear combination
