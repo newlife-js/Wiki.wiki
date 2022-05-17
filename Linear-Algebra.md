@@ -66,10 +66,16 @@ A를 T의 standard matrix라고 함(A = [T(e1), T(e2), ..., T(en)])
 bias가 더해진 linear Layer -> **x**에 값 1의 bias 차원을 넣어주어 linear layer로 변경해줄 수 있다.  
 
 #### onto(전사 함수): 
-range(치역)과 co-domain(공역)이 같은 경우, domain 갯수 >= co-domain 갯수
+range(치역)과 co-domain(공역)이 같은 경우, domain 갯수 >= co-domain 갯수  
+(Neural Network는 차원 변환이 대부분 일어나기 때문에 onto도 성립하기 어려움)  
+ - T maps R^n onto R^m if and only if the columns of A span R^m
+> col A = R^m
 
 #### one-to-one(일대일 함수):
-1 input이 1 output에만 mapping되는 경우, domain 갯수 = range 갯수
+1 input이 1 output에만 mapping되는 경우, domain 갯수 = range 갯수  
+(Neural Network는 one-to-one이 안되도록 설계 / ex: 0 or 1로)  
+ - T is one-to-one if and only if the columns of A are linearly independent
+[참고](https://math.stackexchange.com/questions/26371/is-a-linear-transformation-onto-or-one-to-one)
 
 
 
