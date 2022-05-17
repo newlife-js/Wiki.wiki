@@ -78,4 +78,9 @@ range(치역)과 co-domain(공역)이 같은 경우, domain 갯수 >= co-domain 
 [참고](https://math.stackexchange.com/questions/26371/is-a-linear-transformation-onto-or-one-to-one)
 
 
+### Least Squares:
+over-determined system에서 최적의 해를 구하기 위해 사용하는 error term.  
+![image](https://user-images.githubusercontent.com/86472107/168741046-73f67dce-a2e9-4424-8d3f-6e22a6ed3d9e.png)  
+![image](https://user-images.githubusercontent.com/86472107/168741076-84dae3db-b315-464a-a173-64c0f5c18680.png)  
+
 
