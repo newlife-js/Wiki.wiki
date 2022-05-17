@@ -74,7 +74,7 @@ range(치역)과 co-domain(공역)이 같은 경우, domain 갯수 >= co-domain 
 #### one-to-one(일대일 함수):
 1 input이 1 output에만 mapping되는 경우, domain 갯수 = range 갯수  
 (Neural Network는 one-to-one이 안되도록 설계 / ex: 0 or 1로)  
- - T is one-to-one if and only if the columns of A are linearly independent
+ - T is one-to-one if and only if the columns of A are linearly independent  
 [참고](https://math.stackexchange.com/questions/26371/is-a-linear-transformation-onto-or-one-to-one)
 
 
