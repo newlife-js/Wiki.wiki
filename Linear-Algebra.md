@@ -61,3 +61,15 @@ A를 T의 standard matrix라고 함(A = [T(e1), T(e2), ..., T(en)])
 <img src="https://user-images.githubusercontent.com/86472107/168709125-53595eb5-0872-4e89-932c-b7a55eccf4ac.png" width=250/>
 <img src="https://user-images.githubusercontent.com/86472107/168709134-729379b6-3161-49dd-b00c-8b4784f112c5.png" width=250/>  
 출처: [colah.github.io](http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/)  
+
+#### Affine Layer:
+bias가 더해진 linear Layer -> **x**에 값 1의 bias 차원을 넣어주어 linear layer로 변경해줄 수 있다.  
+
+#### onto(전사 함수): 
+range(치역)과 co-domain(공역)이 같은 경우, domain 갯수 >= co-domain 갯수
+
+#### one-to-one(일대일 함수):
+1 input이 1 output에만 mapping되는 경우, domain 갯수 = range 갯수
+
+
+
