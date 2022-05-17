@@ -49,4 +49,4 @@ Any linearly independent set of exactly p elements in H is automatically a basis
 -> Any set of p elements of H that spans H is automatically a basis for H.  
 
 ### Linear Transformation
-T(Transformation = function = mapping): x(input = Domain) -> y(output http://latex.codecogs.com/png.latex?\in Co-domain) 
+T(Transformation = function = mapping): x(input = Domain) -> y(output ![](http://latex.codecogs.com/png.latex?\in) Co-domain) 
