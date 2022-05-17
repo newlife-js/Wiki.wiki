@@ -41,5 +41,12 @@ set of all solutions of a homogeneous linear system(Ax = 0)
 
 #### Orthogonal Complement
 Null space는 row space / col space와 다음과 같은 관계를 갖는다
-![image](https://user-images.githubusercontent.com/86472107/168540559-e05ea467-8804-4438-83cd-e7a9b0d78561.png)
+![image](https://user-images.githubusercontent.com/86472107/168540559-e05ea467-8804-4438-83cd-e7a9b0d78561.png)  
+(Null space는 Ax = 0, 즉 A의 row들과 수직인 x의 집합을 뜻하기 때문)
 
+#### Basis Theorem:
+Any linearly independent set of exactly p elements in H is automatically a basis for H.  
+-> Any set of p elements of H that spans H is automatically a basis for H.  
+
+### Linear Transformation
+T(Transformation = function = mapping): x(input = Domain) -> y(output http://latex.codecogs.com/png.latex?\in Co-domain) 
