@@ -49,4 +49,10 @@ Any linearly independent set of exactly p elements in H is automatically a basis
 -> Any set of p elements of H that spans H is automatically a basis for H.  
 
 ### Linear Transformation
-T(Transformation = function = mapping): x(input = Domain) -> y(output ![](http://latex.codecogs.com/png.latex?\in) Co-domain) 
+T(Transformation = function = mapping): x(input ![](http://latex.codecogs.com/png.latex?\in) Domain) -> y(output = image ![](http://latex.codecogs.com/png.latex?\in) Range ![](http://latex.codecogs.com/png.latex?\in) Co-domain)  
+
+T is linear if T(cu + dv) = cT(u) + dT(v)  
+행렬곱[T(**x**) = A**x**]을 통해 차원간 linear transformation 수행  
+A를 T의 standard matrix라고 함(A = [T(e1), T(e2), ..., T(en)])  
+![image](https://user-images.githubusercontent.com/86472107/168705690-64e29e9d-9dd8-42dc-9d18-0a3b42e6b019.png)
+
