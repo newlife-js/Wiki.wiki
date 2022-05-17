@@ -81,7 +81,7 @@ range(치역)과 co-domain(공역)이 같은 경우, domain 갯수 >= co-domain 
 ### Least Squares:
 over-determined system에서 최적의 해를 구하기 위해 사용하는 error term(**b**-A**x**)  
 ![image](https://user-images.githubusercontent.com/86472107/168741046-73f67dce-a2e9-4424-8d3f-6e22a6ed3d9e.png)  
-Normal Equation: ![image](https://user-images.githubusercontent.com/86472107/168741228-b961fdbf-7604-4ebf-b53a-7cb9d4a97c02.png)  
-![image](https://user-images.githubusercontent.com/86472107/168741076-84dae3db-b315-464a-a173-64c0f5c18680.png)  
+#### Normal Equation: ![image](https://user-images.githubusercontent.com/86472107/168741228-b961fdbf-7604-4ebf-b53a-7cb9d4a97c02.png)  
+-> ![image](https://user-images.githubusercontent.com/86472107/168741076-84dae3db-b315-464a-a173-64c0f5c18680.png)  
 
 
