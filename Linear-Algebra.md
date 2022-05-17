@@ -59,5 +59,5 @@ A를 T의 standard matrix라고 함(A = [T(e1), T(e2), ..., T(en)])
 #### at Neural Network
 선형 변환 + 수축을 통해 비선형 classification을 수행할 수 있다.  
 <img src="https://user-images.githubusercontent.com/86472107/168709125-53595eb5-0872-4e89-932c-b7a55eccf4ac.png" width=250/>
-<img src="https://user-images.githubusercontent.com/86472107/168709134-729379b6-3161-49dd-b00c-8b4784f112c5.png/>  
+<img src="https://user-images.githubusercontent.com/86472107/168709134-729379b6-3161-49dd-b00c-8b4784f112c5.png" width=250/>  
 출처: [colah.github.io](http://colah.github.io/posts/2014-03-NN-Manifolds-Topology/)  
