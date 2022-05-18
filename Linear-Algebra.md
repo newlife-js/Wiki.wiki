@@ -94,9 +94,9 @@ over-determined system에서 최적의 해를 구하기 위해 사용하는 erro
 #### Gram-Schmidt Orthogonalization:
 linearly independent basis -> orthogonal basis로 변환  
 ![image](https://user-images.githubusercontent.com/86472107/168957995-aa7df844-63f2-4c06-99c6-8d8b75bb4fa4.png)  
-x2를 x1에 orthogonal projection하여 수선의 발에서 x2로 가는 수선 벡터를 v2로  
-x3를 Span{v1, v2}에 projection하여 수선의 발에서 x3로 가는 수선 벡터를 v3로  ]
-...
+> x2를 x1에 orthogonal projection하여 수선의 발에서 x2로 가는 수선 벡터를 v2로  
+x3를 Span{v1, v2}에 projection하여 수선의 발에서 x3로 가는 수선 벡터를 v3로  
+...  
 v_n = x_n - proj_Wn-1(x_n)
 
 #### QR Factorization(행렬 분해)
