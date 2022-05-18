@@ -1,4 +1,4 @@
-* [cs231n(선발 시험)](https://github.com/newlife-js/Wiki/wiki/Stanford-CS231n)
+* [Stanford cs231n(선발 시험)](https://github.com/newlife-js/Wiki/wiki/Stanford-CS231n)
 
 * Python(05.09 ~ 05.13)
 * [Linaer Algebra(05.16 ~ 05.20)](https://github.com/newlife-js/Wiki/wiki/Linear-Algebra)
