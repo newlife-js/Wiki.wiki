@@ -104,11 +104,11 @@ A = QR
 > Q(m x n): othonormal basis for Col A(m x n)  
 R(n x n): upper triangular invertible matrix with positive entries on diagonal  
 
-> a1 = u1 * ||a1||  
-a2 = k1*u2 + k2*u1  
+> a1 = u1 * ||v1||  
+a2 = k1*u2 + k2*u1(k1 = ||v2||, k2 = x2 u1 내적)  
 ...  
-a_n = j1*u_n + j2*u_n-1 + ... + j_n-1*u1  
-(u1~u_n-1: Q의 원소, ||a1||/k/j: R의 원소)
+a_n = j1*u_n + j2*u_n-1 + ... + j_n-1*u1 (j1 = ||v_n||, j2 = x_n u_n-1 내적) 
+(u1~u_n-1: Q의 원소, ||v1||/k/j: R의 원소)
 
 --> upper triangular matrix R이 만들어짐
 
