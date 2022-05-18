@@ -119,4 +119,17 @@ a_n = j1*u_n + j2*u_n-1 + ... + j_n-1*u1 (j1 = ||v_n||, j2 = x_n u_n-1 내적)
 A**x** = &lambda;**x**를 만족하는 nonzero vector **x**(&lambda;를 eigenvalue라고 함)  
 (A-&lambda;I)**x** = 0  
 #### Eigenspace: (A-&lambda;I)**x**의 Null space  
-det(A-&lambda;I) = 0의 해 &lambda;를 구하면 됨  
+det(A-&lambda;I) = 0(characteristic equation)의 해 &lambda;를 구하면 됨  
+
+### Diagonalization
+D = P^-1AP  
+P의 각 컬럼은 A의 eigenvector이면서, D의 각 원소는 eigenvalue이어야 함  
+P의 역행렬이 존재하기 위해서는 정사각 행렬이면서 각 컬럼들이 linearly independent해야 함  
+
+#### Eigendecomposition(of A) : A = PDP^-1  
+**y** = P^-1**x**: change of basis(y는 x의 새로운 eigenspace에서의 좌표값)  
+**z** = D**y**: Element-wise Scaling  
+T(**x**) = P**z**: back to original basis  
+
+
+
