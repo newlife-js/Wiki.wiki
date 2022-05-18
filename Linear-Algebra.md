@@ -101,6 +101,14 @@ v_n = x_n - proj_Wn-1(x_n)
 
 #### QR Factorization(행렬 분해)
 A = QR
-> Q: othonormal basis for Col A  
-R: upper triangular invertible matrix with positive entries on diagonal
+> Q(m x n): othonormal basis for Col A(m x n)  
+R(n x n): upper triangular invertible matrix with positive entries on diagonal  
+
+> a1 = u1 * ||a1||  
+a2 = k1*u2 + k2*u1  
+...  
+a_n = j1*u_n + j2*u_n-1 + ... + j_n-1*u1  
+(u1~u_n-1: Q의 원소, ||a1||/k/j: R의 원소)
+
+--> upper triangular matrix R이 만들어짐
 
