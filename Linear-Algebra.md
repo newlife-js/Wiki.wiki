@@ -116,4 +116,4 @@ a_n = j1*u_n + j2*u_n-1 + ... + j_n-1*u1 (j1 = ||v_n||, j2 = x_n u_n-1 내적)
 
 ***
 ### Eigenvector
-&lamda
+A**x** = &lamda;**x**
