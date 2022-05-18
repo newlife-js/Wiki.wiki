@@ -116,4 +116,7 @@ a_n = j1*u_n + j2*u_n-1 + ... + j_n-1*u1 (j1 = ||v_n||, j2 = x_n u_n-1 내적)
 
 ***
 ### Eigenvector
-A**x** = &lambda;**x**
+A**x** = &lambda;**x**를 만족하는 nonzero vector **x**(&lambda;를 eigenvalue라고 함)  
+(A-&lambda;I)**x** = 0  
+#### Eigenspace: (A-&lambda;I)**x**의 Null space  
+det(A-&lambda;I) = 0의 해 &lambda;를 구하면 됨  
