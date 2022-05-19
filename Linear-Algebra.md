@@ -127,7 +127,7 @@ P의 각 컬럼은 A의 eigenvector이면서, D의 각 원소는 eigenvalue이�
 P의 역행렬이 존재하기 위해서는 정사각 행렬이면서 각 컬럼들이 linearly independent해야 함  
 
 #### Eigendecomposition(of A) : A = PDP^-1  
-**y** = P^-1**x**: change of basis(y는 x의 새로운 eigenspace에서의 좌표값)  
+> **y** = P^-1**x**: change of basis(y는 x의 새로운 eigenspace에서의 좌표값)  
 **z** = D**y**: Element-wise Scaling  
 T(**x**) = P**z**: back to original basis  
 
@@ -138,4 +138,5 @@ U, V는 orthonormal basis matrix
 AV=U&sum;  
 -> ![image](https://user-images.githubusercontent.com/86472107/169213684-1349d9ab-bb24-4ae1-8d2d-94615ee98819.png)  
 
+※ symmetric matrix는 orthogonally diagonalizable(n개의 orthogonal한 eigenvector를 가진다)  
 
