@@ -134,7 +134,8 @@ T(**x**) = P**z**: back to original basis
 ***
 ### Singular Value Decomposition(SVD)
 U, V는 orthonormal basis matrix
-![image](https://user-images.githubusercontent.com/86472107/169211462-e7555b18-a053-4454-9c31-96641d300fcf.png)   
+![image](https://user-images.githubusercontent.com/86472107/169211462-e7555b18-a053-4454-9c31-96641d300fcf.png)  
+$AV=U&sigma;$ 
 ![image](https://user-images.githubusercontent.com/86472107/169213684-1349d9ab-bb24-4ae1-8d2d-94615ee98819.png)  
 
 
