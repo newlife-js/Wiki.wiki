@@ -140,3 +140,4 @@ AV=U&sum;
 
 ※ symmetric matrix는 orthogonally diagonalizable(n개의 orthogonal한 eigenvector를 가진다)  
 
+[퀴즈](https://colab.research.google.com/drive/1oKNlj-zu9rRWCuSzY33ddd1iBYoI_G8s#scrollTo=8Rx_9cMxaw4d)
