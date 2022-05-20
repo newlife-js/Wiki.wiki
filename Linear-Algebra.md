@@ -132,6 +132,8 @@ P의 역행렬이 존재하기 위해서는 정사각 행렬이면서 각 컬럼
 **z** = D**y**: Element-wise Scaling  
 T(**x**) = P**z**: back to original basis  
 
+[퀴즈](https://colab.research.google.com/drive/1vxmfeJv4Q6ic7GEtaOQvWO1eByw5rNY2)
+
 ***
 ### Singular Value Decomposition(SVD)
 U, V는 orthonormal basis matrix
@@ -150,8 +152,16 @@ Eigendecomposition of symmetric matrix(S = UDU^T)
 #### Positive Definite:
 ![image](https://user-images.githubusercontent.com/86472107/169432909-b6938c3b-4790-46ef-ac2a-2a79c3a26b4c.png)  
 Semi-positive definite:  
-![image](https://user-images.githubusercontent.com/86472107/169432949-7c35ad6f-14d7-4c03-bb47-3a9418689cc1.png)
+![image](https://user-images.githubusercontent.com/86472107/169432949-7c35ad6f-14d7-4c03-bb47-3a9418689cc1.png)  
+**ex) AA^T**  
+x^T AA^T x = (x^T A)(A^T x) = ||A^T x||^2 >= 0  
 
+> 모든 직사각 행렬에 대해 SVD는 항상 존재  
+eigendecomposition이 불가능한 정사각 행렬에 대해서도 SVD는 존재  
+symmetric positive definite matrix에 대해서는 SVD = eigendecomposition
 
+#### Low-rank approximation:
+A와 가장 비슷한 형태를 띄는 Rank r의 행렬 A_r을 찾는 것(argmin||A-A_r||_F)  
+&sum;의 &sigma;는 all positive로 함(eigenvector의 방향만 반대로 바꿔주면 되므로)  
+&sigma;는 내림차순으로 배치(eigenvector의 순서 바꿔줌)하여 r개만 남김  
 
-[퀴즈](https://colab.research.google.com/drive/1vxmfeJv4Q6ic7GEtaOQvWO1eByw5rNY2)
