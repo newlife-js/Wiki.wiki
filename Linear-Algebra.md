@@ -120,13 +120,14 @@ A**x** = &lambda;**x**를 만족하는 nonzero vector **x**(&lambda;를 eigenval
 (A-&lambda;I)**x** = 0  
 #### Eigenspace: (A-&lambda;I)**x**의 Null space  
 det(A-&lambda;I) = 0(characteristic equation)의 해 &lambda;를 구하면 됨  
+Algebraic multiplicity: Eigenvalue가 몇중근인지를 말함, multiplicity 이하의 eigenspace dimenstion을 갖는다  
 
 ### Diagonalization
 D = P^-1AP  
 P의 각 컬럼은 A의 eigenvector이면서, D의 각 원소는 eigenvalue이어야 함  
 P의 역행렬이 존재하기 위해서는 정사각 행렬이면서 각 컬럼들이 linearly independent해야 함  
 
-#### Eigendecomposition(of A) : A = PDP^-1  
+#### EigenDecomposition(of A) : A = PDP^-1  
 > **y** = P^-1**x**: change of basis(y는 x의 새로운 eigenspace에서의 좌표값)  
 **z** = D**y**: Element-wise Scaling  
 T(**x**) = P**z**: back to original basis  
@@ -139,5 +140,18 @@ AV=U&sum;
 -> ![image](https://user-images.githubusercontent.com/86472107/169213684-1349d9ab-bb24-4ae1-8d2d-94615ee98819.png)  
 
 ※ symmetric matrix는 orthogonally diagonalizable(n개의 orthogonal한 eigenvector를 가진다)  
+**Spectral Theorem**: symmetric matrix는 n개의 real eigenvalue를 갖고(허근이 없음), 각 eigenvalue는 multiplicity 만큼의 차원을 갖는 eigenspace를 갖는다. 각각의 eigenspace는 서로 orthogonal하다.  
+-> orthogonally diagonalizable하다..
+
+#### Spectral Decomposition:
+Eigendecomposition of symmetric matrix(S = UDU^T)  
+-> orthonormal 성분별로 eigenvalue만큼 가중치를 곱해서 더한 형태   
+
+#### Positive Definite:
+![image](https://user-images.githubusercontent.com/86472107/169432909-b6938c3b-4790-46ef-ac2a-2a79c3a26b4c.png)  
+Semi-positive definite:  
+![image](https://user-images.githubusercontent.com/86472107/169432949-7c35ad6f-14d7-4c03-bb47-3a9418689cc1.png)
+
+
 
 [퀴즈](https://colab.research.google.com/drive/1vxmfeJv4Q6ic7GEtaOQvWO1eByw5rNY2)
