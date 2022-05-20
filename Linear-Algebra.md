@@ -166,3 +166,10 @@ A와 가장 비슷한 형태를 띄는 Rank r의 행렬 A_r을 찾는 것(argmin
 &sigma;는 내림차순으로 배치(eigenvector의 순서 바꿔줌)하여 r개만 남김  
 SVD의 U 매트릭스의 r개 컬럼만 가져오는 것  
 
+
+### PCA(Principal Component Analysis)
+Orthogonal projection을 통해 Dimension reduction을 수행  
+coordinate system을 변화시켜서 적은 수의 principal components만으로도 data 분포(분산)를 잘 설명하도록 하는 것  
+1) Zero-centering(mean substraction)  
+2) Covariance 계산(Cov(X))  
+
