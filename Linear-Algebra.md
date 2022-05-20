@@ -164,4 +164,5 @@ symmetric positive definite matrix에 대해서는 SVD = eigendecomposition
 A와 가장 비슷한 형태를 띄는 Rank r의 행렬 A_r을 찾는 것(argmin||A-A_r||_F)  
 &sum;의 &sigma;는 all positive로 함(eigenvector의 방향만 반대로 바꿔주면 되므로)  
 &sigma;는 내림차순으로 배치(eigenvector의 순서 바꿔줌)하여 r개만 남김  
+SVD의 U 매트릭스의 r개 컬럼만 가져오는 것  
 
