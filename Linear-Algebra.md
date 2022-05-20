@@ -171,5 +171,12 @@ SVD의 U 매트릭스의 r개 컬럼만 가져오는 것
 Orthogonal projection을 통해 Dimension reduction을 수행  
 coordinate system을 변화시켜서 적은 수의 principal components만으로도 data 분포(분산)를 잘 설명하도록 하는 것  
 1) Zero-centering(mean substraction)  
-2) Covariance 계산(Cov(X))  
+2) Covariance 계산(Cov(X) = 1/(m-1)*X^TX: symmetric)  
+3) Covariance Matrix의 eigenvector들이 principal component들이 된다.  
+Covariance는 유지하면서 orthogonal한 vector들(U)을 구하고, &sigma;를 내림차순으로 정렬하여, 상위 n개만 뽑아 dimension reduction을 한다.  
+Cov(X)의 eigendecomposition = 1/(m-1)*U&sigma;^2V^T 를 구하는 것은  
+X의 svd = U&sigma;V^T 를 구하는 것과 같다.  
+※ explanation ratio: &sigma; n개의 제곱합 / &sigma; 전체의 제곱합  
+
+#### 한계: non-linear correlation 반영 x / class labels은 고려하지 않고 feature variance만 고려
 
