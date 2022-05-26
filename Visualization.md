@@ -35,7 +35,7 @@ encode most important attributes with highest ranked channels
 #### Grouping 방법(by Gestalt Psychology)
 Containment, Connection, Identity Channels(Proximity:Spatial region / Similarity:Color hue, Motion, Shape)
 
-
+***
 ## Perception and Visual Patterns
 ### Gestalt Laws
 전체는 부분의 합과 다르다  
@@ -51,3 +51,11 @@ proximity(가까이 있는 것끼리), similarity(비슷한 것끼리), continui
 - Area/Figure and Ground/Relative size: smaller one as figure, larger one as ground(작은 게 앞에 나와있는 것, 큰 것은 배경)
 - Symmetry: 물체들을 symmetrical shape로 지각함
 
+### Human Visual System
+#### Postattentive Amnesia
+미리 물체들을 보여주고, search를 하게 해도 별 도움이 되지 않는다..
+
+#### Preattentive Task
+200-250ms만에 feature를 detect하는 task
+- target detection, boundary detection, region tracking, counting and estimation
+- 이를 잘 이용해서 user의 주의를 원하는 방향으로 끌고 가는 것이 중요
