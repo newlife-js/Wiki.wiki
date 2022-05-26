@@ -52,6 +52,11 @@ proximity(가까이 있는 것끼리), similarity(비슷한 것끼리), continui
 - Symmetry: 물체들을 symmetrical shape로 지각함
 
 ### Human Visual System
+#### Fixation-Saccade cycle
+fixation과 saccade가 1초에 3~4번씩 반복됨
+- fixation: brief stationary period when detail information is acquired
+- saccade: flicking rapidly to a new location during a brief period of blindness
+
 #### Postattentive Amnesia
 미리 물체들을 보여주고, search를 하게 해도 별 도움이 되지 않는다..
 
