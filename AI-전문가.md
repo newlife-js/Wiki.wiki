@@ -2,4 +2,4 @@
 * 사전교육
   * Python(05.09 ~ 05.13)
   * [Linear Algebra(05.16 ~ 05.20)](https://github.com/newlife-js/Wiki/wiki/Linear-Algebra)
-  * [Visualization(05.23 ~ 06.03)]
+  * [Visualization(05.23 ~ 06.03)](https://github.com/newlife-js/Wiki/wiki/Visualization)
