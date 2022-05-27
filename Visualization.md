@@ -64,3 +64,14 @@ fixation과 saccade가 1초에 3~4번씩 반복됨
 200-250ms만에 feature를 detect하는 task
 - target detection, boundary detection, region tracking, counting and estimation
 - 이를 잘 이용해서 user의 주의를 원하는 방향으로 끌고 가는 것이 중요
+
+***
+## Color
+우리 눈은 절대적 밝기나 색을 인지(not light meters)하기보다는 difference in signal을 인지함(change meters)  
+
+#### Color Space
+- RGB: Red, Green, Blue
+- HSL: Hue, Saturation, Lightness
+- HSV: Hue, Saturation, Value
+- CIEXYZ
+-> 3 independent channel로 색을 표현함(Trichromacy)  
