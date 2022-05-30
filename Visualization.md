@@ -102,4 +102,21 @@ SpreadSheet을 더 visual and symbolic하게 만든 것
 star plot과 비슷하지만 variable별 값을 가중치 accumulation해서 표시  
 ![image](https://user-images.githubusercontent.com/86472107/170902401-de049630-d3a8-4e76-99c9-736266a0f3d4.png)
 
+### High-dimensional Data Visualizations
+기존의 conventional multi-dimensional visualization으로 표현하기 힘든 데이터를 visualization하는 방법
+#### Scatterplot Matrix(SPLOM)
+기존의 SPLOM으로는 n이 커지면 unscalable해지기 때문에, reorder & abstraction해서 pattern을 표현함
+#### Multidimensional Projections(MDP)
+Multidimensional data를 2D Projection 하여 표현  
+- Linear Projections: PCA, Multidimensional Scaling(MDS, data point간 pairwise distance를 보존하도록 Linear Transformation)
+- NonLinear Projections: t-SNE, UMAP, isomap, LLE
+
+**t-SNE(t-distributed Stochastic Neighbor Embedding)**
+ML based unlinear projections(tries to match data distribution)  
+Well-preserves pairwise similarity between points  
+
+※ Distortion: MDP에는 왜곡이 존재할 수밖에 없음  
+- Missing Neighbors: neighbor -> not neighbor
+- False Neighbors: not neighbor -> neighbor
+**CheckViz**: Missing/False Distortions의 정도를 표현하는 기법
 
