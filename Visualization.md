@@ -75,3 +75,31 @@ fixation과 saccade가 1초에 3~4번씩 반복됨
 - HSV: Hue, Saturation, Value
 - CIEXYZ
 -> 3 independent channel로 색을 표현함(Trichromacy)  
+
+***
+## Multidimensional Data Visualizations
+3 variables까지는 표현하기 쉽지만 그 이상은 쉽지 않음  
+3D도 2D에 표현하려는 여러 방법 존재  
+### Glyphs
+a graphical object designed to convey multiple data values  
+#### Chernoff Faces
+Encode different variables' values in characteristics of human face  
+![image](https://user-images.githubusercontent.com/86472107/170899244-892d98c5-ff8c-4584-bc5f-e7c9b98b2f18.png)
+
+### Table Lens
+SpreadSheet을 더 visual and symbolic하게 만든 것  
+![image](https://user-images.githubusercontent.com/86472107/170899966-9f3dcadc-3452-49f2-8e42-7747f4ff2bcf.png)
+
+### Parallel Coordinates Plot(PCP)
+각 수직선을 각 variable의 축으로 두고, 각 수직선에 대응되는 값을 선으로 연결  
+![image](https://user-images.githubusercontent.com/86472107/170902102-4b2fb175-fd92-4a7c-8a62-12752a039340.png)
+#### Angular Histogram(AH), Parallel Histogram Plot(PCP + AH)
+![image](https://user-images.githubusercontent.com/86472107/170902194-8b53ae14-7416-4fa4-bde3-aa4a0842f72e.png)
+
+### Star Plot(Radar Chart)
+360도를 각 등분하여 각각의 variable(spoke)가 나타내는 값끼리 연결
+#### Star Coordinates
+star plot과 비슷하지만 variable별 값을 가중치 accumulation해서 표시  
+![image](https://user-images.githubusercontent.com/86472107/170902401-de049630-d3a8-4e76-99c9-736266a0f3d4.png)
+
+
