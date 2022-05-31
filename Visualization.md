@@ -121,7 +121,7 @@ Well-preserves pairwise similarity between points
 **CheckViz**: Missing/False Distortions의 정도를 표현하는 기법
 
 ***
-## Arrange Hierarchy and Trees
+## Hierarchy and Trees
 #### Hierarchy
 an arrangement of items in which the items are represented as being above, below, as the same level as  
 simply an ordered set or an acyclic graph
@@ -166,4 +166,7 @@ aspect ratio가 나빠 가독성이 떨어짐
 
 + Cushion Treemap: shading과 texture를 더해서 전달력 높임  
 
-
+***
+## Graphs and Networks
+- Graph: abstract representation of a set of objects(vertices/nodes) where some pairs of the objects are connected by links(edges/lines)
+- Network: a directed graph with weighted edges
