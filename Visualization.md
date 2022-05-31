@@ -120,3 +120,50 @@ Well-preserves pairwise similarity between points
 - False Neighbors: not neighbor -> neighbor
 **CheckViz**: Missing/False Distortions의 정도를 표현하는 기법
 
+***
+## Arrange Hierarchy and Trees
+#### Hierarchy
+an arrangement of items in which the items are represented as being above, below, as the same level as  
+simply an ordered set or an acyclic graph
+
+#### Tree
+any connected graph without cycles  
+Hierarchies can be represented as trees  
+
+### Visualization of Trees
+![image](https://user-images.githubusercontent.com/86472107/171071894-92ac627f-8f0c-40d2-9827-0c761eac5541.png)
+- Containment(Enclosure diagrams)
+- Connection(Node-Link diagrams)
+- Depth encoding with position: layering, circular layering, identation
+
+### Node-Link diagram
+- Node = Element, Links = Branch
+- Root at top, Leaves at bottom
+
+##### problems: 계층이 내려갈 때마다 node 갯수가 크게 늘어남, skewed tree를 그리기 어려움
+-> Cone tree(siblings in 2D planes) / Radial Node-Link Tree(siblings around circle)
+##### 단점: Inefficient use of screen space, difficult to encode more variables of data cases(shape, color, size)
+
++ Hyperbolic Tree: radial node-link에 hyperbolic geometry를 적용  
++ Degree of Interests(DOI) Tree: 중요하지 않은 node들은 접어 놓음(생략함)  
+
+### Treemaps
+Space-filling representation  
+Childen are drawn inside their parent  
+area encodes quantity attribute  
+##### 장점: leaf node와 그 attribute에 관심이 있을 때, tree의 topology에 집중할 필요가 없을 때, 변화 모니터링에 좋음
+##### 단점: layout을 이해하기 위해서는 훈련이 필요, 
+
+#### Slice-and-Dice Layout
+계층이 바뀔 때 마다 vertical - horizontal 번갈아가면서 split  
+aspect ratio가 나빠 가독성이 떨어짐  
+
+#### Squarified layout
+가능한 직사각형을 정사각형에 가깝도록 split  
+- Minimize perimeter
+- Easier to select with a mouse cursor
+- Similar aspect ratios are easier to compare(실제 실험해보니 이건 아님)
+
++ Cushion Treemap: shading과 texture를 더해서 전달력 높임  
+
+
