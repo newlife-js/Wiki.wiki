@@ -201,5 +201,5 @@ highlight interactions between the various dimensions of a graph
 ### Semantic Substrates
 occlusion과 cross link를 해결하기 위한 그래프  
 - layouts based on user-defined semantic substrates(non-overlapping regions)
-- sliders to control link visibility(limit cluster)
+- sliders to control link visibility(limit cluster)  
 ![image](https://user-images.githubusercontent.com/86472107/171533038-130b965d-983f-4e90-88e4-1b8118952bf7.png)
