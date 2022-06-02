@@ -174,7 +174,7 @@ aspect ratio가 나빠 가독성이 떨어짐
 ### Node-Link Diagram
 - Force-Directed Placement: algorithm to find an equilibrium state of the force system defined by vertices and edges
 - Multi-level network(Compound network): combination of a network and a tree
-- Topological Fisheye View
+- Topological Fisheye View  
 ■ Intuitive, Abstract task, Topology understanding, Unsearchable, No order, Not scalable  
 ##### 문제점: Occlusion(overlapped nodes), crosslink
 
