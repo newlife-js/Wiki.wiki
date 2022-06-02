@@ -170,3 +170,36 @@ aspect ratio가 나빠 가독성이 떨어짐
 ## Graphs and Networks
 - Graph: abstract representation of a set of objects(vertices/nodes) where some pairs of the objects are connected by links(edges/lines)
 - Network: a directed graph with weighted edges
+
+### Node-Link Diagram
+- Force-Directed Placement: algorithm to find an equilibrium state of the force system defined by vertices and edges
+- Multi-level network(Compound network): combination of a network and a tree
+- Topological Fisheye View
+■ Intuitive, Abstract task, Topology understanding, Unsearchable, No order, Not scalable  
+##### 문제점: Occlusion(overlapped nodes), crosslink
+
+#### TreePlus
+Represent Graph as Tree(tree + cross links)  
+
+### Adjacency Matrix
+transform into heatmap  
+Node -> axes, Link -> area mark  
+■ Unfamiliar to user, Detailed task, Estimating # of nodes, Searchable, Able to reorder, Scalable, Predictability
+
+### Hybrid Visualization(Node-link diagram + Adjacency matrix)
+readable both for global and detailed structure  
+-> **NodeTrix**: globally sparse(node-link diagram) and locally dense  (adjacency matrix)  
+
+### PivotGraph(Attribute-based Layout)
+a node with multiple dimensions or attributes  
+highlight interactions between the various dimensions of a graph  
+![image](https://user-images.githubusercontent.com/86472107/171531235-2c6f4bac-ebb2-4a14-a144-eebca31e1fb0.png)  
+■ Operations  
+- Roll-up(summarization query)
+- Selection
+
+### Semantic Substrates
+occlusion과 cross link를 해결하기 위한 그래프  
+- layouts based on user-defined semantic substrates(non-overlapping regions)
+- sliders to control link visibility(limit cluster)
+![image](https://user-images.githubusercontent.com/86472107/171533038-130b965d-983f-4e90-88e4-1b8118952bf7.png)
