@@ -211,8 +211,34 @@ tabular data의 arrangement
 
 ### Categorical
 spatial region으로 나타냄(each level is assigned to a distinct contiguous bounded area)  
--> (stacked) bar chart의 x축(horizontally separated, vertically alligned / quantitative attribute에 의해 ordering 가능)  
+#### (stacked) bar chart
+1 Categorical + 1 Quantitative
+horizontally separated, vertically alligned / quantitative attribute에 의해 ordering 가능  
 
-**+ Ordered**
-**streamgraph / dot chart / line chart**
+**+ Ordered**: streamgraph / dot chart / line chart  
+![image](https://user-images.githubusercontent.com/86472107/171767736-9eaae338-5f80-4d8e-9f82-987dadc4617f.png)  
+※ 순서가 있는 categorical에 line chart를 사용(순서 없으면 bar chart가 좋음)  
 
+##### Heatmap
+2 Categorical + 1 Quantitative  
+**+ clustering**: cluster heatmap
+![image](https://user-images.githubusercontent.com/86472107/171767720-7a7ca6e3-44c1-4304-b3b7-b9a7d30a2d4c.png)  
+
+#### 기타
+parallel coordinates, raidal bar chart, star plot, pie chart, polar area chart, normalized stacked bar chart
+
+**※ Radial Layout**
+Channel: Angle + 1 or more linear spatial channels
+
+***
+## Rules of Thumb
+#### No unjustified 3D
+- Power of the Plane / Danger of Depth: 사람은 2.05D 정도의 dimension perception을 하기 때문에, plane이 3D보다 powerful함  
+- Occlusion이 있어야 depth 인식이 되지만, hide하는 information이 많음  
+- 원근감으로 인한 왜곡이 존재  
+- Tilted text는 읽기 어려움  
+
+#### Eyes beat memory
+눈을 움직이면서 비교(recognition / external cognition)하는게 기억과 비교(recall / internal memory)하는 것보다 쉽다.  
+animation보다는 small multiples를 병렬 배치하는 게 더 효과적  
+Change Blindness: hard to track complex and widespread changes in multi-frame animations  
