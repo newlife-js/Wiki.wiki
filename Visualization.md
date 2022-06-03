@@ -214,5 +214,5 @@ spatial region으로 나타냄(each level is assigned to a distinct contiguous b
 -> (stacked) bar chart의 x축(horizontally separated, vertically alligned / quantitative attribute에 의해 ordering 가능)  
 
 **+ Ordered**
-#### streamgraph / dot chart / line chart
+**streamgraph / dot chart / line chart**
 
