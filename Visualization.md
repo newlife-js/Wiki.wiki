@@ -203,3 +203,16 @@ occlusion과 cross link를 해결하기 위한 그래프
 - layouts based on user-defined semantic substrates(non-overlapping regions)
 - sliders to control link visibility(limit cluster)  
 ![image](https://user-images.githubusercontent.com/86472107/171533038-130b965d-983f-4e90-88e4-1b8118952bf7.png)
+
+
+***
+## Table
+tabular data의 arrangement  
+
+### Categorical
+spatial region으로 나타냄(each level is assigned to a distinct contiguous bounded area)  
+-> (stacked) bar chart의 x축(horizontally separated, vertically alligned / quantitative attribute에 의해 ordering 가능)  
+
+**+ Ordered**
+#### streamgraph / dot chart / line chart
+
