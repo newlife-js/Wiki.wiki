@@ -242,3 +242,14 @@ Channel: Angle + 1 or more linear spatial channels
 눈을 움직이면서 비교(recognition / external cognition)하는게 기억과 비교(recall / internal memory)하는 것보다 쉽다.  
 animation보다는 small multiples를 병렬 배치하는 게 더 효과적  
 Change Blindness: hard to track complex and widespread changes in multi-frame animations  
+
+#### Resolution beats Immersion
+
+#### Overview first, Zoome and Filter, Details-on-Demand
+summary 데이터를 먼저 보여주고, multi-scale structure를 제공
+#### Responsiveness is Required
+interaction latency에 대한 visual feedback이 필요(모래시계 커서, 남은 시간 보여주기 등)  
+#### Importance of luminance channel
+명도 대조(black and white)를 먼저 사용하고, 색상 및 채도는 secondary  
+#### Function first, form next
+기능적인 부분을 먼저 신경쓰고, 디자인은 나중에
