@@ -10,4 +10,4 @@
 
 - Intelligent(rationality) Agents: choose action that maximizes the performance
 - Problem-Solving Agents: problems / solutions / search algorithms
-- Knowledge-Based Agents: deduce actions from the knowledge, represent knowledge using logic(명제)
+- Knowledge-Based Agents: deduce actions from the knowledge, represent knowledge using logic(명제, first-order logic)
