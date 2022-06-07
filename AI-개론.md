@@ -5,3 +5,4 @@
   NLP, Knowledge representation, Automated reasoning, Machine Learning
 - Acting Rationally: Rational agent approach, behaves rationally or does the right thing  
   achieve best expected outcome, maximize goal achievement
+
