@@ -23,3 +23,24 @@
 - Relative entropy(KL Divergence):  
 ![image](https://user-images.githubusercontent.com/86472107/172517335-dd8c0c47-9720-4bf7-aaf6-82998f45a84e.png)  
 
+***
+### Temporal Reasoning
+intepret the present, understand the past, predict teh future  
+![image](https://user-images.githubusercontent.com/86472107/172523208-f87b83b8-28c7-4a66-821a-995cb176c266.png)
+
+#### Inference in Temporal Models
+- Filtering: 과거 evidence를 통해서 현재의 상태를 estimation / P(X_t|e_1:t)
+- Prediction: 과거 evidence를 통해서 미래의 상태를 estimation / P(X_t+k|e_1:t)
+- Smoothing: 과거의 상태를 더 잘 estimate(essential for learning) / P(X_k|e_1:t)
+- Most likely explanation: 가장 그럴듯한 path를 찾는 것 / argmax_X_1:t{P(X_1:t|e_1:t)}
+
+***
+### Utility-Based Agents
+#### Markov Decision Process(MDP)
+Sequential decision problem for fully observable, stochastic environment with a Markovian transition model and additive rewards  
+ex: 바둑, 로봇 움직임 등
+- states / actions / transition model / reward function
+- policy: action을 선택하는 solution, optimal policy(highest expected utility)를 찾는 문제
+- Bellman Equation으로 optimal policy 구함
+
+※ POMDP: Partially Observable MDP
