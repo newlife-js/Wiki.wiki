@@ -11,3 +11,11 @@
 - Intelligent(rationality) Agents: choose action that maximizes the performance
 - Problem-Solving Agents: problems / solutions / search algorithms
 - Knowledge-Based Agents: deduce actions from the knowledge, represent knowledge using logic(명제, first-order logic)
+
+***
+### Information Theory
+- Information: ![image](https://user-images.githubusercontent.com/86472107/172517082-e4273b7c-b77e-418f-b085-a371f0fa9d28.png) / x를 관측함으로 인해 얻게 되는 정보량, 확률이 낮은 사건일 수록 얻는 정보량이 많다.  
+- Entropy: ![image](https://user-images.githubusercontent.com/86472107/172517250-6abfc74d-645e-4bf0-9e67-9e8f8c148d25.png) / 문제의 불확실성을 나타냄  
+- Mutual Information: ![image](https://user-images.githubusercontent.com/86472107/172517285-4e8a0d97-efe9-4a32-b484-d2e261e73ca9.png)  
+- Relative entropy(KL Divergence): ![image](https://user-images.githubusercontent.com/86472107/172517335-dd8c0c47-9720-4bf7-aaf6-82998f45a84e.png)  
+
