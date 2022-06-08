@@ -35,6 +35,15 @@ intepret the present, understand the past, predict teh future
 - Most likely explanation: 가장 그럴듯한 path를 찾는 것 / argmax_X_1:t{P(X_1:t|e_1:t)}
 
 ***
+### Probabilistic Reasoning
+#### Bayesian network
+Directed acyclic graph(DAG) representing a full joint probability distribution of random variables  
+
+※ Approximate Inference for Bayesian Networks  
+- Draw N samples from a sampling distribution
+- Compute an approximate posterior probability
+- Show this converges to the tru probability
+***
 ### Utility-Based Agents
 #### Markov Decision Process(MDP)
 Sequential decision problem for fully observable, stochastic environment with a Markovian transition model and additive rewards  
