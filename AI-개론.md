@@ -42,7 +42,13 @@ Directed acyclic graph(DAG) representing a full joint probability distribution o
 ※ Approximate Inference for Bayesian Networks  
 - Draw N samples from a sampling distribution
 - Compute an approximate posterior probability
-- Show this converges to the tru probability
+- Show this converges to the tru probability  
+■ Methods  
+Direct sampling  
+Rejection sampling  
+Likelihodd weighting  
+Markov chain Monte Carlo(MCMC)  
+
 ***
 ### Utility-Based Agents
 #### Markov Decision Process(MDP)
@@ -53,3 +59,7 @@ ex: 바둑, 로봇 움직임 등
 - Bellman Equation으로 optimal policy 구함
 
 ※ POMDP: Partially Observable MDP
+
+***
+## Machine Learning
+builds the models(or representations) automatically from data  
