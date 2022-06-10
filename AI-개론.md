@@ -73,6 +73,6 @@ by 서울대학교 최진영 교수님
 > y_i = f_hat(x_i) + &epsilon;_i  
 e_i -> iid, zero mean, variance &sigma;^2  
 
-MLE(Maximum Likelihood Estimation): 정규분포 내에서 잔차(e_i)가 나타날 확률 의 곱(i=`..n)이 가장 크도록 하는 &theta;를 구하는 것  
- = LSE 문제와 같음(e_i가 0에 가까울수록 확률곱은 커지고, Least square가 작아지므로)  
+MLE(Maximum Likelihood Estimation): 정규분포 내에서 잔차(&epsilon;_i)가 나타날 확률 의 곱(i=`..n)이 가장 크도록 하는 &theta;를 구하는 것  
+ = LSE 문제와 같음(&epsilon;_i이 0에 가까울수록 확률곱은 커지고, Least square가 작아지므로)  
 ![image](https://user-images.githubusercontent.com/86472107/172974966-77d95e60-1da9-4fd8-848c-03a3c2471c88.png)
