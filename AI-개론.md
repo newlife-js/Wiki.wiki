@@ -83,4 +83,18 @@ Variance: 관측 sample에 따라서 추정치 estimation의 변화가 크다 ->
 ![image](https://user-images.githubusercontent.com/86472107/172982837-06878da9-ae01-4bf7-9346-7e1b356f011e.png)
 
 변수의 개수가 많으면 overfitting, 적으면 underfitting  
--> 변수의 개수를 늘려가면서 validation error가 커지는 시점을 택하거나, PCA 같은 차원축소 사용
+-> 변수의 개수를 늘려가면서 validation error가 커지는 시점을 택하거나, PCA, regularization 사용
+![image](https://user-images.githubusercontent.com/86472107/172993586-8d703e90-b929-45b3-82fd-b48e3f06e8fe.png)
+
+#### Regularization
+- Ridge: L2-norm
+- Lasso: L1-norm
+- Elastic: Ridge + Lasso
+
+***
+## Nonlinear Regression
+- High-order polynomial linear model
+- Sine/cosine basis linear model
+- Radial basis linear model: 특정 포인트(center)들과의 거리를 사용한 변수의 선형 결합
+- Piecewise linear model: 구간 별 linear regression의 결합
+- Neural network model
