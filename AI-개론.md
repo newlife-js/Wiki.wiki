@@ -46,7 +46,8 @@ Directed acyclic graph(DAG) representing a full joint probability distribution o
 - Draw N samples from a sampling distribution
 - Compute an approximate posterior probability
 - Show this converges to the tru probability  
-■ Methods  
+
+**■ Methods**  
 > Direct sampling  
 Rejection sampling  
 Likelihodd weighting  
