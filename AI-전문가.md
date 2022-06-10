@@ -3,4 +3,4 @@
   * Python(05.09 ~ 05.13)
   * [Linear Algebra(05.16 ~ 05.20)](https://github.com/newlife-js/Wiki/wiki/Linear-Algebra)
   * [Visualization(05.23 ~ 06.03)](https://github.com/newlife-js/Wiki/wiki/Visualization)
-  * [AI 개론(06.07 ~ 06.09)](https://github.com/newlife-js/Wiki/wiki/AI-%EA%B0%9C%EB%A1%A0)
+  * [AI 개론(06.07 ~ 06.13)](https://github.com/newlife-js/Wiki/wiki/AI-%EA%B0%9C%EB%A1%A0)
