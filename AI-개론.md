@@ -1,4 +1,7 @@
-## AI란?
+# AI 기초
+by 서울대학교 장병탁 교수님
+
+### AI란?
 - Thinking Humanly: Cognitive modeling approach, build human-level general intelligence
 - Thinking Rationally: Laws of though approach, thinks right, normative than descriptive(deriving correct conclusions)
 - Acting Humanly: Turing test approach, behave intelligently like humans  
@@ -61,5 +64,6 @@ ex: 바둑, 로봇 움직임 등
 ※ POMDP: Partially Observable MDP
 
 ***
-## Machine Learning
-builds the models(or representations) automatically from data  
+# Advanced ML
+by 최진영 교수님
+
