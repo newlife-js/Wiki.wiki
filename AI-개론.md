@@ -98,3 +98,27 @@ Variance: 관측 sample에 따라서 추정치 estimation의 변화가 크다 ->
 - Radial basis linear model: 특정 포인트(center)들과의 거리를 사용한 변수의 선형 결합
 - Piecewise linear model: 구간 별 linear regression의 결합
 - Neural network model
+
+### Evaluation Metrics
+#### Precision & Recall
+Precision(=sensitivity): TP/(TP+FP), Recall: TP/(TP+FN)
+Specificity: TN/(TN+FP)
+
+#### ROC(Receiver Operating Characteristic) curve / AUC(Area Under curve)
+x축: 100 - specificity
+y축: sensitivity 
+
+#### Acurracy
+(TP + TN)/all
+
+#### F1 score
+2 * Precision*Recall / (Precision + Recall)
+
+***
+## Gaussian Process Regression
+regression 함수 f에 gaussian 분포의 perturbation을 가해 존재할 수 있는 여러 곡선을 구하는 것  
+![image](https://user-images.githubusercontent.com/86472107/173011137-208e3f21-977b-4a06-982a-b1f18a617214.png)
+&lambda;를 조절하면서 uncertainty의 정도를 조절한다.  
+&lambda;가 작으면 관측값이 주변에 영향을 미치지 못해서 uncertainty가 커지고, 크면 너무 많이 미쳐서 underfit이 되어버림  
+
+
