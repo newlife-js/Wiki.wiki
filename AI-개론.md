@@ -73,7 +73,7 @@ by 서울대학교 최진영 교수님
 > y_i = f_hat(x_i) + &epsilon;_i  
 e_i -> iid, zero mean, variance &sigma;^2  
 
-MLE(Maximum Likelihood Estimation): 정규분포 내에서 잔차(&epsilon;_i)가 나타날 확률 의 곱(i=`..n)이 가장 크도록 하는 &theta;를 구하는 것  
+MLE(Maximum Likelihood Estimation): 정규분포 내에서 잔차(&epsilon;_i)가 나타날 확률의 곱(i=`..n)이 가장 크도록 하는 &theta;를 구하는 것  
  = LSE 문제와 같음(&epsilon;_i이 0에 가까울수록 확률곱은 커지고, Least square가 작아지므로)  
 ![image](https://user-images.githubusercontent.com/86472107/172974966-77d95e60-1da9-4fd8-848c-03a3c2471c88.png)
 
@@ -126,7 +126,7 @@ regression 함수 f에 gaussian 분포의 perturbation을 가해 존재할 수 �
 ## Bayesian Framework
 AI: 학습(Learning/Training)과 추론(inference)으로 이루어짐  
 추론: P(A|B)[Posteriori Probability]  
-학습: P(B|A)[Likelihood Probability] + P(A)[Priori Probability]  
+학습: P(B|A)[Likelihood Probability] * P(A)[Priori Probability]  
 ![image](https://user-images.githubusercontent.com/86472107/173261022-5576a6ac-b570-4b70-9611-50396d68b02e.png)
 
 ### Information (Theory)
@@ -145,3 +145,17 @@ q_k를 p_k에 가깝도록 학습시키는 것이 목표
 X와 Y가 independent하다면 I(X;Y) = 0  
 > Conidtional Entropy(Y가 관측되었을 때의 X의 entropy): H(X|Y) = H(X, Y)-H(Y)  
 Joint Entropy: H(X, Y)
+
+***
+### Bayesian Learning
+Bayesian Therom을 이용해 데이터 set D로부터 &theta;의 분포를 추정하는 것, p(&theta;|D)  
+
+#### Nonparametric Density Estimation
+in practice, unimodal하지 않은 density function으로서 존재하는 경우가 많음(multimodal density)  
+nonparametric density estimation을 위한 다양한 방법이 있음  
+- Histogram
+- KNN
+- EM(Expectation-Maximization)
+- MH
+- Gibbs Sampling
+[참고](https://ocw.snu.ac.kr/sites/default/files/NOTE/week09%28Nonparametric%20estimation%2C%20KNN%2C%20GMM%2C%20EM%29.pdf)
