@@ -123,24 +123,24 @@ regression 함수 f에 gaussian 분포의 perturbation을 가해 존재할 수 �
 &lambda;가 작으면 관측값이 주변에 영향을 미치지 못해서 uncertainty가 커지고, 크면 너무 많이 미쳐서 underfit이 되어버림  
 [참고](https://aistory4u.tistory.com/entry/%EA%B0%80%EC%9A%B0%EC%8B%9C%EC%95%88-%ED%94%84%EB%A1%9C%EC%84%B8%EC%8A%A4-%ED%9A%8C%EA%B7%80)
 ***
-## Bayesian
+## Bayesian Framework
 AI: 학습(Learning/Training)과 추론(inference)으로 이루어짐  
 추론: P(A|B)[Posteriori Probability]  
 학습: P(B|A)[Likelihood Probability] + P(A)[Priori Probability]  
 ![image](https://user-images.githubusercontent.com/86472107/173261022-5576a6ac-b570-4b70-9611-50396d68b02e.png)
 
-### Information
+### Information (Theory)
 - 정보량(=surprise =uncertainty): 얼마나 알고 있는 지가 아니라 해당 사건으로 인한 정보의 가치를 나타냄, 일어날 확률이 적은 사건일수록 가진 정보량이 큼.  
 - Entropy: average amount of information, E[I(X)] = -E[log(p_k)] = -&sum;p_k*log(p_k)  
 확실한 사건에 대해서는 entropy가 0에 가까우므로 학습할 필요가 적음.   
 
-■ KL Divergence  
+#### KL Divergence  
 ![image](https://user-images.githubusercontent.com/86472107/173264702-577af3d2-82ef-4e9c-9ed0-86b32ffd2855.png)
 > q_k(x;W): k가지 class에 대한 output probability  
 p_k(x): 정답 probability  
 q_k를 p_k에 가깝도록 학습시키는 것이 목표  
 
-■ Mutual Information: Output Y의 관측에 의해 알 수 있는  X의 uncertainty  
+#### Mutual Information: Output Y의 관측에 의해 알 수 있는  X의 uncertainty  
 ![image](https://user-images.githubusercontent.com/86472107/173266110-ff10745a-9e26-4362-9ce5-39843524efb8.png)  
 X와 Y가 independent하다면 I(X;Y) = 0  
 > Conidtional Entropy(Y가 관측되었을 때의 X의 entropy): H(X|Y) = H(X, Y)-H(Y)  
