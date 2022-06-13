@@ -153,9 +153,15 @@ Bayesian Therom을 이용해 데이터 set D로부터 &theta;의 분포를 추�
 #### Nonparametric Density Estimation
 in practice, unimodal하지 않은 density function으로서 존재하는 경우가 많음(multimodal density)  
 nonparametric density estimation을 위한 다양한 방법이 있음  
-- Histogram
-- KNN
-- EM(Expectation-Maximization)
+- Histogram: x축을 잘게 나누어서 해당 bin에 존재하는 데이터의 갯수로 분포를 표현(p = k/nV)  
+ V를 고정한 상태에서 k의 변화가 density를 추정함.  
+- KNN: 특정 데이터 x에서 근접한 k개의 데이터를 포함할 때까지 V를 키워가는 방법
+ k를 고정한 상태에서 V의 변화가 density를 추정함(V가 크다는 것은 density가 낮음을 말함).  
+- Parzen Windows: uniform distribution(1/h for x-h/2 ~ x+h/2)이 커널인 KDE  
+ histogram과 마찬가지로 V(h^d)를 고정한 상태에서 k의 변화(커널함수의 합)으로 density 추정  
+- GMM(Gaussian Mixture Model): x가 여러 개의 Gaussian 분포 중 어느 분포에 속할 확률이 높은지로 density 추정  
+![image](https://user-images.githubusercontent.com/86472107/173356712-17fb2395-2a90-4ea4-b5b3-216e694c7ba4.png)  
+EM(Expectation-Maximization)을 이용해서 최적 파라미터들을 찾는다.  
 - MH
-- Gibbs Sampling
+- Gibbs Sampling  
 [참고](https://ocw.snu.ac.kr/sites/default/files/NOTE/week09%28Nonparametric%20estimation%2C%20KNN%2C%20GMM%2C%20EM%29.pdf)
