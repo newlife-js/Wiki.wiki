@@ -15,7 +15,7 @@ updates state to s_t+1
 Deterministic: &pi;(s_t) = a_t  
 Stochastic(randomized): &pi;(a_t|s_t) = Prob(a_t=a|s_t=s)  
 
-※ Decision rule: prescribes a procedure for action selection  in each state at a specified stage  ]
+※ Decision rule: prescribes a procedure for action selection  in each state at a specified stage  
 모든 stage에서의 decision rule을 모아놓은 것을 policy(strategy)라고 함  
 &pi;_t: S->A  
 Markov(현재만 고려) vs history dependent(이전 상태들도 고려)  
@@ -66,3 +66,5 @@ Discounting: 0<= &gamma; < 1
 
 ##### Value function
 The value function v^&pi;(s) of a policy &pi; is the expected reward starting from state s under executing &pi;  
+
+##### Policy Evaluation
