@@ -88,7 +88,7 @@ deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사�
 ![image](https://user-images.githubusercontent.com/86472107/173485350-52b043aa-b4f9-4b10-974d-44d11f7b001a.png)
 
 #### Value Iteration
-아래 과정을 반복해서 v*=Tv*가 되도록 하면 v*가 optimal value function이 된다.  
+아래 과정을 반복해서 v*=Tv* 가 되도록 하면 v* 가 optimal value function이 된다.  
 ![image](https://user-images.githubusercontent.com/86472107/173494481-e2df44e3-e43d-4497-8235-a53ae6558c8c.png)
 
 optimal policy: find &pi; for max v^&pi;(s)
