@@ -60,15 +60,15 @@ p: state transition probability / p(s'|s, a) = Prob(s_t+1=s'|s_t=s, a_t=a)
 r: reward function / r(s_t, a_t) = r_t  
 &gamma;: discount factor &in; (0,1]  
 
-##### Assumtions
+#### Assumtions
 Rewards[r(s,a)] and transition probabilities[p(s'|s,a)] are stationary  
 Finite state and action sets -> r(s,a) is bounded(|r(s,a) < M)  
 Discounting: 0<= &gamma; < 1  
 
-##### Value function
+#### Value function
 The value function v^&pi;(s) of a policy &pi; is the expected reward starting from state s under executing &pi;  
 
-##### Policy Evaluation
+#### Policy Evaluation
 Decompose the value function  
 1) immediate reward  
 2) discounted value of next state  
@@ -80,22 +80,25 @@ deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사�
 ![image](https://user-images.githubusercontent.com/86472107/173483624-9516ffcf-6d43-4772-8cd3-383128bb1732.png)  
 (단점: matrix inversion is inefficient for large-scale problems)
 
-##### Contraction
+#### Contraction
 ![image](https://user-images.githubusercontent.com/86472107/173484833-43c06f04-2449-4f59-8720-48229974c52e.png)
 ![image](https://user-images.githubusercontent.com/86472107/173484860-f8fddd23-a874-4917-a0aa-5ced98305a4d.png)
 
-##### Banach Fixed Point Theorem
+#### Banach Fixed Point Theorem
 ![image](https://user-images.githubusercontent.com/86472107/173485350-52b043aa-b4f9-4b10-974d-44d11f7b001a.png)
 
-##### Value Iteration
+#### Value Iteration
 아래 과정을 반복해서 v*=Tv*가 되도록 하면 v*가 optimal value function이 된다.  
 ![image](https://user-images.githubusercontent.com/86472107/173494481-e2df44e3-e43d-4497-8235-a53ae6558c8c.png)
 
 optimal policy: find &pi; for max v^&pi;(s)
 
-##### Bellman Operator T
+#### Bellman Operator T
 ![image](https://user-images.githubusercontent.com/86472107/173494603-be1480f7-0b68-40fd-baed-c87173d7d352.png)
 ![image](https://user-images.githubusercontent.com/86472107/173494650-b8192192-8a4b-44dd-95df-0ebcfc6f5f44.png)
 
-##### Policy Iteration([참고](https://daeson.tistory.com/325))
+#### Policy Iteration([참고](https://daeson.tistory.com/325))
 ![image](https://user-images.githubusercontent.com/86472107/173495908-ada68fa8-8264-4e5f-9b95-bcd6a44c5509.png)
+
+※ Value Iteration과 Policy Iteration 둘 중 하나로 optimal value function 및 policy를 구할 수 있음  
+VI is simpler; but PI is often faster  
