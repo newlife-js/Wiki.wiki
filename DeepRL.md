@@ -21,6 +21,7 @@ Stochastic(randomized): &pi;(a_t|s_t) = Prob(a_t=a|s_t=s)
 Markov(현재만 고려) vs history dependent(이전 상태들도 고려)  
 deterministic vs stochastic(randomized)
 
+#### RL Problem
 ##### 장점
 - flexibility: no knowledge about model
 - adaptivity: no reliance on fixed model
@@ -68,3 +69,21 @@ Discounting: 0<= &gamma; < 1
 The value function v^&pi;(s) of a policy &pi; is the expected reward starting from state s under executing &pi;  
 
 ##### Policy Evaluation
+Decompose the value function  
+1) immediate reward  
+2) discounted value of next state  
+![image](https://user-images.githubusercontent.com/86472107/173482703-327bb578-7e4f-485a-a0e9-e137252031e0.png)
+deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사라짐  
+※ Vector form(state 1~n까지의 value function을 v^&pi; vector로 구성)  
+![image](https://user-images.githubusercontent.com/86472107/173483562-1197fe5d-02d6-4052-94df-fc88d9c786ee.png)
+![image](https://user-images.githubusercontent.com/86472107/173483624-9516ffcf-6d43-4772-8cd3-383128bb1732.png)
+(단점: matrix inversion is inefficient for large-scale problems)
+
+##### Contraction
+![image](https://user-images.githubusercontent.com/86472107/173484833-43c06f04-2449-4f59-8720-48229974c52e.png)
+![image](https://user-images.githubusercontent.com/86472107/173484860-f8fddd23-a874-4917-a0aa-5ced98305a4d.png)
+
+##### Banach Fixed Point Theorem
+![image](https://user-images.githubusercontent.com/86472107/173485350-52b043aa-b4f9-4b10-974d-44d11f7b001a.png)
+
+optimal policy: find &pi; for max v^&pi;(s)
