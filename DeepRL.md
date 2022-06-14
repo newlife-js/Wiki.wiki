@@ -77,6 +77,9 @@ Decompose the value function
 ![image](https://user-images.githubusercontent.com/86472107/173482703-327bb578-7e4f-485a-a0e9-e137252031e0.png)  
 deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사라짐  
 
+![image](https://user-images.githubusercontent.com/86472107/173565675-60ad8997-abe7-458d-996b-8408ac89da8e.png)
+여기서 =은 대입을 뜻하며, k가 무한대까지 가면 v(s)는 수렴하게 되며, 이 때의 v(s)가 true value function이 된다.  
+
 ※ Vector form(state 1~n까지의 value function을 v^&pi; vector로 구성)  
 ![image](https://user-images.githubusercontent.com/86472107/173483562-1197fe5d-02d6-4052-94df-fc88d9c786ee.png)  
 ![image](https://user-images.githubusercontent.com/86472107/173483624-9516ffcf-6d43-4772-8cd3-383128bb1732.png)  
