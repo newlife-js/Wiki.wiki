@@ -77,9 +77,9 @@ Decompose the value function
 ![image](https://user-images.githubusercontent.com/86472107/173482703-327bb578-7e4f-485a-a0e9-e137252031e0.png)  
 deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사라짐  
 
-![image](https://user-images.githubusercontent.com/86472107/173565675-60ad8997-abe7-458d-996b-8408ac89da8e.png)
+![image](https://user-images.githubusercontent.com/86472107/173565675-60ad8997-abe7-458d-996b-8408ac89da8e.png)  
 여기서 =은 대입을 뜻하며, k가 무한대까지 가면 v(s)는 수렴하게 되며, 이 때의 v(s)가 true value function이 된다.  
-![image](https://user-images.githubusercontent.com/86472107/173566154-75e4b097-6a1e-4416-821e-707fb1829593.png)
+![image](https://user-images.githubusercontent.com/86472107/173566154-75e4b097-6a1e-4416-821e-707fb1829593.png)  
 
 #### Policy Iteration([참고](https://daeson.tistory.com/325))
 policy evaluation과 improvement를 번갈아가며 수행하며 optimal policy를 찾아간다.  
@@ -100,13 +100,17 @@ policy evaluation과 improvement를 번갈아가며 수행하며 optimal policy�
 
 #### Value Iteration
 evaluation은 한 번만 하고 improvement만 여러 번 수행  
+greedy improvement: v가 max가 되는 a를 선택하는 것  
 아래 과정을 반복해서 v*=Tv* 가 되도록 하면 v* 가 optimal value function이 된다.  
 ![image](https://user-images.githubusercontent.com/86472107/173494481-e2df44e3-e43d-4497-8235-a53ae6558c8c.png)
+
+※ 위와 같이 Dynamic programming을 이용해서 update를 하면, full-width backup이기 때문에 연산량이 많이 필요하다...  
+-> sampling backup: 한 action을 취해보고(try) 그 정보를 토대로 value function 업데이트
+=> 계산도 효율적이고, model-free하다(iteration마다 reward function과 state transition matrix를 알 필요가 없기 때문에)
 
 #### Bellman Operator T
 ![image](https://user-images.githubusercontent.com/86472107/173494603-be1480f7-0b68-40fd-baed-c87173d7d352.png)
 ![image](https://user-images.githubusercontent.com/86472107/173494650-b8192192-8a4b-44dd-95df-0ebcfc6f5f44.png)
-
 
 ※ Value Iteration과 Policy Iteration 둘 중 하나로 optimal value function 및 policy를 구할 수 있음  
 VI is simpler; but PI is often faster  
@@ -124,15 +128,18 @@ model을 안다면, dynamic programming을 통해서, Bellman equation의 해를
 ![image](https://user-images.githubusercontent.com/86472107/173499322-86881fac-f6c3-4530-8963-5752320a3b8c.png)
 argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음  
 
-##### 장점: very simple, off-policy(use any policy to generate samples
+##### 장점: very simple, off-policy(can use any policy to generate samples)
 ##### 단점: large-scale problems에는 적용하기 어려움, correlation between samples, overestimation, exploration issue
 
-※ large-scale problems을 풀기 위해, Q-function을 parameterize해서 **approximate Q-Learning**을 수행함  
+### Value Function approximation
+large-scale problems을 풀기 위해, Q-function을 parameterize해서 **approximate Q-Learning**을 수행함  
+tabular methods(action value function을 table 형태로 만드는 것)는 메모리도 많이 들고 시간도 느림, continuous problem은 구하기 힘듦  
+Q-function을 update하지 않고, parameter w를 update함  
+SGD나 batchGD 등의 방법을 통해서 최적의 w를 찾음  
 
-***
 ## DQN(Deep Q-Networks)
+DeepRL: value function approximation을 DNN을 통해서 수행  
 ![image](https://user-images.githubusercontent.com/86472107/173511366-1deb996d-ddfd-4644-ae29-789abc77144a.png)
-
 
 ### Double Q-Learning DQN
 overestimation을 줄이기 위해 Q-Function 2개를 사용함  
