@@ -72,11 +72,11 @@ The value function v^&pi;(s) of a policy &pi; is the expected reward starting fr
 Decompose the value function  
 1) immediate reward  
 2) discounted value of next state  
-![image](https://user-images.githubusercontent.com/86472107/173482703-327bb578-7e4f-485a-a0e9-e137252031e0.png)
+![image](https://user-images.githubusercontent.com/86472107/173482703-327bb578-7e4f-485a-a0e9-e137252031e0.png)  
 deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사라짐  
 ※ Vector form(state 1~n까지의 value function을 v^&pi; vector로 구성)  
-![image](https://user-images.githubusercontent.com/86472107/173483562-1197fe5d-02d6-4052-94df-fc88d9c786ee.png)
-![image](https://user-images.githubusercontent.com/86472107/173483624-9516ffcf-6d43-4772-8cd3-383128bb1732.png)
+![image](https://user-images.githubusercontent.com/86472107/173483562-1197fe5d-02d6-4052-94df-fc88d9c786ee.png)  
+![image](https://user-images.githubusercontent.com/86472107/173483624-9516ffcf-6d43-4772-8cd3-383128bb1732.png)  
 (단점: matrix inversion is inefficient for large-scale problems)
 
 ##### Contraction
