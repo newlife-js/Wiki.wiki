@@ -50,6 +50,7 @@ deterministic vs stochastic(randomized)
 RL: sequential decision making interacting with environments  
 DL: representation of policies and value functions  
 
+***
 ### Markov Decision Process(MDP)
 <S, A, P, R, &gamma;>  
 find an optimal policy that maximize sthe expected cumulative reward  
@@ -102,3 +103,17 @@ optimal policy: find &pi; for max v^&pi;(s)
 
 ※ Value Iteration과 Policy Iteration 둘 중 하나로 optimal value function 및 policy를 구할 수 있음  
 VI is simpler; but PI is often faster  
+
+### Q-Function(State-Action Value Function)
+![image](https://user-images.githubusercontent.com/86472107/173498163-bdba8263-b880-4f14-9114-8149a2e1dbc0.png)
+action에 따른 v*를 보여주는 것이 Q*  
+![image](https://user-images.githubusercontent.com/86472107/173498403-c89bfbfc-63b0-4ab4-bf37-8d49d4e73e9b.png)
+
+#### Q-Learning
+model-free algorithm to find optimal policy  
+![image](https://user-images.githubusercontent.com/86472107/173499322-86881fac-f6c3-4530-8963-5752320a3b8c.png)
+argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음  
+
+##### 장점: very simple, off-policy(use any policy to generate samples
+##### 단점: large-scale problems에는 적용하기 어려움, correlation between samples, overestimation, exploration issue
+
