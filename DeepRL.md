@@ -117,3 +117,13 @@ argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음
 ##### 장점: very simple, off-policy(use any policy to generate samples
 ##### 단점: large-scale problems에는 적용하기 어려움, correlation between samples, overestimation, exploration issue
 
+※ large-scale problems을 풀기 위해, Q-function을 parameterize해서 **approximate Q-Learning**을 수행함  
+
+***
+## DQN(Deep Q-Networks)
+![image](https://user-images.githubusercontent.com/86472107/173511366-1deb996d-ddfd-4644-ae29-789abc77144a.png)
+
+
+### Double Q-Learning DQN
+overestimation을 줄이기 위해 Q-Function 2개를 사용함  
+Very simple, sample efficient, fairly stable training  
