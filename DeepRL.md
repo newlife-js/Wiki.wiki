@@ -74,6 +74,7 @@ Decompose the value function
 2) discounted value of next state  
 ![image](https://user-images.githubusercontent.com/86472107/173482703-327bb578-7e4f-485a-a0e9-e137252031e0.png)  
 deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사라짐  
+
 ※ Vector form(state 1~n까지의 value function을 v^&pi; vector로 구성)  
 ![image](https://user-images.githubusercontent.com/86472107/173483562-1197fe5d-02d6-4052-94df-fc88d9c786ee.png)  
 ![image](https://user-images.githubusercontent.com/86472107/173483624-9516ffcf-6d43-4772-8cd3-383128bb1732.png)  
@@ -86,4 +87,15 @@ deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사�
 ##### Banach Fixed Point Theorem
 ![image](https://user-images.githubusercontent.com/86472107/173485350-52b043aa-b4f9-4b10-974d-44d11f7b001a.png)
 
+##### Value Iteration
+아래 과정을 반복해서 v*=Tv*가 되도록 하면 v*가 optimal value function이 된다.  
+![image](https://user-images.githubusercontent.com/86472107/173494481-e2df44e3-e43d-4497-8235-a53ae6558c8c.png)
+
 optimal policy: find &pi; for max v^&pi;(s)
+
+##### Bellman Operator T
+![image](https://user-images.githubusercontent.com/86472107/173494603-be1480f7-0b68-40fd-baed-c87173d7d352.png)
+![image](https://user-images.githubusercontent.com/86472107/173494650-b8192192-8a4b-44dd-95df-0ebcfc6f5f44.png)
+
+##### Policy Iteration([참고](https://daeson.tistory.com/325))
+![image](https://user-images.githubusercontent.com/86472107/173495908-ada68fa8-8264-4e5f-9b95-bcd6a44c5509.png)
