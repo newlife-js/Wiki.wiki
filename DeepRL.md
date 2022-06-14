@@ -79,6 +79,12 @@ deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사�
 
 ![image](https://user-images.githubusercontent.com/86472107/173565675-60ad8997-abe7-458d-996b-8408ac89da8e.png)
 여기서 =은 대입을 뜻하며, k가 무한대까지 가면 v(s)는 수렴하게 되며, 이 때의 v(s)가 true value function이 된다.  
+![image](https://user-images.githubusercontent.com/86472107/173566154-75e4b097-6a1e-4416-821e-707fb1829593.png)
+
+#### Policy Iteration([참고](https://daeson.tistory.com/325))
+policy evaluation과 improvement를 번갈아가며 수행하며 optimal policy를 찾아간다.  
+![image](https://user-images.githubusercontent.com/86472107/173495908-ada68fa8-8264-4e5f-9b95-bcd6a44c5509.png)
+![image](https://user-images.githubusercontent.com/86472107/173566607-0a0ceaff-e81a-4e0b-992f-7cbfaef2c4c5.png)
 
 ※ Vector form(state 1~n까지의 value function을 v^&pi; vector로 구성)  
 ![image](https://user-images.githubusercontent.com/86472107/173483562-1197fe5d-02d6-4052-94df-fc88d9c786ee.png)  
@@ -96,14 +102,10 @@ deterministic한 경우에는 a대신 &pi;(s)가 들어가고, summation이 사�
 아래 과정을 반복해서 v*=Tv* 가 되도록 하면 v* 가 optimal value function이 된다.  
 ![image](https://user-images.githubusercontent.com/86472107/173494481-e2df44e3-e43d-4497-8235-a53ae6558c8c.png)
 
-optimal policy: find &pi; for max v^&pi;(s)
-
 #### Bellman Operator T
 ![image](https://user-images.githubusercontent.com/86472107/173494603-be1480f7-0b68-40fd-baed-c87173d7d352.png)
 ![image](https://user-images.githubusercontent.com/86472107/173494650-b8192192-8a4b-44dd-95df-0ebcfc6f5f44.png)
 
-#### Policy Iteration([참고](https://daeson.tistory.com/325))
-![image](https://user-images.githubusercontent.com/86472107/173495908-ada68fa8-8264-4e5f-9b95-bcd6a44c5509.png)
 
 ※ Value Iteration과 Policy Iteration 둘 중 하나로 optimal value function 및 policy를 구할 수 있음  
 VI is simpler; but PI is often faster  
