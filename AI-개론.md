@@ -162,6 +162,19 @@ nonparametric density estimation을 위한 다양한 방법이 있음
 - GMM(Gaussian Mixture Model): x가 여러 개의 Gaussian 분포 중 어느 분포에 속할 확률이 높은지로 density 추정  
 ![image](https://user-images.githubusercontent.com/86472107/173356712-17fb2395-2a90-4ea4-b5b3-216e694c7ba4.png)  
 EM(Expectation-Maximization)을 이용해서 최적 파라미터들을 찾는다.  
-- MH
-- Gibbs Sampling  
+- MH(Metropolis Hastings): 임의의 proposal distibution이 주어졌을 때, p(x)에 대한 MCMC 샘플링을 하는 알고리즘  
+proposal distribution Q(x'|x)을 통해 이전 샘플링(x)을 참고하여 다음 샘플링(x')을 예측  
+acceptance probability ![image](https://user-images.githubusercontent.com/86472107/173468583-56c25199-4a69-40f0-8e30-b6b2078f701f.png)를 이용해서 다음 샘플을 기각할지 받아들일지 결정
+- Gibbs Sampling: 다른 모든 변수는 고정하고 한 변수씩 샘플링해 나가 새로운 Markov Chain을 형성하는 MCMC의 한 방법​  
+새롭게 형성된 Markov Chain을 통해서 sample을 얻는다  
 [참고](https://ocw.snu.ac.kr/sites/default/files/NOTE/week09%28Nonparametric%20estimation%2C%20KNN%2C%20GMM%2C%20EM%29.pdf)
+
+■ MCMC(Markov Chain Monte Carlo)
+[참고](http://www.secmem.org/blog/2019/01/11/mcmc/)    
+샘플링 알고리즘으로, 높은 차원의 문제를 빠른 수렴 속도로 해결 가능  
+stationary distribution이 target distribution p(x)가 되도록 Markov Chain을 설정하는 것  
+바로 이전 샘플만 다음 샘플의 추출에 영향을 주는데도 확률 분포를 거의 정확히 모방함    
+
+※ Markov Chain
+한 상태 x_i에서 x_j로 이동할 조건부 확률분포[T(X_j|x_i)]가 주어져 있음  
+상태 사이를 충분히 많은 횟수 이동하게 되면 각 상태의 방문횟수의 비율이 특정 확률분포(stationary distribution)로 수렴  
