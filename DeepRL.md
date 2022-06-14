@@ -104,10 +104,6 @@ greedy improvement: v가 max가 되는 a를 선택하는 것
 아래 과정을 반복해서 v*=Tv* 가 되도록 하면 v* 가 optimal value function이 된다.  
 ![image](https://user-images.githubusercontent.com/86472107/173494481-e2df44e3-e43d-4497-8235-a53ae6558c8c.png)
 
-※ 위와 같이 Dynamic programming을 이용해서 update를 하면, full-width backup이기 때문에 연산량이 많이 필요하다...  
--> sampling backup: 한 action을 취해보고(try) 그 정보를 토대로 value function 업데이트
-=> 계산도 효율적이고, model-free하다(iteration마다 reward function과 state transition matrix를 알 필요가 없기 때문에)
-
 #### Bellman Operator T
 ![image](https://user-images.githubusercontent.com/86472107/173494603-be1480f7-0b68-40fd-baed-c87173d7d352.png)
 ![image](https://user-images.githubusercontent.com/86472107/173494650-b8192192-8a4b-44dd-95df-0ebcfc6f5f44.png)
@@ -115,6 +111,9 @@ greedy improvement: v가 max가 되는 a를 선택하는 것
 ※ Value Iteration과 Policy Iteration 둘 중 하나로 optimal value function 및 policy를 구할 수 있음  
 VI is simpler; but PI is often faster  
 
+※ 위와 같이 Dynamic programming을 이용해서 update를 하면, full-width backup이기 때문에 연산량이 많이 필요하다...  
+-> sampling backup: 한 action을 취해보고(try) 그 정보를 토대로 value function 업데이트  
+=> 계산도 효율적이고, model-free하다(iteration마다 reward function과 state transition matrix를 알 필요가 없기 때문에)
 ### Q-Function(State-Action Value Function)
 ![image](https://user-images.githubusercontent.com/86472107/173498163-bdba8263-b880-4f14-9114-8149a2e1dbc0.png)
 action에 따른 v*를 보여주는 것이 Q*  
