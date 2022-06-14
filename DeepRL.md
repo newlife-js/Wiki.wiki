@@ -52,6 +52,7 @@ DL: representation of policies and value functions
 
 ***
 ### Markov Decision Process(MDP)
+[참고](https://dnddnjs.gitbooks.io/rl/content/markov_decision_process.html)
 <S, A, P, R, &gamma;>  
 find an optimal policy that maximize sthe expected cumulative reward  
 ![image](https://user-images.githubusercontent.com/86472107/173473048-c35a8e84-03c6-4a20-a518-91e035b095de.png)
@@ -111,6 +112,9 @@ action에 따른 v*를 보여주는 것이 Q*
 
 #### Q-Learning
 model-free algorithm to find optimal policy  
+(여기서 model이란 reward와 transitioin probability에 대해 아는 것을 말한다.  
+model을 안다면, dynamic programming을 통해서, Bellman equation의 해를 구하면 된다.)  
+
 ![image](https://user-images.githubusercontent.com/86472107/173499322-86881fac-f6c3-4530-8963-5752320a3b8c.png)
 argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음  
 
