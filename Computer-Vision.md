@@ -26,3 +26,19 @@ by 카이스트 윤국진 교수님
 #### Human
 - Face Detection
 - 2D/3D Pose Estimation
+
+### Conventional vs DL based VI
+#### Conventional
+- Model each process(using math)
+- No need to collect training images
+- Domain이 많이 필요함(collect data, pre-processing, feature design, model design)
+#### DL based
+- Do not explicitly model
+- Need to prepare training images
+- Need to be generalized for unseen data
+- Domain이 별로 필요 없음(collect data)
+- 하지만 Domain 없이 network design을 하게 되면 많은 trial-and-error가 필요하고, 결과 분석이 어려움
+#### Performance
+- Regression tasks(visual odometry, camera calibration): Conventional > DL based
+- Classification tasks(detectionn, stereo matching, sementic segmentation): Conventional < DL based
+
