@@ -64,7 +64,7 @@ r: reward function / r(s_t, a_t) = r_t
 
 #### Assumtions
 Rewards[r(s,a)] and transition probabilities[p(s'|s,a)] are stationary  
-Finite state and action sets -> r(s,a) is bounded(|r(s,a) < M)  
+Finite state and action sets -> r(s,a) is bounded(|r(s,a)| < M)  
 Discounting: 0<= &gamma; < 1  
 
 #### Value function
