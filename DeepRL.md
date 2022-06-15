@@ -54,7 +54,7 @@ DL: representation of policies and value functions
 ### Markov Decision Process(MDP)
 [참고](https://dnddnjs.gitbooks.io/rl/content/markov_decision_process.html)
 <S, A, P, R, &gamma;>  
-find an optimal policy that maximize sthe expected cumulative reward  
+find an optimal policy that maximizes the expected cumulative reward  
 ![image](https://user-images.githubusercontent.com/86472107/173473048-c35a8e84-03c6-4a20-a518-91e035b095de.png)
 > S: set of states  
 A: set of actions  
