@@ -5,4 +5,4 @@
   * [Visualization(05.23 ~ 06.03)](https://github.com/newlife-js/Wiki/wiki/Visualization)
   * [AI 개론(06.07 ~ 06.13)](https://github.com/newlife-js/Wiki/wiki/AI-%EA%B0%9C%EB%A1%A0)
   * [DeepRL(06.14,17,20)](https://github.com/newlife-js/Wiki/wiki/DeepRL)
-  * [Computer Vision(06.15 ~ 06.16)](https://github.com/newlife-js/Wiki/wiki/Vision)
+  * [Computer Vision(06.15 ~ 06.16)](https://github.com/newlife-js/Wiki/wiki/Computer-Vision)
