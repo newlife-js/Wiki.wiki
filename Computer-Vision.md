@@ -42,3 +42,8 @@ by 카이스트 윤국진 교수님
 - Regression tasks(visual odometry, camera calibration): Conventional > DL based
 - Classification tasks(detectionn, stereo matching, sementic segmentation): Conventional < DL based
 
+## CNN(Convolutional Neural Network)
+pixel 전부를 fully connected로 연결하면 parameter가 너무 많음  
+- local connectivity: pixels only related to nearby pixels(determines kernel size)
+- translation invariance: pixels share the same weights(patch별로 weight를 다르게 쓸 필요가 없음)
+filter의 개수만큼 feature map(channel)이 나온다.
