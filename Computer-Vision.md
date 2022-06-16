@@ -69,17 +69,17 @@ aperture를 작게 하면 DoF가 늘어남
 
 ### Camera Calibration
 #### Camera coordinate
-![image](https://user-images.githubusercontent.com/86472107/173976640-08334f85-ba7e-41b1-ad72-ffae914fe746.png)
+![image](https://user-images.githubusercontent.com/86472107/173976640-08334f85-ba7e-41b1-ad72-ffae914fe746.png)  
 -> Image coordinate(좌표가 음수가 되지 않도록 원점을 corner로 옮겨줌)  
-![image](https://user-images.githubusercontent.com/86472107/173976771-80201961-8391-4250-a234-451c238c5faf.png)
+![image](https://user-images.githubusercontent.com/86472107/173976771-80201961-8391-4250-a234-451c238c5faf.png)  
 -> Pixel coordinate(어느 pixel로 매핑되는지)  
-![image](https://user-images.githubusercontent.com/86472107/173977363-92cec740-a352-48c8-8c73-abef67754696.png)
+![image](https://user-images.githubusercontent.com/86472107/173977363-92cec740-a352-48c8-8c73-abef67754696.png)  
 이 K matrix를 통해 3차원 정보가 pixel에 어떻게 매핑되는지를 알 수 있고, 이를 통해 calibration을 함  
 focal length(f), principle point(p_x, p_y), pixel size(m_x, m_y)가 내부 변수(intrinsic parameters)
 
 ※ world coordinate에서 camera coordinate로 변환하기 위해서는 center를 옮겨주고 rotation만 해주면 된다.  
 ![image](https://user-images.githubusercontent.com/86472107/173977855-d060a644-1cd7-4bcd-b878-80c7c230f5a6.png)  
-![image](https://user-images.githubusercontent.com/86472107/173978214-6baec335-93f4-4722-a9f6-8fdf17eb2182.png)
+![image](https://user-images.githubusercontent.com/86472107/173978214-6baec335-93f4-4722-a9f6-8fdf17eb2182.png)  
 Rotation(R), Translation(t)가 camera의 외부 변수(extrinsic parameters)  
 -> 좌표를 알고 있는 6개의 point를 찍어서 pixel과 매핑을 하면, P matrix를 구할 수 있고  
 SVD 및 선형대수를 이용해서 내부/외부 변수를 구할 수 있음  
