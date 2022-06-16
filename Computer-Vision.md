@@ -62,6 +62,7 @@ pinhole size가 크면 여러 방향에서의 빛의 average되어 blur되고, �
 -> Lens를 사용  
 ![image](https://user-images.githubusercontent.com/86472107/173974058-52efb787-d741-499d-a6ab-afbbf4b05a98.png)
 위 식이 성립하도록 거리를 조정하면 pinhole model이 적용되어 focus가 잘 맞음  
+
 ■ Depth of Field: 초점이 잘 맞는 범위  
 aperture를 작게 하면 DoF가 늘어남  
 
@@ -84,6 +85,6 @@ Rotation(R), Translation(t)가 camera의 외부 변수(extrinsic parameters)
 -> 좌표를 알고 있는 6개의 point를 찍어서 pixel과 매핑을 하면, P matrix를 구할 수 있고  
 SVD 및 선형대수를 이용해서 내부/외부 변수를 구할 수 있음  
 
-
-
-
+***
+### Projective Geometry
+3x3 matrix로 plane projective transformation을 수행하여 다른 image coordinate에서의 plane을 변환할 수 있음(homography)
