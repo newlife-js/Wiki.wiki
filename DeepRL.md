@@ -122,7 +122,8 @@ action에 따른 v*를 보여주는 것이 Q*
 #### Q-Learning
 model-free algorithm to find optimal policy  
 (여기서 model이란 reward와 transitioin probability에 대해 아는 것을 말한다.  
-model을 안다면, dynamic programming을 통해서, Bellman equation의 해를 구하면 된다.)  
+model을 안다면, dynamic programming을 통해서 Bellman equation의 해를 구하면 된다.)  
+P, R을 모르더라도 데이터(=sample(s,a,s',r))을 가지고 estimate를 할 수 있음  
 
 ![image](https://user-images.githubusercontent.com/86472107/173499322-86881fac-f6c3-4530-8963-5752320a3b8c.png)
 argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음  
