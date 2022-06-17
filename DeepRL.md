@@ -146,6 +146,20 @@ action에 대해 max를 취해야 하기 때문에, action의 수가 많으면 �
 overestimation을 줄이기 위해 Q-Function 2개를 사용함  
 Very simple, sample efficient, fairly stable training  
 
+### Parameterizing Policy
+![image](https://user-images.githubusercontent.com/86472107/174226041-300e2927-2ab5-450c-80b4-5c680c7fd706.png)  
+![image](https://user-images.githubusercontent.com/86472107/174226932-9a98cf98-913f-4e44-95ac-63f907073332.png)  
+p_&theta; 분포를 따르는 &tau;에 대해 위 식의 기댓값을 구하는 것  
+최종 식은 transition probability에 의존하지 않게 된다.  
+expectation을 sample mean으로 대체해서 계산하면 gradient를 구할 수 있다.(REINFORCE algorithm)
+&tau;에 대한 sampling은 현재 policy를 바탕으로 해야 함  
+##### 장점: simple, unbiased gradient, locall optimal solution
+##### 단점: high variance of the gradient, on policy(huge # of samples required)
+
+※ variance를 줄이기 위해 reward에 baseline을 설정(value function으로)해준다.
+![image](https://user-images.githubusercontent.com/86472107/174229135-09123687-0bc3-4347-8db4-e6f20d0dc590.png)  
+
+
 ***
 ## 실습
 ### gym(OpenAPI Gym)
