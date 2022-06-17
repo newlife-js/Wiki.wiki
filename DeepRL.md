@@ -124,6 +124,7 @@ model-free algorithm to find optimal policy
 (여기서 model이란 reward와 transitioin probability에 대해 아는 것을 말한다.  
 model을 안다면, dynamic programming을 통해서 Bellman equation의 해를 구하면 된다.)  
 P, R을 모르더라도 데이터(=sample(s,a,s',r))을 가지고 estimate를 할 수 있음  
+new estimate만으로 다음 Q를 결정하지 않고, &alpha; learning rate를 두어 천천히 학습하도록 함  
 
 ![image](https://user-images.githubusercontent.com/86472107/173499322-86881fac-f6c3-4530-8963-5752320a3b8c.png)
 argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음  
@@ -139,6 +140,8 @@ SGD나 batchGD 등의 방법을 통해서 최적의 w를 찾음
 
 ## DQN(Deep Q-Networks)
 DeepRL: value function approximation을 DNN을 통해서 수행  
++ Experience Replay(Replay buffer): 해당 시점 근처의 데이터만 sampling하면 잘못된 fitting이 될 수 있어(연속된 상태 간 correlation으로 인해) 이전 sampling들을 저장해서 fitting하는 데 사용  
++ Fixed Q target: consistent and stable training을 위해 특정 학습 횟수동안 target(Q(s',a))을 고정한다
 ![image](https://user-images.githubusercontent.com/86472107/173511366-1deb996d-ddfd-4644-ae29-789abc77144a.png)  
 action에 대해 max를 취해야 하기 때문에, action의 수가 많으면 적용하기 어려움  
 
