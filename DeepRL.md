@@ -143,3 +143,40 @@ DeepRL: value function approximation을 DNN을 통해서 수행
 ### Double Q-Learning DQN
 overestimation을 줄이기 위해 Q-Function 2개를 사용함  
 Very simple, sample efficient, fairly stable training  
+
+***
+## 실습
+### gym(OpenAPI Gym)
+RL benchmark problem 제공 패키지  
+Env 및 simulator를 사용하기 쉽도록 구성해 놓음  
+Agent만 짜고, gym의 env와 simulator를 이용해 학습하면 됨  
+
+예시)  
+```python
+import gym
+
+env_id = 'Acrobot-v1'
+# Build environment with env ID!
+env = gym.make(env_id)
+if colab:
+    env = wrap_env(env)
+
+# Initialize environment
+observation = env.reset()
+
+for t in range(1000):
+    env.render()
+    # Randomly sample action from environment
+    action = env.action_space.sample() 
+    # Simulate 1 step
+    observation, reward, done, info = env.step(action) # observation = state
+    # done is used to check terminal condition    
+    if done: 
+      break
+# Close environment
+env.close()
+
+# Render environment
+if colab:
+    show_video()
+```
