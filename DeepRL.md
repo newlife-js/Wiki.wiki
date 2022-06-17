@@ -139,7 +139,8 @@ SGD나 batchGD 등의 방법을 통해서 최적의 w를 찾음
 
 ## DQN(Deep Q-Networks)
 DeepRL: value function approximation을 DNN을 통해서 수행  
-![image](https://user-images.githubusercontent.com/86472107/173511366-1deb996d-ddfd-4644-ae29-789abc77144a.png)
+![image](https://user-images.githubusercontent.com/86472107/173511366-1deb996d-ddfd-4644-ae29-789abc77144a.png)  
+action에 대해 max를 취해야 하기 때문에, action의 수가 많으면 적용하기 어려움  
 
 ### Double Q-Learning DQN
 overestimation을 줄이기 위해 Q-Function 2개를 사용함  
