@@ -134,7 +134,7 @@ argmax_a{Q*(s,a)}로 optimal policy &pi;(s)를 구할 수 있음
 ### Value Function approximation
 large-scale problems을 풀기 위해, Q-function을 parameterize해서 **approximate Q-Learning**을 수행함  
 tabular methods(action value function을 table 형태로 만드는 것)는 메모리도 많이 들고 시간도 느림, continuous problem은 구하기 힘듦  
-Q-function을 update하지 않고, parameter w를 update함  
+기존의 Q-function가 아닌 parameter w를 update함  
 SGD나 batchGD 등의 방법을 통해서 최적의 w를 찾음  
 
 ## DQN(Deep Q-Networks)
