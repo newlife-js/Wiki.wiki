@@ -159,6 +159,19 @@ expectation을 sample mean으로 대체해서 계산하면 gradient를 구할 �
 ※ variance를 줄이기 위해 reward에 baseline을 설정(value function으로)해준다.
 ![image](https://user-images.githubusercontent.com/86472107/174229135-09123687-0bc3-4347-8db4-e6f20d0dc590.png)  
 
+#### Actor-Critic algorithm
+위의 value function을 fit하기 위한 방법
+![image](https://user-images.githubusercontent.com/86472107/174233006-22a98763-bb5a-4234-b11a-d25496a989dc.png)
+
+※ policy gradient 식을 유도하기 위해서는 stochastic policy를 사용해야만 했지만, 
+deterministic policy gradient(DPG) 알고리즘이 개발됨  
+![image](https://user-images.githubusercontent.com/86472107/174235123-cf36cbb3-d64c-44b9-8d6f-b3ace129fa11.png)
+
+### Deep Deterministic Policy Gradient(DDPG)
+critic에 DQN을 사용
+![image](https://user-images.githubusercontent.com/86472107/174237503-c8cd5527-e6b9-4c2d-ab88-eeb03438f4d8.png)
+
+
 
 ***
 ## 실습
