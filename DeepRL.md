@@ -179,6 +179,19 @@ deterministic policy gradient(DPG) 알고리즘이 개발됨
 critic에 DQN을 사용
 ![image](https://user-images.githubusercontent.com/86472107/174237503-c8cd5527-e6b9-4c2d-ab88-eeb03438f4d8.png)
 
+### Issues in Policy Gradient
+![image](https://user-images.githubusercontent.com/86472107/174507386-1cb71c18-2cd1-4211-bc4e-64276d36dde8.png)
+#### TRPO(Trust Region Policy Optimization)
+1) Use surrogate objective to guarantee monotonic improvement(good direction)  
+(@ Minorize-Maximazation algorithm)  
+![image](https://user-images.githubusercontent.com/86472107/174507473-a56b3317-267b-48eb-9522-c859fc933b3a.png)
+2) Trust region method(good stepsize)  
+믿을 수 있는 한 가장 크게 stepsize를 설정
+![image](https://user-images.githubusercontent.com/86472107/174507696-59919661-8e2f-4ed9-b436-24f46832796a.png)  
+3) Importance sampling
+![image](https://user-images.githubusercontent.com/86472107/174507964-25297aa2-a8fb-49b8-940d-aa214bf997a0.png)
+-> 과거의 policy를 이용해서 sample을 generate 할 수 있음(off-policy)  
+![image](https://user-images.githubusercontent.com/86472107/174508192-4ebf2f36-620d-4fa4-a296-d78ea9f89153.png)
 
 
 ***
