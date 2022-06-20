@@ -214,10 +214,10 @@ simple, good empirical performance / more theoretic analyses needed
 #### Maximum entropy MDP problem
 ![image](https://user-images.githubusercontent.com/86472107/174528258-731f9194-15fc-423c-8582-129032cf4334.png)  
 ![image](https://user-images.githubusercontent.com/86472107/174528456-d6396753-eac9-41dd-8dc4-e3bfbc7770aa.png)  
-![image](https://user-images.githubusercontent.com/86472107/174532512-66cede47-102c-4588-823c-d1ce391fd46b.png)  
+![image](https://user-images.githubusercontent.com/86472107/174532590-52fbcf46-e481-461e-998b-04c5ca2f1a59.png)  
 ##### 장점: computation 적음(no maximization involved), exploration 잘됨, standard MDP와의 structural similarity
 
-
+### Soft Actor-Critic.....
 
 
 ***
