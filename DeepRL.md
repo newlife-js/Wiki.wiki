@@ -193,6 +193,32 @@ critic에 DQN을 사용
 -> 과거의 policy를 이용해서 sample을 generate 할 수 있음(off-policy)  
 ![image](https://user-images.githubusercontent.com/86472107/174508192-4ebf2f36-620d-4fa4-a296-d78ea9f89153.png)
 
+***
+### Maximum Entropy Stochastic Control and RL
+#### Exploration vs Exploitation
+Exploration: Gather more information  
+Exploitation: Make the best decision given current information
+둘은 서로 trade-off가 있으며 균형있게 사용하는 것이 중요  
+#### 어떻게 Exploration과 Exploitation 중에 선택을 할 것인가?
+1) &epsilon;-greedy: 1-&epsilon;의 확률로 greedy action(argmax Q)을 선택, &epsilon;의 확률로 random action 선택  
+simple and light computation / fine tuning &epsilon;, not quite systematic, inefficient  
+2) Optimism in the face of uncertainty(OFU): construct confidence set for MDP parameters, choose MDP parameters that give the highest rewardsand construct an optimal policy  
+regret optimal, systematic / complicated, computation intensive  
+3) Thompson (posterior) sampling: sample MDP parameters from posterior distribution, construct optimal policy and update the posterior distribution  
+regret optimal, systematic / somewhat complicated   
+4) Noisy networks: inject noise to the weight sof NN  
+simple, good empirical performance / not systematic  
+5) Information theoretic exploration: use high entropy policy to explore more  
+simple, good empirical performance / more theoretic analyses needed
+
+#### Maximum entropy MDP problem
+![image](https://user-images.githubusercontent.com/86472107/174528258-731f9194-15fc-423c-8582-129032cf4334.png)  
+![image](https://user-images.githubusercontent.com/86472107/174528456-d6396753-eac9-41dd-8dc4-e3bfbc7770aa.png)  
+![image](https://user-images.githubusercontent.com/86472107/174532512-66cede47-102c-4588-823c-d1ce391fd46b.png)  
+##### 장점: computation 적음(no maximization involved), exploration 잘됨, standard MDP와의 structural similarity
+
+
+
 
 ***
 ## 실습
