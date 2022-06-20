@@ -139,17 +139,20 @@ tabular methods(action value function을 table 형태로 만드는 것)는 메�
 SGD나 batchGD 등의 방법을 통해서 최적의 w를 찾음  
 
 ## DQN(Deep Q-Networks)
+[참고](https://jsideas.net/dqn/)
 DeepRL: value function approximation을 DNN을 통해서 수행  
-+ Experience Replay(Replay buffer): 해당 시점 근처의 데이터만 sampling하면 잘못된 fitting이 될 수 있어(연속된 상태 간 correlation으로 인해) 이전 sampling들을 저장해서 fitting하는 데 사용  
-+ Fixed Q target: consistent and stable training을 위해 특정 학습 횟수동안 target(Q(s',a))을 고정한다
++ Experience Replay(Replay buffer): 해당 시점 근처의 데이터만 sampling하면 잘못된 fitting이 될 수 있어(연속된 상태 간 correlation으로 인해) 이전 sampling들을 저장해서 fitting하는 데 사용, 데이터도 재사용할 수 있어 효율성도 높음  
++ Fixed Q target: consistent and stable training을 위해 특정 학습 횟수동안 타겟(Q(s',a): &theta;-)을 고정한다  
+(Q의 변화에 따라 타겟과 추정치가 모두 변화하면 안정적인 학습이 어려움)  
 ![image](https://user-images.githubusercontent.com/86472107/173511366-1deb996d-ddfd-4644-ae29-789abc77144a.png)  
 action에 대해 max를 취해야 하기 때문에, action의 수가 많으면 적용하기 어려움  
 
 ### Double Q-Learning DQN
 overestimation을 줄이기 위해 Q-Function 2개를 사용함  
+![image](https://user-images.githubusercontent.com/86472107/174506676-8bae00a8-a8b9-46ee-bc66-52d0f534670e.png)  
 Very simple, sample efficient, fairly stable training  
 
-### Parameterizing Policy
+### Parameterizing Policy(Policy Gradient)
 ![image](https://user-images.githubusercontent.com/86472107/174226041-300e2927-2ab5-450c-80b4-5c680c7fd706.png)  
 ![image](https://user-images.githubusercontent.com/86472107/174226932-9a98cf98-913f-4e44-95ac-63f907073332.png)  
 p_&theta; 분포를 따르는 &tau;에 대해 위 식의 기댓값을 구하는 것  
