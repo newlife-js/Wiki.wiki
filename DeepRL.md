@@ -168,6 +168,8 @@ expectation을 sample mean으로 대체해서 계산하면 gradient를 구할 �
 #### Actor-Critic algorithm
 위의 value function을 fit하기 위한 방법
 ![image](https://user-images.githubusercontent.com/86472107/174233006-22a98763-bb5a-4234-b11a-d25496a989dc.png)
+Critic: action value function을 통해 현재의 policy를 평가  
+Actor: policy gradient로 &theta;를 update  
 
 ※ policy gradient 식을 유도하기 위해서는 stochastic policy를 사용해야만 했지만, 
 deterministic policy gradient(DPG) 알고리즘이 개발됨  
