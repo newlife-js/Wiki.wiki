@@ -12,7 +12,7 @@ emits reward r_t
 updates state to s_t+1  
 
 ■ Policy(mapping from state to action): &pi;  
-Deterministic: &pi;(s_t) = a_t  
+Deterministic: $&pi;(s_t) = a_t$  
 Stochastic(randomized): &pi;(a_t|s_t) = Prob(a_t=a|s_t=s)  
 
 ※ Decision rule: prescribes a procedure for action selection  in each state at a specified stage  
