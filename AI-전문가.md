@@ -7,3 +7,4 @@
   * [DeepRL(06.14,17,20)](https://github.com/newlife-js/Wiki/wiki/DeepRL)
   * [Computer Vision(06.15 ~ 06.16)](https://github.com/newlife-js/Wiki/wiki/Computer-Vision)
   * [자연어 처리(06.21, 07.01 ~ 07.02)](https://github.com/newlife-js/Wiki/wiki/%EC%9E%90%EC%97%B0%EC%96%B4-%EC%B2%98%EB%A6%AC)
+  * [음성 인식(06.22 ~ 06.24)]()
