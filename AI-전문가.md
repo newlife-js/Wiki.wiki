@@ -1,8 +1,9 @@
 * [Stanford cs231n(선발 시험)](https://github.com/newlife-js/Wiki/wiki/Stanford-CS231n)
-* 사전교육
+1. 사전교육
   * Python(05.09 ~ 05.13)
   * [Linear Algebra(05.16 ~ 05.20)](https://github.com/newlife-js/Wiki/wiki/Linear-Algebra)
   * [Visualization(05.23 ~ 06.03)](https://github.com/newlife-js/Wiki/wiki/Visualization)
+2. 공통이론, 음성, NLP
   * [AI 개론(06.07 ~ 06.13)](https://github.com/newlife-js/Wiki/wiki/AI-%EA%B0%9C%EB%A1%A0)
   * [DeepRL(06.14,17,20)](https://github.com/newlife-js/Wiki/wiki/DeepRL)
   * [Computer Vision(06.15 ~ 06.16)](https://github.com/newlife-js/Wiki/wiki/Computer-Vision)
