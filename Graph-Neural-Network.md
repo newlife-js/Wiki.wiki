@@ -9,3 +9,24 @@ by 연세대학교 여진영 교수님
 ### Feature Learning
 Goal: Efficient task-independent feature learning for ML in networks  
 Symbolic network를 공간 vector로 변환  
+
+### Embedding Nodes
+Node를 공간 vector로 변환  
+![image](https://user-images.githubusercontent.com/86472107/177082304-70bf3bd4-9fe7-4ec8-b3a5-a1e42445f145.png)  
+![image](https://user-images.githubusercontent.com/86472107/177082328-91ed9cc6-4f8a-41de-bc76-016ace950ac4.png)  
+
+#### Shallow Encoding
+encoder is just an embedding-lookup  
+node에 embedding matrix Z를 곱하는 방식  
+![image](https://user-images.githubusercontent.com/86472107/177082508-29ee4546-181b-4d1f-b211-c855c1fbcbe5.png)
+
+#### Node Similarity
+1. Adjacency-based similarity  
+![image](https://user-images.githubusercontent.com/86472107/177082614-957de210-164e-41f9-bc8e-9bcc8e518f1f.png)
+2. Multi-hop similarity
+![image](https://user-images.githubusercontent.com/86472107/177082749-83c98023-d8c9-4e7e-8f51-8f4acf0fb994.png)
+![image](https://user-images.githubusercontent.com/86472107/177082794-48f7a46c-4bb6-43c8-a410-d6171e668451.png)
+3. Random-walk Embeddings
+[참고](https://velog.io/@tobigsgnn1415/Node-Embeddings#3-2-%EB%9E%9C%EB%8D%A4%EC%9B%8C%ED%81%AC%EB%9E%80)
+node u에서 v로 가는 random walk(node sequence)의 확률을 추정하고, random woalk statistics를 encodiing하는 embedding을 optimize함  
+node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v가 같이 등장하는 확률이 높다면, 두 node는 가까움  
