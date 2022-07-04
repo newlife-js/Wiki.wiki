@@ -10,6 +10,12 @@ by 연세대학교 여진영 교수님
 Goal: Efficient task-independent feature learning for ML in networks  
 Symbolic network를 공간 vector로 변환  
 
+### Inputs
+- Homogeneous graph: node들이 같은 type의 object로 이루어진 경우
+- Heterogeneous graph: node들이 다른 type의 object로 이루어진 경우(예: actor-movie-director)
+- Graph with auxiliary information
+- Graph constructed from non-relational data
+
 ### Embedding Nodes
 Node를 공간 vector로 변환  
 ![image](https://user-images.githubusercontent.com/86472107/177082304-70bf3bd4-9fe7-4ec8-b3a5-a1e42445f145.png)  
@@ -30,3 +36,11 @@ node에 embedding matrix Z를 곱하는 방식
 [참고](https://velog.io/@tobigsgnn1415/Node-Embeddings#3-2-%EB%9E%9C%EB%8D%A4%EC%9B%8C%ED%81%AC%EB%9E%80)
 node u에서 v로 가는 random walk(node sequence)의 확률을 추정하고, random woalk statistics를 encodiing하는 embedding을 optimize함  
 node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v가 같이 등장하는 확률이 높다면, 두 node는 가까움  
+
+### Deepwalk
+### Metapath2vec
+### GCN(Graph Convolutional Network)
+### GAT(Graph Attention Network)
+Compute the hidden representations of each node by attending over its neighbors
+### HAN(Heterogeneous Attention Network)
+### GTN(Graph Transformer Network)
