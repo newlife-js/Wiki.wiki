@@ -21,3 +21,39 @@ Sentiment = Feelings(Attitude, Emotion, Opinion)
 - Sarcasm Analysis
 - Sentiment-aware NLG
 - Bias in SA Systems
+
+## Topic modeling
+문서의 숨겨진 topic을 찾아내는 것  
+
+### Term-document matrix
+문서별로 term의 occurence를 matrix로 표현한 것  
+occurence가 높은 term을 주제로 선택  
+다른 의미를 가진 단어의 경우 그 의미를 제대로 반영하지 못함  
+-> latent meaning을 이끌어내는 방법이 필요  
+
+### Latent Semantic Analysis(LSA)
+
+Documnet x Term(TF-IDF) matrix의 decomposition(SVD)을 사용  
+> U: document-topic matrix  
+V^T: topic-term matrix  
+
+##### 단점: embedding을 해석하기 어려움(음수가 어떤 의미?), 큰 문서 set 필요, 정규분포 가정을 만족하지 않음  
+
+### Probabilistic LSA(pLSA)
+term의 등장 횟수가 아닌 등장 확률 기반  
+![image](https://user-images.githubusercontent.com/86472107/177253662-17d684ca-62d5-48df-befe-96bd2309d274.png)  
+![image](https://user-images.githubusercontent.com/86472107/177253678-093089c9-e278-4c14-a7e8-20f8b1851ce3.png)  
+(D: document, Z: topic, W: word)  
+
+
+### Latent Dirichlet Allocation(LDA)
+**Dirichlet Distribution**: 각 vector의 모든 요소가 양수이면서 sum이 1인 k(topic의 수)차원 vector의 확률 분포
+##### Assumptions  
+- 문서들은 토픽들의 혼합으로 구성
+- 토픽들은 확률 분포에 기반하여 단어들을 생성
+![image](https://user-images.githubusercontent.com/86472107/177255289-4c6b9462-0708-4980-b227-8e1c9941f7ba.png)
+
+#### Evaluation of Topic modeling
+- Log Likelihood
+- Perplexity
+- Topic Coherence: 같은 topic에서 확률이 높은 단어들이 서로 유사한지
