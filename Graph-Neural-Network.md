@@ -28,7 +28,9 @@ node에 embedding matrix Z를 곱하는 방식
 
 #### Node Similarity
 1. Adjacency-based similarity  
+node u와 v의 embedding의 내적으로 edge existence(adjacency matrix의 u,v element)를 근사  
 ![image](https://user-images.githubusercontent.com/86472107/177082614-957de210-164e-41f9-bc8e-9bcc8e518f1f.png)
+#### 단점: O(V^2) runtime, direct/local connection만 고려
 2. Multi-hop similarity
 ![image](https://user-images.githubusercontent.com/86472107/177082749-83c98023-d8c9-4e7e-8f51-8f4acf0fb994.png)
 ![image](https://user-images.githubusercontent.com/86472107/177082794-48f7a46c-4bb6-43c8-a410-d6171e668451.png)
@@ -37,7 +39,11 @@ node에 embedding matrix Z를 곱하는 방식
 node u에서 v로 가는 random walk(node sequence)의 확률을 추정하고, random woalk statistics를 encodiing하는 embedding을 optimize함  
 node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v가 같이 등장하는 확률이 높다면, 두 node는 가까움  
 
+
+![image](https://user-images.githubusercontent.com/86472107/177445131-e9ae3883-1b1c-431e-83fc-4f4c339075af.png)
 ### Deepwalk
+[참고](https://medium.com/watcha/%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9E%84%EB%B2%A0%EB%94%A9-%EC%9A%94%EC%95%BD-bc2732048999)  
+Random walk를 word2vec의 문장이라고 생각을 하고, input이 one-hot node vector, output이 인접한 node vector로 해서 hidden layer를 embedding으로 사용하는 방법(shallow encoding)  
 ### Metapath2vec
 ### GCN(Graph Convolutional Network)
 ### GAT(Graph Attention Network)
