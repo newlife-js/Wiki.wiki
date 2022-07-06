@@ -31,17 +31,17 @@ node에 embedding matrix Z를 곱하는 방식
 node u와 v의 embedding의 내적으로 edge existence(adjacency matrix의 u,v element)를 근사  
 ![image](https://user-images.githubusercontent.com/86472107/177082614-957de210-164e-41f9-bc8e-9bcc8e518f1f.png)
 **단점**: O(V^2) runtime, direct/local connection만 고려
-2. Multi-hop similarity
+2. Multi-hop similarity  
 ![image](https://user-images.githubusercontent.com/86472107/177082749-83c98023-d8c9-4e7e-8f51-8f4acf0fb994.png)
 ![image](https://user-images.githubusercontent.com/86472107/177082794-48f7a46c-4bb6-43c8-a410-d6171e668451.png)
-기본적으로 S_u,v를 Adjacency matrix의 k곱(A^k_u,v)로 씀  
+기본적으로 S_u,v를 Adjacency matrix의 k곱(A^k_u,v)으로 씀  
 Jaccard similarity(k-hop 내에서 u,v가 공유하는 node의 수)를 사용하기도 함  
 
-3. Random-walk Embeddings
+3. Random-walk Embeddings  
 [참고](https://velog.io/@tobigsgnn1415/Node-Embeddings#3-2-%EB%9E%9C%EB%8D%A4%EC%9B%8C%ED%81%AC%EB%9E%80)
 node u에서 v로 가는 random walk(node sequence)의 확률을 추정하고, random woalk statistics를 encodiing하는 embedding을 optimize함  
 node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v가 같이 등장하는 확률이 높다면, 두 node는 가까움  
-**장점**: local/high-order neighborhood information을 통합(exprexxivity), random walk에 함께 나타나는 pair에 대해서만 고려하면 됨(efficiency) 
+**장점**: local/high-order neighborhood information을 통합(exprexxivity), random walk에 함께 나타나는 pair에 대해서만 고려하면 됨(efficiency)  
 
 ![image](https://user-images.githubusercontent.com/86472107/177445131-e9ae3883-1b1c-431e-83fc-4f4c339075af.png)
 ### Deepwalk
