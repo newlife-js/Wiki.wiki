@@ -57,3 +57,12 @@ term의 등장 횟수가 아닌 등장 확률 기반
 - Log Likelihood
 - Perplexity
 - Topic Coherence: 같은 topic에서 확률이 높은 단어들이 서로 유사한지
+
+### Deep Learning Model
+#### ProdLDA
+VAE와 같은 모티브로 topic을 modeling하는 방법  
+document(bag of words)를 topic(embedding)으로 encoding하고, topic을 다시 document로 decoding해서  
+input과 output의 차이가 작도록 하는 topic을 만들도록 학습  
+
+
+
