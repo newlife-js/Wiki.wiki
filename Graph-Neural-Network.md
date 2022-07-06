@@ -48,6 +48,7 @@ node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v�
 [참고](https://medium.com/watcha/%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9E%84%EB%B2%A0%EB%94%A9-%EC%9A%94%EC%95%BD-bc2732048999)  
 Random walk를 word2vec의 문장이라고 생각을 하고, input이 one-hot node vector, output이 인접한 node vector로 해서 hidden layer를 embedding으로 사용하는 방법(shallow encoding)  
 ### Metapath2vec
+[참고](https://ericdongyx.github.io/papers/KDD17-dong-chawla-swami-metapath2vec.pdf)  
 Heterogeneous network의 node embedding방법  
 미리 정의된 meta-path(APA, APVPA 등)로만 transition하는 random walk를 구성하고,  
 skip-gram 알고리즘으로 hidden layer를 학습  
@@ -55,6 +56,15 @@ skip-gram 알고리즘으로 hidden layer를 학습
 ※ metapath2vec++: node type별로 multinomial distribution(output)을 구성  
 
 ### GCN(Graph Convolutional Network)
+[참고](https://data-weirdo.github.io/data/2020/09/30/data-graph-08.graph_nn/)  
+※ Neighbor aggregation: 주변 neighbor들로부터 NN을 사용하여 정보를 aggregation  
+Neighbors로부터의 message를 average하여 NN 적용  
+![image](https://user-images.githubusercontent.com/86472107/177477965-b51eb0ae-394d-4536-a8c7-e7bd047ade8b.png)  
+![image](https://user-images.githubusercontent.com/86472107/177477996-b66dd709-52d7-426f-aecf-05a641bb3c85.png)  
+![image](https://user-images.githubusercontent.com/86472107/177478341-75d039b5-4924-40c8-910f-05cbaf11e847.png)  
+GCN: neighbor embeddings과 self-embedding을 통일된 수식으로 합침  
+![image](https://user-images.githubusercontent.com/86472107/177478823-daced5a4-3475-48a5-b2a1-bd1d5ac975ea.png)
+
 ### GAT(Graph Attention Network)
 Compute the hidden representations of each node by attending over its neighbors
 ### HAN(Heterogeneous Attention Network)
