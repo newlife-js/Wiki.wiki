@@ -48,6 +48,12 @@ node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v�
 [참고](https://medium.com/watcha/%EA%B7%B8%EB%9E%98%ED%94%84-%EC%9E%84%EB%B2%A0%EB%94%A9-%EC%9A%94%EC%95%BD-bc2732048999)  
 Random walk를 word2vec의 문장이라고 생각을 하고, input이 one-hot node vector, output이 인접한 node vector로 해서 hidden layer를 embedding으로 사용하는 방법(shallow encoding)  
 ### Metapath2vec
+Heterogeneous network의 node embedding방법  
+미리 정의된 meta-path(APA, APVPA 등)로만 transition하는 random walk를 구성하고,  
+skip-gram 알고리즘으로 hidden layer를 학습  
+![image](https://user-images.githubusercontent.com/86472107/177471633-a936ab47-5858-44d0-a022-c8b60bd45f44.png)
+※ metapath2vec++: node type별로 multinomial distribution(output)을 구성  
+
 ### GCN(Graph Convolutional Network)
 ### GAT(Graph Attention Network)
 Compute the hidden representations of each node by attending over its neighbors
