@@ -11,3 +11,5 @@
   * [음성 인식(06.22 ~ 06.24)](https://github.com/newlife-js/Wiki/wiki/%EC%9D%8C%EC%84%B1-%EC%9D%B8%EC%8B%9D)
   * [Graph Neural Network(07.04)](https://github.com/newlife-js/Wiki/wiki/Graph-Neural-Network)
   * [감성 분석(07.05 ~ 07.06)](https://github.com/newlife-js/Wiki/wiki/Sentiment-Analysis)
+* 비전 및 멀티모달
+  * [Object Detection(07.07 ~ 07.08)]()
