@@ -85,3 +85,4 @@ image를 7x7로 나누어서, object의 center가 위치한 grid가 object detec
 각각의 grid가 bbox와 conditional class probability를 예측  
 하나의 image당 7x7x30(2x5+20)의 tensor로 encoding됨  
 ![image](https://user-images.githubusercontent.com/86472107/177910050-935f54b2-0811-4847-8b45-06a1364b7e08.png)
+[실습](https://colab.research.google.com/drive/16PhR34gD6uIggid0IBqKLFX5jUHcBUUG#scrollTo=MsSfgqnmpilc)
