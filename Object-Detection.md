@@ -67,4 +67,21 @@ gradient가 SPP layer에서 block되기 때문에 이전 layer는 fine-tuning될
 2 outputs: Softmax probability of K+1(background) classes + bbox coordinates(r, c, h, w) for K classes  
 
 **■ ROI Pooling Layer**: 1-level(7x7) SPP layer -> 미분 가능하게 됨  
-  
+
+#### Faster R-CNN
+**Fast R-CNN + RPN(Region Proposal Network)**  
+Region Proposal을 input image가 아닌 feature map을 보고 뽑음  
+![image](https://user-images.githubusercontent.com/86472107/177907802-d3433e3a-d478-418d-a3b1-49707217c79b.png)  
+**RPN**: Conv feature map(WxHxp)로부터 Region Proposal(WxHxk)을 뽑아내는 작은 network
+Anchors: pre-defined reference boxes  
+window(nxn)마다 각 anchor별로 prediction을 진행(cls + reg)  
+![image](https://user-images.githubusercontent.com/86472107/177908228-f56a9dc7-18fa-402c-91d4-943325518a42.png)
+
+
+### Single-staged Models
+#### YOLO(You Only Look Once)
+a single CNN simultaneously predicts multiple bounding boxes and class probabilities for those boxes  
+image를 7x7로 나누어서, object의 center가 위치한 grid가 object detection을 하도록 함   
+각각의 grid가 bbox와 conditional class probability를 예측  
+하나의 image당 7x7x30(2x5+20)의 tensor로 encoding됨  
+![image](https://user-images.githubusercontent.com/86472107/177910050-935f54b2-0811-4847-8b45-06a1364b7e08.png)
