@@ -11,12 +11,15 @@ by 서울대학교 김건희 교수님
 - voting from patches/keypoints
 - region-based proposal
 3. Score Hypotheses
+SVM과 같은 classifier를 이용하여 각 패치마다 object별 점수를 매김
 4. Resolve Detections
-- Non-max suppression: 스코어가 max가 아닌 object는 skip
+- Non-max suppression: 스코어가 max가 아닌 object는 skip  
+![image](https://user-images.githubusercontent.com/86472107/177892599-5179ae11-9202-45f5-8a54-0f08eb0d592b.png)  
 - Context/reasoning: 주변 문맥(object와 지평선의 위치 관계 등)을 고려하여 판단
 
 ### Statistical Template Approach
-[참고](https://wikidocs.net/152376)
+[참고](https://wikidocs.net/152376)  
+object edge에서의 밝기 변화가 일어나는 것을 feature로 사용
 #### Dalal-Triggs Pedestrian Detector
 1. Extract fixed-sized window at each position and scale
 2. Compute Gradient
@@ -26,6 +29,42 @@ by 서울대학교 김건희 교수님
 ##### 장점: non-deformable object에 잘 작동, fast detection
 ##### 단점: deformable object에는 어려움, occlusion에 약함, training data 많이 필요
 
-#### Parts-based Models
+### Parts-based Models
 Define object by collection of parts modeled by  
-appearance / spatial configuration(star-shaped model, tree-shaped model)  l
+appearance / spatial configuration(star-shaped model, tree-shaped model)  
+object는 부분 요소요소들의 정형화된 구조로 이루어짐, 이 구조를 feature로 사용  
+#### Deformable Part Model
+아래 세 가지를 모두 고려하여 scoring  
+- Root filter: model whold object appearance
+- Part filter: model finer-scale appearance of smaller patches
+- Spatial cost
+
+### Two-stage Models
+#### R-CNN
+HOG feature가 아닌 DeepLearning feature를 사용  
+![image](https://user-images.githubusercontent.com/86472107/177896490-38bae0cd-bc37-4566-9bff-441925b882f9.png)
+region proposal별로 다 cnn을 돌려야 해 속도가 느림  
+cropping/warping으로 인해 image resolution can be lost
+
+#### SPPNET(Spatial Pyramid Pooling)
+R-CNN은 fixed size image만 처리할 수 있기 때문에 cropping/warping 필요(이미지 왜곡됨)  
+arbitrary sized input and multi-resolution images를 다루기 위해 SPP 도입  
+**■ Spatial Pyramid**  
+Bag of features를 구성하여 feature count histogram을 계산(위치정보는 고려하지 않고, 빈도수만 다루게 됨)  
+위치 정보를 고려하기 위해 spatial bin별로 hitogram 계산  
+![image](https://user-images.githubusercontent.com/86472107/177899971-efad08a5-da83-44b8-a8de-c7d556ec9f82.png)
+CNN에서 마지막 pooling layer를 SPP layer로 대체  
+ROI(Region of Interest)별로 4-level SP를 적용하여 ROI당 50개의 output이 나오게 됨  
+![image](https://user-images.githubusercontent.com/86472107/177900433-32521553-3f02-4963-8ed5-f8ee0fb0db41.png)
+![image](https://user-images.githubusercontent.com/86472107/177900679-d790c7c8-cf3c-4a2a-b738-1a381bb89772.png)
+※ selective search  
+image를 여러 size로 resize하고, 다양하게 resize된 이미지들 중에서 ROI가 224x224에 가깝게 된 ROI image를 사용  
+SPP Pooling이 separate pipeline으로 되어 있기 때문에 training이 느림...
+gradient가 SPP layer에서 block되기 때문에 이전 layer는 fine-tuning될 수 없음
+
+#### Fast R-CNN
+![image](https://user-images.githubusercontent.com/86472107/177902426-7a27f4ec-c0d2-4f01-93e6-b3d8303f0930.png)  
+2 outputs: Softmax probability of K+1(background) classes + bbox coordinates(r, c, h, w) for K classes  
+
+**■ ROI Pooling Layer**: 1-level(7x7) SPP layer -> 미분 가능하게 됨  
+  
