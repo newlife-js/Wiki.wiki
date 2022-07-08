@@ -27,5 +27,5 @@ by 서울대학교 김건희 교수님
 ##### 단점: deformable object에는 어려움, occlusion에 약함, training data 많이 필요
 
 #### Parts-based Models
-Define object by collection of parts modeled by
+Define object by collection of parts modeled by  
 appearance / spatial configuration(star-shaped model, tree-shaped model)  l
