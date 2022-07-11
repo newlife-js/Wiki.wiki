@@ -1,1 +1,72 @@
 by KAIST 홍승훈 교수님
+
+#### Convolution Recap
+![image](https://user-images.githubusercontent.com/86472107/178169224-7fe10c4f-fcfb-4cea-8127-6fdf7b6fd0a7.png)
+
+## Semantic Segmentation
+Recognition and pixel-level localization of visual concepts on an image(pixel 단위의 classification)  
+![image](https://user-images.githubusercontent.com/86472107/178169651-52196869-de39-4bf7-a07f-5477a1710405.png)  
+
+※ pixel별로 class labeling을 해야 하기 때문에 class^#pixel 만큼의 search space가 큼  
+
+### Fully Convolutional Network(FCN)
+기존 ConvNet: Convolutional + fully connected layers  
+Conv는 input size에 상관없이 가능하나, fc layer는 fixed size 필요  
+-> fc layer를 Conv 연산(1x1xC)으로 해석(FCN)  
+![image](https://user-images.githubusercontent.com/86472107/178170475-382ea4e6-2642-43e9-83f6-55bace81c20e.png)  
+
+FCN을 sliding window로 순회하면서, pixel별 Score Map을 생성  
+![image](https://user-images.githubusercontent.com/86472107/178171627-8dc1d282-2b4c-42fc-b1fa-59ee74455b10.png)
+※ Low resolution / fixed receptive field 문제가 있음(10x10 score map)  
+
+#### Receptive Field(Field-of-View:FoV)
+convolution된 하나의 pixel의 연산에 사용된 input pixel의 범위
+
+### Encoder & Decoder Network
+![image](https://user-images.githubusercontent.com/86472107/178175066-4355ee52-a681-41ce-a92f-81e02502ba5e.png)  
+#### Deconvolution
+Reconstruct the information from the representation(upsampling)
+#### Unpooling
+image resolution을 높이기 위해 어떤 pixel로부터 pooling이 된 것인지를 예측하여 해당 pixel로 할당해줌  
+unpooling 후 빈 공간을 deconvolution으로 reconstruct  
+![image](https://user-images.githubusercontent.com/86472107/178174893-5ef82467-1d58-4227-b515-3badaf8ae0b6.png)
+
+#### Skip Connection
+Decoder가 Encoder 중간 과정을 참고(input feature를 concat)하여 input의 detail을 전달 받음  
+
+### Atrous Convolution
+FoV가 너무 작으면 모호성이 커짐(바퀴만 보이면 차인지 오토바이인지 모름)  
+kernel size를 키우면 parameter가 너무 많아짐  
+-> kernel size는 키우지만, 커널의 일부 pixel만 사용  
+![image](https://user-images.githubusercontent.com/86472107/178175777-51c25674-e5d2-4d34-b690-cba3c9347d5a.png)
+
+### Spatial Pyramid Pooling
+Multi-scale Fov로 pooling한 뒤에 concatenate  
+![image](https://user-images.githubusercontent.com/86472107/178176492-97332fff-cb5b-444c-9750-2809afe0b5bc.png)
+
+
+## Pose Estimation
+Identifying position of joints(2d, ed)  
+※ 어려움: pose의 variation이 아주 다양, occlusion, 사람마다 몸이 다름  
+
+#### Pictorial Structure(Deformable Part Model)
+![image](https://user-images.githubusercontent.com/86472107/178179807-db026ed1-9646-4cdd-8419-fcceeecf08bf.png)
+
+### DeepPose
+CNN 사용해서 human joint를 예측(pixel -> joint 개수(K) * 2(x,y))  
+#### Multi-resolution Heat Map Regressor
+x,y를 예측하는 대신 joint의 heat map(score map, KxHxW)을 예측  
+![image](https://user-images.githubusercontent.com/86472107/178180566-7228478c-9910-4890-9803-b8ba7dd73727.png)
+
+### Convolutional Pose Machine
+※ local evidence(각 관절만 찾기)는 모호성이 큼(개별적으로는 detect하기 어려운 관절들이 존재)  
+-> large context: 좀 더 확실한 다른 관절을 참조해서 모호성을 줄일 수 있음  
+-> FoV를 키워서 large context를 incorporate할 수 있음  
+Iterative refinement of part localization by increasing receptive field  
+작은 FoV로 확실한 관절을 찾고 FoV를 키워가면서 모호한 관절들을 찾아감  
+![image](https://user-images.githubusercontent.com/86472107/178182498-5ee2e63c-0f83-412b-a205-0b9a99e01027.png)
+
+### Stacked Hourglass
+combining global and local cues  
+![image](https://user-images.githubusercontent.com/86472107/178182700-9ce8d7e9-2894-4596-9fc0-27c580abb169.png)
+각 layer는 encoder-decoder(Unet) 구조
