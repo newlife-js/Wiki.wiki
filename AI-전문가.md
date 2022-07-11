@@ -13,3 +13,4 @@
   * [감성 분석(07.05 ~ 07.06)](https://github.com/newlife-js/Wiki/wiki/Sentiment-Analysis)
 * 비전 및 멀티모달
   * [Object Detection(07.07 ~ 07.08)](https://github.com/newlife-js/Wiki/wiki/Object-Detection)
+  * [Semantic Segmentation(07.11 ~ 07.12)]()
