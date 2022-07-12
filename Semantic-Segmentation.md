@@ -70,3 +70,24 @@ Iterative refinement of part localization by increasing receptive field
 combining global and local cues  
 ![image](https://user-images.githubusercontent.com/86472107/178182700-9ce8d7e9-2894-4596-9fc0-27c580abb169.png)
 각 layer는 encoder-decoder(Unet) 구조
+
+***
+## Generative Models
+True data distribution을 따르는 output을 만들어내는 모델  
+※ Loss function: KL Divergence -> cross entropy  
+![image](https://user-images.githubusercontent.com/86472107/178385600-3829d1be-bcd7-4c4e-a93f-c7ce3fe16ace.png)
+true distribution을 알 수 없기 때문에 sample을 이용해 근사함  
+![image](https://user-images.githubusercontent.com/86472107/178385904-4f12afcf-d539-4244-8349-847ef72749b7.png)
+
+#### Auto-Regressive Model(AR)
+Chain-rule 이용해 factorization
+![image](https://user-images.githubusercontent.com/86472107/178387037-b28b38d8-4bfe-470d-8aab-c2f975c52b83.png)
+-> maximizing factorized likelihood  
+sequential data 처리에 좋음  
+
+#### Variational AutoEncoder(VAE)
+![image](https://user-images.githubusercontent.com/86472107/178396569-fdcf4efd-fd3a-46dc-ae08-05a9787123fd.png)  
+![image](https://user-images.githubusercontent.com/86472107/178396604-e81398cf-5c50-4bcc-824d-d012afdb492a.png)
+likelihood를 lower-bound로 optimization
+
+
