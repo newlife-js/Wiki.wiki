@@ -90,4 +90,10 @@ sequential data 처리에 좋음
 ![image](https://user-images.githubusercontent.com/86472107/178396604-e81398cf-5c50-4bcc-824d-d012afdb492a.png)
 likelihood를 lower-bound로 optimization
 
+### Generative Adversarial Network(GAN)
+Discriminator: real / fake 판별  
+Generator: discriminator를 속이기 위한 output 생성  
+
+#### minmax objective function
+![image](https://user-images.githubusercontent.com/86472107/178399380-b985ef85-f1e9-414e-a2ca-1ebfa8908b9a.png)
 
