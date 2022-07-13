@@ -1,5 +1,7 @@
 by 서울대학교 김영민 교수님
 
+[실습 github](https://github.com/3dvision-snu/samsung-ai-2022)
+
 ### Geometry Representation
 #### Implicit representation
 surface points(x,y,z)를 직접적으로 알지는 못하지만, 특정 relationship을 가짐  
