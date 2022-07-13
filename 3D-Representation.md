@@ -46,5 +46,6 @@ Scene parameters(shape, material, camera, lighting)로부터 image(RGB, Depth)�
 > 각 pixel에 해당하는 triangle을 찾고, triangle을 screen space로 projection
 camera에 가장 가까운 triangle의 color를 interpolation을 통해서 계산(Rasterization)  
 triangular mesh는 기본적으로 미분이 불가능  
-미분이 불가능한 부분을 blur시켜서 미분가능하도록 변환(approximated gradients)
-3D scene 자체를 blur / object를 density parameter로 정의(approximated rendering)
+approximated gradients: 미분이 불가능한 부분을 blur시켜서 미분가능하도록 변환  
+approximated rendering: 3D scene 자체를 blur / object를 density parameter로 정의  
+Global illumination: 다른 surface points로부터의 반사된 빛까지 모델링(Monte Carlo estimation of rendering equation)
