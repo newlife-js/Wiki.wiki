@@ -29,5 +29,22 @@ Boolean Operation(union, intersection)을 이용해서 새로운 geometry를 만
 ![image](https://user-images.githubusercontent.com/86472107/178642961-bc99299b-0a37-4f07-84de-09d99312eeb2.png)
 ![image](https://user-images.githubusercontent.com/86472107/178642973-7919a620-c79c-4da0-9570-e499fda4cdb6.png)
 
-### Pose Estimation
+#### Pose Estimation
 2D point projections으로부터 물체의 3D pose를 estimate하는 것(PnP: Perspective-n-point-problem)  
+
+***
+### Differentiable Rendering
+2D image level evidence를 3D scene integration(3D object reconstruction, pose estimation)에 이용  
+![image](https://user-images.githubusercontent.com/86472107/178651721-c1b6d8b9-7a60-4100-8ba2-5c0b043284cb.png)  
+#### Rendering
+Scene parameters(shape, material, camera, lighting)로부터 image(RGB, Depth)를 만들어내는 것  
+- Rasterization: 3D scene의 color를 그대로 pixel에 projcetion(그림자가 없음)  
+- Ray tracing: 복잡한 빛의 작용을 모두 고려하여 projection(그림자 등 다양한 빛의 의한 현상을 담음)  
+ Light, Light sources, Materials and shapes, Cameras를 모델링에 사용
+
+■ Triangular Mesh Rendering  
+> 각 pixel에 해당하는 triangle을 찾고, triangle을 screen space로 projection
+camera에 가장 가까운 triangle의 color를 interpolation을 통해서 계산(Rasterization)  
+triangular mesh는 기본적으로 미분이 불가능  
+미분이 불가능한 부분을 blur시켜서 미분가능하도록 변환(approximated gradients)
+3D scene 자체를 blur / object를 density parameter로 정의(approximated rendering)
