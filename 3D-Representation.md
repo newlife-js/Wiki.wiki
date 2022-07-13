@@ -49,3 +49,19 @@ triangular mesh는 기본적으로 미분이 불가능
 approximated gradients: 미분이 불가능한 부분을 blur시켜서 미분가능하도록 변환  
 approximated rendering: 3D scene 자체를 blur / object를 density parameter로 정의  
 Global illumination: 다른 surface points로부터의 반사된 빛까지 모델링(Monte Carlo estimation of rendering equation)
+
+**
+### ICP(Iterative Close Point)
+#### Pairwise Alignment
+2개의 3D scan model이 overlapping하는 부분이 있을 경우 연결하는 것  
+(하나의 object에 대해 여러 3D scan 데이터를 이어서 완전한 하나의 3D model을 만들 수 있음)  
+※ application: shape inspection, motion estimation, appearance analysis, texture mapping, tracking  
+Scene point(S)에 rotation(R)과 transition(t)을 적용했을 때 model point(M)과 같아지도록 align  
+- Center of Mass: M과 S 각각의 중심(&mu;)을 M, S로부터 빼주어 center를 일치하도록 align
+- S, M의 내적을 한 Covariance Matrix를 계산한 후 SVD를 하면, 
+> R = VU^T  
+t = &mu;_m - R&mu;_s  
+
+현실에서는 M과 S의 correspondence point가 주어지지 않음  
+-> closest points가 correspond한다고 가정  
+![image](https://user-images.githubusercontent.com/86472107/178671446-de9b583d-e6bb-4a82-8b86-5cacf0d5ceff.png)
