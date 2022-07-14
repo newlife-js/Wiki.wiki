@@ -55,6 +55,7 @@ Global illumination: 다른 surface points로부터의 반사된 빛까지 모�
 #### Pairwise Alignment
 2개의 3D scan model이 overlapping하는 부분이 있을 경우 연결하는 것  
 (하나의 object에 대해 여러 3D scan 데이터를 이어서 완전한 하나의 3D model을 만들 수 있음)  
+![image](https://user-images.githubusercontent.com/86472107/178862156-e4ae56c6-38ce-4181-a5d3-59e1e5715953.png)
 ※ application: shape inspection, motion estimation, appearance analysis, texture mapping, tracking  
 Scene point(S)에 rotation(R)과 transition(t)을 적용했을 때 model point(M)과 같아지도록 align  
 - Center of Mass: M과 S 각각의 중심(&mu;)을 M, S로부터 빼주어 center를 일치하도록 align
