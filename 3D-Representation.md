@@ -59,10 +59,42 @@ Global illumination: 다른 surface points로부터의 반사된 빛까지 모�
 ※ application: shape inspection, motion estimation, appearance analysis, texture mapping, tracking  
 Scene point(S)에 rotation(R)과 transition(t)을 적용했을 때 model point(M)과 같아지도록 align  
 - Center of Mass: M과 S 각각의 중심(&mu;)을 M, S로부터 빼주어 center를 일치하도록 align
-- S, M의 내적을 한 Covariance Matrix를 계산한 후 SVD를 하면, 
+- S_centered, M_centered의 내적을 한 Covariance Matrix를 계산한 후 SVD를 하면, 
 > R = VU^T  
 t = &mu;_m - R&mu;_s  
 
 현실에서는 M과 S의 correspondence point가 주어지지 않음  
 -> closest points가 correspond한다고 가정  
+closest points: argmin_m[euclian_distance(M, S_projected)] for each s_projected  
 ![image](https://user-images.githubusercontent.com/86472107/178671446-de9b583d-e6bb-4a82-8b86-5cacf0d5ceff.png)
+
+***
+### Volumetric Representation
+#### Signed Distance Function
+표면보다 가까우면 -d, 표면보다 멀면 +d로 물체와의 거리를 표시하는 함수  
+(confidence가 클수록 기울기가 큼)  
+물체의 특성(두께 등)에 따른 weight를 가중치로 주어서 가중치 합을 사용  
+(반대쪽을 바라보는 surface들이 서로 영향을 주지 않게 하기 위해서 어느 정도 멀면 weight가 줄어들도록 함)  
+![image](https://user-images.githubusercontent.com/86472107/178872501-318edf0d-d792-433c-826c-f5160b9aca27.png)  
+여러 signed distance function을 합쳤을 때, 0이 되는 지점들이 surface  
+
+### O-CNN(Octree-based CNN)
+모든 공간의 촘촘한 data에 대해서 CNN연산을 수행하면 시간/메모리 낭비가 크므로,  
+surface가 있는 부분의 resolution을 더 촘촘하게 표현  
+하나의 cube를 8개로 잘게 나누어가며 표현하므로 octree  
+searching, pooling등의 연산이 octree에서 더 효율적  
+full-voxel vs octree
+![image](https://user-images.githubusercontent.com/86472107/178883063-49fb7a02-649e-49ba-8aac-331de44ade80.png)
+
+### Conversion between 3D representations
+Point Cloud <-> Mesh  
+Mesh로 변경을 하게 되면 parameterization, decimation, filtering 등 다양한 geometry processing이 가능해짐  
+Sample points로부터 implicit function fitting을 통해 zero isosurface를 추출  
+- Marching cubes(squares): implicity representation으로부터 triangle mesh를 만들어냄  
+space를 discretize해서 grid 형태로 만들고, 내부는 (-) 외부는 (+)로 할당  
+(-)와 (+) 사이의 edge에서 0을 interpolation 계산하여 연결함  
+![image](https://user-images.githubusercontent.com/86472107/178886195-9a8f36a3-2dbb-456b-978c-c6a21f3c3ef3.png)
+
+![image](https://user-images.githubusercontent.com/86472107/178883101-eec5d657-b5d4-4e95-b90b-e841fd263188.png)
+
+
