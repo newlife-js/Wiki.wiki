@@ -83,18 +83,34 @@ closest points: argmin_m[euclian_distance(M, S_projected)] for each s_projected
 surface가 있는 부분의 resolution을 더 촘촘하게 표현  
 하나의 cube를 8개로 잘게 나누어가며 표현하므로 octree  
 searching, pooling등의 연산이 octree에서 더 효율적  
-full-voxel vs octree
+full-voxel vs octree  
 ![image](https://user-images.githubusercontent.com/86472107/178883063-49fb7a02-649e-49ba-8aac-331de44ade80.png)
-
-### Conversion between 3D representations
-Point Cloud <-> Mesh  
-Mesh로 변경을 하게 되면 parameterization, decimation, filtering 등 다양한 geometry processing이 가능해짐  
-Sample points로부터 implicit function fitting을 통해 zero isosurface를 추출  
-- Marching cubes(squares): implicity representation으로부터 triangle mesh를 만들어냄  
-space를 discretize해서 grid 형태로 만들고, 내부는 (-) 외부는 (+)로 할당  
-(-)와 (+) 사이의 edge에서 0을 interpolation 계산하여 연결함  
-![image](https://user-images.githubusercontent.com/86472107/178886195-9a8f36a3-2dbb-456b-978c-c6a21f3c3ef3.png)
-
 ![image](https://user-images.githubusercontent.com/86472107/178883101-eec5d657-b5d4-4e95-b90b-e841fd263188.png)
 
 
+### Conversion between 3D representations
+■ Point Cloud(다양한 3D scanner들로부터의 input) -> Mesh  
+Mesh로 변경을 하게 되면 parameterization, decimation, filtering 등 다양한 geometry processing이 가능해짐  
+Sample points로부터 implicit function fitting을 통해 zero isosurface를 추출(points -> implicit -> mesh)  
+#### Marching cubes(squares)
+implicit representation으로부터 triangle mesh를 만들어냄  
+space를 discretize해서 grid 형태로 만들고, 내부는 (-) 외부는 (+)로 할당  
+(-)와 (+) 사이의 edge에서 0을 interpolation 계산하여 연결함  
+![image](https://user-images.githubusercontent.com/86472107/178886195-9a8f36a3-2dbb-456b-978c-c6a21f3c3ef3.png)
+##### 장점: multi-purpose, fast and parallelizable, simple to implement
+##### 단점: badly shaped(skinny) triangles를 만들 수 있음
+
+#### Poisson Surface Reconstruction
+oriented point cloud로부터 smooth한 surface를 만드는 방법  
+![image](https://user-images.githubusercontent.com/86472107/178888879-b80bfc68-19b3-4541-b6cd-018fa1697d38.png)
+
+■ Mesh -> Point Cloud
+point cloud가 더 expressive하고 ML에도 사용할 수 있음
+
+#### Farthest point sampling
+Sampling된 point들에서 가장 멀리 있는 point를 sample로 선택하는 greedy algorithm  
+![image](https://user-images.githubusercontent.com/86472107/178889547-ded49cfd-244a-46e6-b338-979021051a76.png)
+point 사이의 거리를 측정하는 다양한 방법이 있음(색도 고려 가능)  
+- On-Surface Distances(Geodesics): Dijkstra's algorithm을 이용해 거리를 측정
+Mesh의 형태에 따라 어느 정도 에러는 존재함  
+![image](https://user-images.githubusercontent.com/86472107/178890197-f1a4c165-1140-4147-b8b7-89f2917bbb7e.png)
