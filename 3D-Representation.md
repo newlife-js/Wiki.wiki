@@ -114,3 +114,18 @@ point 사이의 거리를 측정하는 다양한 방법이 있음(색도 고려 
 - On-Surface Distances(Geodesics): Dijkstra's algorithm을 이용해 거리를 측정
 Mesh의 형태에 따라 어느 정도 에러는 존재함  
 ![image](https://user-images.githubusercontent.com/86472107/178890197-f1a4c165-1140-4147-b8b7-89f2917bbb7e.png)
+
+***
+### Neural Implicit Surfaces
+3D 좌표로부터 surface 내부인지 외부인 지(occupancy)를 출력하는 neural network(implicit function)  
+#### DeepSDF
+occupancy 대신 SDF를 출력  
+![image](https://user-images.githubusercontent.com/86472107/178908473-af6cd398-87b5-4b5c-bb15-be74fcfb41a3.png)
+표면 근처에서만 의미를 갖도록 loss function에는 clamp를 사용  
+
+■ Code shaped network  
+다양한 shape에 대해서 SDF를 예측할 수 있도록 input에 code를 넣은 network  
+![image](https://user-images.githubusercontent.com/86472107/178909395-7db83706-5817-45df-a06d-ff1c9952a57f.png)
+-> Auto-decoder: 별도의 encoding 없이 학습(back-propagation)을 통해서 code도 optimization을 해서 SDF를 예측  
+![image](https://user-images.githubusercontent.com/86472107/178909499-3c0aa115-e749-4b7c-b702-9c4e60b975a1.png)
+network size는 작지만, 아주 많은 point에 대해 sdf를 구해야 shape를 생성할 수 있어서 inference time이 길다  
