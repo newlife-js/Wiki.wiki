@@ -12,3 +12,52 @@ by 중앙대학교 권준석 교수님
 - raw sensor data와 유사, efficient memory usage
 - Weak geometric relations: point 간의 관계를 표현하기 어려움
 - Surface smoothing 필요
+
+## Point Cloud Classification
+#### Conventional Method
+![image](https://user-images.githubusercontent.com/86472107/179129368-bbee7acd-ddf2-47f8-9640-66602893107e.png)  
+
+#### Permutation Invariance
+point의 순서와 상관없이 같은 결과를 출력해야 함  
+Permutation Invariance Model: CNN, RNN은 순서와 관계가 있음 -> MLP  
+Permutation invariance Function: Symmetric function을 설계(+, max 등)  
+Sorting: Ordered set
+
+### PointNet
+End-to-end learning for scattered, unordered point data  
+Unified framework for various tasks(classification, part segmentation, semantic segmentation)  
+Conventional method와 다르게 point cloud를 직접 handling  
+#### Permutation Invariance
+MLP와 Max pooling을 사용해 permutation invariance 해결  
+![image](https://usr-images.githubusercontent.com/86472107/179131057-53669b47-9d77-41f6-97f3-0b24b239bc9b.png)  
+PointNet이 Voxel 이용한 방법보다 무조건 성능이 뛰어나다는 것이 증명되었음..  
+classification에 핵심적인 critical point를 잘 뽑아내고, noise가 추가되어도 크게 영향받지 않음  
+![image](https://user-images.githubusercontent.com/86472107/179132153-0b94b930-ef91-42b8-82f7-9ab684af01dc.png)
+#### Geometric Invariance
+Geometric Transformation(Translation, reflection, rotation, glide reflection)에 영향 받지 않도록 canonical space mapping    
+3x3 transform matrix(T-net)를 이용해 해결  
+![image](https://user-images.githubusercontent.com/86472107/179132433-4094e293-d031-4b05-a4f4-6b0e1d5c1889.png)  
+
+![image](https://user-images.githubusercontent.com/86472107/179132847-e3c4c270-9705-4ed0-8212-cad1a6e19afd.png)
+
+#### PointNet Segmentation
+local embedding에 global feature을 붙여서 포인트별로 classification을 수행  
+![image](https://user-images.githubusercontent.com/86472107/179136226-56594213-7f56-4d75-8f5c-aa2ffa88c528.png)
+skip link와 16-class indicating one-hot vector를 추가해 성능을 높일 수 있음 
+![image](https://user-images.githubusercontent.com/86472107/179136399-a95ca70c-6eb3-4962-889b-3c6cb384a1e6.png)
+
+※ 한계: CNN이 아닌 MLP를 이용하기 때문에 local context를 잘 반영하지 못함
+
+### PointNet++
+Hierarchical version of PointNet  
+- Set abstraction layer을 반복: sampling layer + grouping layer + PointNet layer  
+local regions에 대하여 PointNet을 사용(Convolution과 비슷한 효과)  
+![image](https://user-images.githubusercontent.com/86472107/179138242-4f640e6b-44da-4edf-b7f2-ff204f6c7d29.png)
+
+- Density adaptive layer: non-uniform sampling density에 robust하도록 density에 따라 다르게 처리하도록  
+MSG(Multi-scale grouping): 스케일을 다르게 하면서 grouping하여 concat  
+MRG(Multi-resolution grouping): resolution을 다르게 하면서 grouping하여 concat  
+![image](https://user-images.githubusercontent.com/86472107/179140446-a6780f81-9b43-479b-974a-d5e60248171c.png)
+
+※ Non-euclidean space를 사용해 더 좋은 성능을 낼 수 있음
+
