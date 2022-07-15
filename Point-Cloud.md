@@ -75,5 +75,5 @@ Raw point cloud GAN(Vanilla GAN을 Point Cloud에 적용)
 
 #### AE의 장점
 latent space의 linearity를 사용해서 다른 두 object 사이의 interpolation 가능(의자의 다리길이 variation)  
-+ - 연산을 ㅌ오해 원하는 특징을 넣거나 뺄 수 있음(팔걸이 유무)  
+(+/-) 연산을 통해 원하는 특징을 넣거나 뺄 수 있음(팔걸이 유무)  
 partial input 으로부터 output을 얻을 수 있음
