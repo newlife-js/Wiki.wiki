@@ -15,4 +15,4 @@
   * [Object Detection(07.07 ~ 07.08)](https://github.com/newlife-js/Wiki/wiki/Object-Detection)
   * [Semantic Segmentation(07.11 ~ 07.12)](https://github.com/newlife-js/Wiki/wiki/Semantic-Segmentation)
   * [3D Representation(07.13 ~ 07.14)](https://github.com/newlife-js/Wiki/wiki/3D-Representation)
-  * [Point Cloud & GCN(07.15, 07.18)] 
+  * [Point Cloud(07.15, 07.18)](https://github.com/newlife-js/Wiki/wiki/Point-Cloud) 
