@@ -61,3 +61,19 @@ MRG(Multi-resolution grouping): resolution을 다르게 하면서 grouping하여
 
 ※ Non-euclidean space를 사용해 더 좋은 성능을 낼 수 있음
 
+### 3D Point Cloud Generation
+noise vector로부터 point cloud를 생성하는 task  
+
+#### l-GAN
+Auto-Encoder의 latent vector를 GAN의 input으로 사용하여 generation  
+![image](https://user-images.githubusercontent.com/86472107/179152301-2df47e8b-a74d-4c1a-a851-baa50ebf35a3.png)
+latent spaces가 GMM(Gaussian Mixture Model)을 따르도록 학습  
+
+#### r-GAN
+Raw point cloud GAN(Vanilla GAN을 Point Cloud에 적용)  
+![image](https://user-images.githubusercontent.com/86472107/179153208-319a7842-f309-4c57-8886-72b0f1094b79.png)
+
+#### AE의 장점
+latent space의 linearity를 사용해서 다른 두 object 사이의 interpolation 가능(의자의 다리길이 variation)  
++ - 연산을 ㅌ오해 원하는 특징을 넣거나 뺄 수 있음(팔걸이 유무)  
+partial input 으로부터 output을 얻을 수 있음
