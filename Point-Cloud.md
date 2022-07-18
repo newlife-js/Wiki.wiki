@@ -91,6 +91,43 @@ Adjacency matrix에 self loop(항등행렬)을 더함
 Degree matrix를 이용해 Adjacency matrix를 normalize함  
 ![image](https://user-images.githubusercontent.com/86472107/179435056-1b27ad5c-539b-4f1b-8f2f-f845b1c3160c.png)
 ![image](https://user-images.githubusercontent.com/86472107/179435302-7898a1af-251c-4745-a35a-a6e674cf1908.png)
+![image](https://user-images.githubusercontent.com/86472107/179435561-efb922ad-356e-44ae-b846-bc3a04c85103.png)
 
+※ Depth를 늘리면 오히려 성능이 떨어지는 문제  
+over-smoothing: 처음 layer의 정보를 잊어버리기 때문  
+-> Initial Residual + Identity Mapping 추가(GCN2)  
+![image](https://user-images.githubusercontent.com/86472107/179435994-92bd86a3-6055-42a3-bb6a-5d646c027114.png)
+
+#### GraphSAGE
+stochastic sampling + flexible aggregation(mean, pool, LSTM)  
+![image](https://user-images.githubusercontent.com/86472107/179436265-6b0203f2-3aed-45ec-8585-76d3f1bbc6ef.png)  
+![image](https://user-images.githubusercontent.com/86472107/179436321-ce8bb87f-cdb6-431e-8325-9f4b6b3bcadb.png)
+
+### PointNet + GCN
+MLP에 GCN layer를 추가  
+![image](https://user-images.githubusercontent.com/86472107/179437643-d51cc5fb-865c-4d29-bc8b-2542ce68a115.png)
+
+#### EdgeConv
+Captures local geometric structure while maintaining permutation invariance  
+layer마다 KNN을 통해 graph 관계를 dynamically update함  
+![image](https://user-images.githubusercontent.com/86472107/179438330-174cbad2-b52e-406a-a27f-fd9f7cd74307.png)  
+![image](https://user-images.githubusercontent.com/86472107/179438442-62280957-0011-42f5-8067-6f48554cdc2b.png)
+
+#### LocalSpecGCN
+Recursive clustering and pooling을 통해서 node의 수를 줄임  
+(max pooling은 정보가 제대로 보존되지 않음)  
+![image](https://user-images.githubusercontent.com/86472107/179439439-0a97e3f1-e711-417f-9b8a-d861998eaeb3.png)
+
+#### knn-GAN
+Unsupervised point cloud generation, encoding geometric relations  
+기존의 GCN은 adjacency matrix는 고정하지만, knn-GAN은 업데이트함  
+![image](https://user-images.githubusercontent.com/86472107/179446019-5fa0e84f-64ce-4077-88b3-acf4203c4903.png)
+Upsampling을 통해서 node의 개수를 늘려나감  
+
+#### Tree-GAN
+Tree-structured convolutions  
+Frechet point cloud distance metric 도입  
+Hierarchical relationship도 표현 가능(knn-GAN은 flat한 정보만 가짐)  
+![image](https://user-images.githubusercontent.com/86472107/179447594-be623930-1ecc-4354-aedf-6c1802fb42e1.png)
 
 
