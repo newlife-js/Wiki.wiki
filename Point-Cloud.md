@@ -77,3 +77,20 @@ Raw point cloud GAN(Vanilla GAN을 Point Cloud에 적용)
 latent space의 linearity를 사용해서 다른 두 object 사이의 interpolation 가능(의자의 다리길이 variation)  
 (+/-) 연산을 통해 원하는 특징을 넣거나 뺄 수 있음(팔걸이 유무)  
 partial input 으로부터 output을 얻을 수 있음
+
+## Graph Neural Networks
+Adjacency Matrix(A): node 간의 연결이 있으면 1, 아니면 0  
+Degree Matrix(D): node 별로 연결된 인접 node의 수를 대각행렬로 나타냄  
+![image](https://user-images.githubusercontent.com/86472107/179432352-3bc3bc5b-cc9e-4d02-8ffd-53ea32958787.png)  
+Laplacian Matrix(L): node들 간의 차이점을 나타내는 행렬(L = D - A )  
+![image](https://user-images.githubusercontent.com/86472107/179432608-bd365c1a-c94b-422b-bcdc-22c61ec9f5ac.png)  
+Feature Matrix(H: NxF): N=node 수, F=feature 수  
+
+### GCN(Graph Convolutional Networks)
+Adjacency matrix에 self loop(항등행렬)을 더함  
+Degree matrix를 이용해 Adjacency matrix를 normalize함  
+![image](https://user-images.githubusercontent.com/86472107/179435056-1b27ad5c-539b-4f1b-8f2f-f845b1c3160c.png)
+![image](https://user-images.githubusercontent.com/86472107/179435302-7898a1af-251c-4745-a35a-a6e674cf1908.png)
+
+
+
