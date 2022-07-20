@@ -1,6 +1,6 @@
 by 연세대학교 김선주 교수님
 
-## Color
+### Color
 - Hue: 색상
 - Value/Lightness/Brightness: 명도
 - Saturation/Chroma/Color Purity: 채도
@@ -51,3 +51,17 @@ Dead pixel을 interpolation으로 보정
 
 #### Tone mapping
 회사별로 선호하는 tone-reproduction을 진행(Non-linear mapping of RGB tones)
+
+### Low-light Image Enhancement
+빛이 아주 적을 때 플래시 없이 선명하게 찍히도록 하는 기술  
+> multiple frames을 합성  
+Motion metering: motion의 크기를 측정해서 프레임의 수와 노출 시간을 정하는 것  
+robust alignment, AWB, tone-mapping  
+![image](https://user-images.githubusercontent.com/86472107/179872385-bd8c6eea-6fbc-4178-9fa4-376da6c769b7.png)
+
+#### Motion Metering
+![image](https://user-images.githubusercontent.com/86472107/179873077-b9267274-6e3b-4a20-b284-e9013ba18282.png)  
+Downsampling된 image에 대해서 motion의 크기를 측정  
+중앙의 object에 관심이 많을 것이므로 중앙 pixel에 더 큰 weight를 줌  
+자이로 센서를 통해서 device stability도 고려하여 exposure schedule을 정함    
+
