@@ -10,13 +10,13 @@ unfair bias를 갖게 되는 경우도 많음
 
 # Adaptive Machine Learning(AML)
 ### Related Problems
-- Multi Task Learning
-다양한 task에 대해서 한 번에 학습(새로운 task에 대해서는 no)
+- Multi Task Learning  
+다양한 task에 대해서 한 번에 학습(새로운 task에 대해서는 no)  
 ![image](https://user-images.githubusercontent.com/86472107/180107157-a4b3b8ec-2f0a-4bb4-ab0c-d9359d189a51.png)
-- Transfer Learning
-새로운 task에 대해 학습(overcome forgetting에 대해서는 no, only forward transfer)
+- Transfer Learning  
+새로운 task에 대해 학습(overcome forgetting에 대해서는 no, only forward transfer)  
 ![image](https://user-images.githubusercontent.com/86472107/180107172-5674108c-78d1-49da-bdae-e6aca8e3de61.png)
-- Domnain Adaptation
+- Domnain Adaptation  
 ![image](https://user-images.githubusercontent.com/86472107/180107182-02a29ce0-5b75-4fc9-a26e-c41f6ef78be5.png)
 
 ## Continual(Lifelong) Learning
