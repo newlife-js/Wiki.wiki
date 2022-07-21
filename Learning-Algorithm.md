@@ -86,8 +86,24 @@ node-level이기 때문에 weight-level보다 적은 regularization parameters�
 task당 적은 수의 sample들을 메모리(M)에 저장  
 ![image](https://user-images.githubusercontent.com/86472107/180123107-4b1e98f3-3d8f-4275-b651-ee87c006ab64.png)
 ![image](https://user-images.githubusercontent.com/86472107/180123280-b2700fd1-65dc-4d98-a747-89f24b35f33c.png)
-g: 새로 들어온 task 데이터에서의 gradient / g_k: 이전 task 데이터에서의 gradient -> 내적이 0보다 크도록(방향이 비슷하도록)  
+g^&tilda;: 새로 들어온 task 데이터에서의 gradient / g_k: 이전 task 데이터에서의 gradient -> 내적이 0보다 크도록(방향이 비슷하도록)  
 ![image](https://user-images.githubusercontent.com/86472107/180123398-008be53e-7a8d-4820-8298-6f80e48448fd.png)
+
+※ GEM은 연산과 메모리 cost가 큼
+
+#### Averaged GEM(A-GEM)
+지나간 task들의 평균 episodic memory loss를 constraint로 사용  
+![image](https://user-images.githubusercontent.com/86472107/180130870-3bbe6acf-d62a-4dd9-85c2-e6c420d64786.png)
+-> GEM보다 훨씬 좋은 연산/메모리 efficiency  
+
+※ (A-)GEM은 데이터 자체가 아니라 데이터의 loss의 gradient를 사용하기 때문에 actual data의 정보를 저장하는 효용이 떨어짐  
+
+#### Experience Replay(ER)
+Directly train on the examples stored in a memory
+새로운 데이터 batch(g)만큼을 memory로부터 batch(g_ref)를 뽑아서(doubled minibatch) gradient를 구해서 parameter update  
+![image](https://user-images.githubusercontent.com/86472107/180131550-a6f93686-9c6b-4f00-81d0-2bdb30aec493.png)
+
+
 
 
 
