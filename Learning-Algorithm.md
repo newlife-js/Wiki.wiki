@@ -81,7 +81,7 @@ Node-level regularizations based on group sparse norms
 ![image](https://user-images.githubusercontent.com/86472107/180121634-b5ad91b6-94e5-4d93-84f9-492a3402eea8.png)
 node-level이기 때문에 weight-level보다 적은 regularization parameters만 사용  
 
-### Replay-memory based
+### Replay Memory-based
 #### Gradient episodic memory(GEM)
 task당 적은 수의 sample들을 메모리(M)에 저장  
 ![image](https://user-images.githubusercontent.com/86472107/180123107-4b1e98f3-3d8f-4275-b651-ee87c006ab64.png)
@@ -103,8 +103,38 @@ Directly train on the examples stored in a memory
 새로운 데이터 batch(g)만큼을 memory로부터 batch(g_ref)를 뽑아서(doubled minibatch) gradient를 구해서 parameter update  
 ![image](https://user-images.githubusercontent.com/86472107/180131550-a6f93686-9c6b-4f00-81d0-2bdb30aec493.png)
 
+### Parameter Isolation-based
+regularization, memory-based는 fixed model capacity(memory size)만을 고려  
+새로운 task에는 추가적인 neural resources를 할당  
 
+#### Progressive Neural Networks(PNN)
+기존의 NN(column)은 freeze하고, 새로운 NN을 확장하여 과거 column으로부터 hidden activation을 받음  
+![image](https://user-images.githubusercontent.com/86472107/180132499-a26b2a16-9e7b-43d1-af83-e300884f84b7.png)
 
+※ task가 커지면 model도 너무 커짐  
+
+#### Dynamically Expandable Networks(DEN)
+필요할 때만 NN을 확장(selectively utilize prior knowledge)  
+기존의 NN으로 새로운 task에 대해 학습을 해보고,  
+loss가 기준 이상 크면 node를 추가한 후 다시 학습   
+이전 step에서의 파라미터와 비슷한 지를 확인해서 split&duplicate 과정도 거침  
+![image](https://user-images.githubusercontent.com/86472107/180133076-589615ed-7599-4854-9d90-7a159cfc8e64.png)  
+![image](https://user-images.githubusercontent.com/86472107/180133099-a3813a0e-cca6-43f3-b601-4f03f44cd091.png)  
+![image](https://user-images.githubusercontent.com/86472107/180133270-0ea4dde8-a4ad-4804-8f4a-f29fb9b2ef39.png)  
+
+#### Piggyback
+task별로 다른 binary mask를 학습해서 task마다 적용하도록  
+![image](https://user-images.githubusercontent.com/86472107/180134368-d1a6b4d1-64a1-438d-836a-7756229d5237.png)
+
+#### Compacting, Picking and Growing(CPG)
+DEN과 Piggyback을 합침  
+- compacting: model을 압축  
+![image](https://user-images.githubusercontent.com/86472107/180135624-248b5b63-09c9-4f64-9b7f-93bd0ca792c3.png)
+- picking: 새로운 task에 대해서 binary mask를 학습  
+새로운 task에 필요한 parameter는 기존 parameter에서 masking된 부분에 채워 넣고, 공통으로 사용할 parameter는 같이 사용  
+![image](https://user-images.githubusercontent.com/86472107/180135931-5b43d016-c59a-48a4-848a-af4a9c118e9d.png)
+- growing: 필요할 때 model capacity를 늘림  
+![image](https://user-images.githubusercontent.com/86472107/180136073-65af0040-e5bd-4c3e-83d8-6b0fa3640eca.png)
 
 
 ## Meta Learning
