@@ -19,10 +19,34 @@ unfair bias를 갖게 되는 경우도 많음
 - Domnain Adaptation
 ![image](https://user-images.githubusercontent.com/86472107/180107182-02a29ce0-5b75-4fc9-a26e-c41f6ef78be5.png)
 
-## Continual Learning
+## Continual(Lifelong) Learning
 Multi-task & Sequential learning  
 새로운 테스트 데이터(good forward transfer)와 이전 데이터(overcome catastrophic forgetting) 모두 잘 처리해야 함  
 ![image](https://user-images.githubusercontent.com/86472107/180106561-f838c09f-09c5-45a0-885e-2009b6f8fa0d.png)  
+
+- Task-incremental learning(Task-IL): 어떤 task인지 주어졌을 때 0/1 판별  
+- Doomain-incremental learning(Domain-IL): 어떤 task인지 주어지지 않고 0/1 중에 하나만 고르도록  
+- Class-incremental learning(Class-IL): 모든 task에 속하는 class(0~9) 판별  
+![image](https://user-images.githubusercontent.com/86472107/180108132-f3f2244e-39af-4504-b998-058d5386d712.png)
+
+#### Plasticity-Stability Dilemma
+- Plasticity(forward transfer): 새로운 task를 학습하기 위해 parameter가 잘 변경되어야(plastic) 함  
+- Stability(overcome catastrophic forgetting): fine-tuning이 이전 데이터에 대해서도 잘 작동(not forget)해야 함  
+
+#### Additional requirements
+- scalable(task 종류가 많아질 수 있음)
+- positive backward transfer(이미 학습한 task가 들어왔을 때 더 빠르게 학습)
+- learn without task label(task boundary가 주어지지 않은 경우에도 잘 작동)
+
+#### Common approach
+- Regularization: identify important weights for each task
+- Parameter isolation: expand the network for a new task
+- Memory replay: store and generate past task data
+![image](https://user-images.githubusercontent.com/86472107/180108976-92ffd54c-aa75-4a28-aaaf-c7c771b78861.png)
+
+### Regularization-based
+
+
 
 ## Meta Learning
 새로운 데이터가 들어왔을 때 적은 데이터로도 빠르게 학습할 수 있도록  
