@@ -45,6 +45,49 @@ Multi-task & Sequential learning
 ![image](https://user-images.githubusercontent.com/86472107/180108976-92ffd54c-aa75-4a28-aaaf-c7c771b78861.png)
 
 ### Regularization-based
+Identify which nodes/weights are important for each task  
+Put high regularization to the important nodes/weights  
+Mainly focus on the stability  
+![image](https://user-images.githubusercontent.com/86472107/180110964-176e025c-d6dc-4ab4-bc00-ec284a1738d1.png)
+
+#### Elastic Weight Consolidation(EWC)
+- single task case  
+![image](https://user-images.githubusercontent.com/86472107/180112124-9f25d24a-21bf-4169-ad5a-7d5f0c71325f.png)  
+p(&theta;|D) = p(D|&theta;)P(&theta) / p(D), p(D)는 control할 수 없음..  
+-> two tasks  
+task1 학습하고 난 정보를 prior로(regularizer로) 사용  
+![image](https://user-images.githubusercontent.com/86472107/180112070-7a037189-a40d-462f-b6ae-bfc9ef1cbb44.png)
+
+■ Laplace Approximation  
+p(&theta;|D)을 Gaussian distribution으로 근사(최빈값을 mean으로, covariance는 Fisher Information Matrix로 구함)  
+![image](https://user-images.githubusercontent.com/86472107/180113679-383384c0-7f4b-4179-a69a-a3af240ea6e5.png)
+![image](https://user-images.githubusercontent.com/86472107/180114279-e5029128-d46f-4a56-8114-0c1e49e75bbc.png)  
+![image](https://user-images.githubusercontent.com/86472107/180115344-8756184b-d6de-4f2c-b7a5-35bb6cc4cd8f.png)
+
+※ Synaptic Intelligence(SI)  
+![image](https://user-images.githubusercontent.com/86472107/180116889-10c7cfef-e70a-4f47-973c-ecf5aa0fa039.png)
+
+#### Variational Continual Learning(VCL)
+EWC처럼 &theta;의 point estimate를 구하는 것이 아니라, &theta;의 distribution(q_t)을 구함  
+![image](https://user-images.githubusercontent.com/86472107/180118847-ce9a45db-ef79-4724-9652-8550368e74f0.png)  
+Use a tractable distibution q_t(&theta;) to approximate p(&theta|D_1:t)  
+Maximize ELBO(Evidence Lower Bound)  
+![image](https://user-images.githubusercontent.com/86472107/180119385-bf3162af-c2a0-4dc7-845e-ef546a26c5ef.png)  
+![image](https://user-images.githubusercontent.com/86472107/180120426-e76b2a3c-72b9-4500-aed2-3fc300a9557d.png)
+
+#### Adaptive Group Sparsity based CL(AGS-CL)
+Node-based importance measure & regularization  
+Node-level regularizations based on group sparse norms  
+![image](https://user-images.githubusercontent.com/86472107/180121634-b5ad91b6-94e5-4d93-84f9-492a3402eea8.png)
+node-level이기 때문에 weight-level보다 적은 regularization parameters만 사용  
+
+### Replay-memory based
+#### Gradient episodic memory(GEM)
+task당 적은 수의 sample들을 메모리(M)에 저장  
+![image](https://user-images.githubusercontent.com/86472107/180123107-4b1e98f3-3d8f-4275-b651-ee87c006ab64.png)
+![image](https://user-images.githubusercontent.com/86472107/180123280-b2700fd1-65dc-4d98-a747-89f24b35f33c.png)
+g: 새로 들어온 task 데이터에서의 gradient / g_k: 이전 task 데이터에서의 gradient -> 내적이 0보다 크도록(방향이 비슷하도록)  
+![image](https://user-images.githubusercontent.com/86472107/180123398-008be53e-7a8d-4820-8298-6f80e48448fd.png)
 
 
 
