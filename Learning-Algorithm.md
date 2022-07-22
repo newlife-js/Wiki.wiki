@@ -186,3 +186,18 @@ initial &theta;를 잘 찾아 놓으면 adaptation이 쉬워짐
 ![image](https://user-images.githubusercontent.com/86472107/180354365-57e69e0a-2462-43cf-85ad-749f437eaf69.png)
 
 ※ First Order MAML(FOMAML): backward pass의 Hessian matrix를 0으로 해서 연산을 간편화해 근사  
+
+### Metric-based
+second-order optimization 없이 학습하기 위해 non-parameteric learners를 사용  
+meta-test에서는 K-NN과 같은 non-parameteric method를 사용 / meta-train에서는 parameteric method 사용  
+
+#### Matching Networks
+![image](https://user-images.githubusercontent.com/86472107/180365874-14447be3-c17c-4fba-86c4-cdb599632018.png)
+![image](https://user-images.githubusercontent.com/86472107/180366008-d1a3f661-cc78-4713-b1ce-6fdca2815025.png)
+![image](https://user-images.githubusercontent.com/86472107/180366052-7f4b5217-0883-47d7-881f-0393b9fe2e3c.png)
+
+#### Prototypical Njetworks
+![image](https://user-images.githubusercontent.com/86472107/180367991-00bd950b-90bc-4be6-9fdc-3987397e0d3e.png)
+Euclian distance로 prototype과 test data의 차이를 계산  
+
+
