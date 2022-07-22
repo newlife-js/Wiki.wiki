@@ -158,5 +158,31 @@ task distribution에 대해 loss function이 가장 작아지는 model(f)을 구
 Omniglot 데이터셋 사용(5-way, 10-shot -> episode당 50 samples)  
 ##### Neural Turing Machine(NTM)
 ![image](https://user-images.githubusercontent.com/86472107/180345126-e6adc268-aec2-40bb-b9dc-c207376a4df7.png)
+Memory에 저장된 값들과 controller key의 cosine similarity softmax 확률을 weight로 사용하여 read  
+가장 적게 쓰이는(LRUA) 메모리 위치에 업데이트  
+![image](https://user-images.githubusercontent.com/86472107/180345876-cc83e147-2acf-4b72-bfd1-2f628cc543ca.png)
+![image](https://user-images.githubusercontent.com/86472107/180346266-eb56de93-2baf-4117-8ddf-d4ea6b5baba6.png)
+controller로는 LSTM을 사용하여 set이 아닌 연속된 데이터를 input으로 받음  
+x에 대한 label(y)은 1씩 offset으로 시간차를 주고 input으로 넣어줌(정답인지 아닌지를 다음 LSTM cell에서 정보를 저장)    
+
+#### Simple Neural Attentive Meta-Learner(SNAIL)  
+![image](https://user-images.githubusercontent.com/86472107/180348276-0b347f72-405f-45cf-8560-eaf236952203.png)
+
+#### Conditional Neural Processes(CNP)
+MANN과 SNAIL은 input을 sequence로 받기 때문에 input의 순서가 영향을 미침  
+-> set 형태로 input을 줌  
+![image](https://user-images.githubusercontent.com/86472107/180349344-b2f77b49-c673-4692-860f-5f0ea1080864.png)
+embedding function과 classifier를 학습  
+![image](https://user-images.githubusercontent.com/86472107/180349423-de26d27c-8ae5-44c3-9288-75502e72ddf9.png)
 
 
+### Optimization-based
+pre-trained model에 fine-tuning을 해서 adaptation하는 방법  
+#### Model-Agnostic Meta-Learning(MAML)
+![image](https://user-images.githubusercontent.com/86472107/180351902-848130a1-1241-4224-a1e6-6847a73f8364.png)
+few shot만으로도 initial &theta;를 찾을 수 있도록 여러 task의 파라미터로 gradient descent update를 해 줌  
+initial &theta;를 잘 찾아 놓으면 adaptation이 쉬워짐  
+![image](https://user-images.githubusercontent.com/86472107/180352272-a21a40a7-19b6-4f87-a8f9-f29d5c17437d.png)
+![image](https://user-images.githubusercontent.com/86472107/180354365-57e69e0a-2462-43cf-85ad-749f437eaf69.png)
+
+※ First Order MAML(FOMAML): backward pass의 Hessian matrix를 0으로 해서 연산을 간편화해 근사  
