@@ -141,3 +141,22 @@ DEN과 Piggyback을 합침
 새로운 데이터가 들어왔을 때 적은 데이터로도 빠르게 학습할 수 있도록  
 ![image](https://user-images.githubusercontent.com/86472107/180106854-11d4f483-c038-4902-a478-333057529208.png)
 
+여러 task들 간에 shared structure(유사성)가 있다고 가정  
+![image](https://user-images.githubusercontent.com/86472107/180337788-9c7f75b8-97b7-47e9-a367-9be480e7ed1b.png)  
+p(T): Task들의 distribution  
+
+■ 문제 정의: 적은 training samples로부터 test samples를 예측
+예) Few-shot classification  
+여러 task에 대한 training/trest dataset을 포함하는 Meta-training dataset이 존재  
+![image](https://user-images.githubusercont ent.com/86472107/180339289-fce380f2-c5af-4a26-ad2a-e59c7e01d3f0.png)
+
+### Model-based
+![image](https://user-images.githubusercontent.com/86472107/180340538-48ee4a60-45f2-4e49-b5b9-d829d15fcfcc.png)
+task distribution에 대해 loss function이 가장 작아지는 model(f)을 구하는 것
+
+#### Memory-Augmented Neural Networks(MANN)
+Omniglot 데이터셋 사용(5-way, 10-shot -> episode당 50 samples)  
+##### Neural Turing Machine(NTM)
+![image](https://user-images.githubusercontent.com/86472107/180345126-e6adc268-aec2-40bb-b9dc-c207376a4df7.png)
+
+
