@@ -26,15 +26,19 @@ L2, L1, Dropout, Data augmentation, Early stopping 등
 labelling이 필요한 데이터 중 정보량이 많은 데이터를 선택  
 
 
-## Few-shot learning
-
-## Semi-supervised learning
-
-## Active learning
-
-
 # Continual Learning
-## Life-long learning
+## Lifelong learning
+### NELL(Never Ending Language Learner)
+매일매일 추가되는 web의 knowledge base(ontology) 학습  
+
+### NEIL(Never Ending Image Learning)
+Web image understanding problem  
+시간이 흐르면서 추가되는 이미지들을 classification/detection 할 수 있도록  
 
 ## Class incremental learning
+시간이 흐르면서 판별해야 하는 class가 늘어남
+![image](https://user-images.githubusercontent.com/86472107/180707906-9ee0414e-4e99-420f-b883-a0e522529229.png)
+
+※ Catastrophic forgetting: 새로운 task에 대한 학습을 하면 이전 학습한 내용을 잊어버리는 것  
+
 
