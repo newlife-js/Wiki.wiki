@@ -41,4 +41,9 @@ Web image understanding problem
 
 ※ Catastrophic forgetting: 새로운 task에 대한 학습을 하면 이전 학습한 내용을 잊어버리는 것  
 
-
+### GDumb
+Memory-based method  
+![image](https://user-images.githubusercontent.com/86472107/180716117-ca35ad1e-2302-49eb-b33f-567c005437fc.png)  
+- Greedy Balancing Sampler: data를 sampling해서 메모리에 저장(메모리가 다 차 있으면, 가장 많은 비율을 차지하는 class의 데이터를 랜덤으로 삭제)  
+- Dumb Learner: sampling된 데이터로 학습  
+![image](https://user-images.githubusercontent.com/86472107/180716094-f0cba160-a786-4b7f-8025-f8f93fcf4144.png)
