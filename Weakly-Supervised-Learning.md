@@ -1,6 +1,6 @@
 by 연세대학교 최종현 교수님
 
-# Weekly Supervised Learning
+# Weakly Supervised Learning
 적은 수의 데이터로 학습  
 ### Inductive biases  
 학습에 없었던 데이터에 대한 추론을 잘하기 위해 추가한 가정, regularizer와 같은 bias를 사용  
