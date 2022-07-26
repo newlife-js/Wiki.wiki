@@ -87,3 +87,13 @@ binary conv는 floating point conv에 비해 값이 너무 큰 경우가 있음
 ![image](https://user-images.githubusercontent.com/86472107/180913446-86a1151a-8f6a-488a-9890-cc48cf6afc84.png)  
 output이 작은 conv는 그냥 0으로 만들어 버림  
 
+# Multi-modal visual recognition
+### Challenges
+- representation: 여러 modality을 어떻게 같이 representation할 건지
+- alignment: modality 간의 관계를 어떻게 나타낼 건지
+- fusion: 여러 modality의 정보를 어떻게 합칠 건지
+- translation: 한 modality의 정보를 어떻게 변환하여 다른 modality에 전달할 건지
+
+### Natural Language Video Localization(NLVL)
+query의 내용을 담은 video 장면을 찾는 것  
+![image](https://user-images.githubusercontent.com/86472107/180932076-7f833f37-60bd-494d-9b82-1f2eb14c852f.png)
