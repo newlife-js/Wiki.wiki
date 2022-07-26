@@ -63,3 +63,27 @@ Memory-based method
 ![image](https://user-images.githubusercontent.com/86472107/180902298-e93e62a1-1efc-46db-ba11-b721cdd5c963.png)
 - CLIB: sample-wise importance가 큰 sample들로 dataset 구성  
 ![image](https://user-images.githubusercontent.com/86472107/180904235-ecc878ef-ea15-422c-b2ae-1c1535114788.png)
+
+# Efficient AI
+다양한 기기(스마트폰, TV, AI스피커 등)에 AI를 적용하기 위해 model을 작게 만들 필요가 있음  
+model의 parameter를 줄이거나, precision을 낮춤  
+### Weight Quantization
+NN parameter가 full precision일 필요가 있을까?  
+single precision이 double precision보다 더 빠르고 때때로 accuracy도 높음  
+weight를 discrete values로 clustering
+
+#### Extreme Quantization
+weight를 Binarization(Binary Neural Network)  
+![image](https://user-images.githubusercontent.com/86472107/180910446-dfc406ab-3a27-4f9e-b122-d14f7fc88a8b.png)
+
+- ResNet block 구조를 변경해서 성능 올림  
+![image](https://user-images.githubusercontent.com/86472107/180911233-3995e16b-1c05-4dc4-98e1-f1e167d99ff1.png)
+
+- gradient vanishing을 해결하기 위해 cell template을 변경(residual connection)  
+![image](https://user-images.githubusercontent.com/86472107/180913180-94c8bdb5-ee90-422c-ac4a-da96c32d2268.png)
+
+- zeroise layer 도입  
+binary conv는 floating point conv에 비해 값이 너무 큰 경우가 있음  
+![image](https://user-images.githubusercontent.com/86472107/180913446-86a1151a-8f6a-488a-9890-cc48cf6afc84.png)  
+output이 작은 conv는 그냥 0으로 만들어 버림  
+
