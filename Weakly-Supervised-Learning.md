@@ -47,3 +47,19 @@ Memory-based method
 - Greedy Balancing Sampler: data를 sampling해서 메모리에 저장(메모리가 다 차 있으면, 가장 많은 비율을 차지하는 class의 데이터를 랜덤으로 삭제)  
 - Dumb Learner: sampling된 데이터로 학습  
 ![image](https://user-images.githubusercontent.com/86472107/180716094-f0cba160-a786-4b7f-8025-f8f93fcf4144.png)
+
+#### Data Subsets Set-up
+- Disjoint: task별로 해당 task에 대한 데이터만 training에 포함  
+![image](https://user-images.githubusercontent.com/86472107/180899643-921a4bfc-51e1-43a5-905c-840f1cbbecd9.png)  
+- Blurry: 첫 task부터 모든 class가 training에 포함  
+![image](https://user-images.githubusercontent.com/86472107/180899696-63f16078-9920-4125-8963-a0363076c739.png)  
+
+#### Sampling 방법
+- Greedy balance sampler: 클래스별로 data 수가 같도록 sampling  
+- Cumulative likelihood: class의 knowledge를 best preserving하도록 likelihood라는 metric을 사용  
+  likelihood가 크면 전형적인 sample, 작으면 outlier -> likelihood가 작은 것부터 큰 것까지 모두 포함되도록 sampling  
+![image](https://user-images.githubusercontent.com/86472107/180901554-5643c3ee-9582-4496-bdc8-683216a2e987.png)
+- Classification uncertainty under transformations: sample에 transform을 가해서 sample에 추가  
+![image](https://user-images.githubusercontent.com/86472107/180902298-e93e62a1-1efc-46db-ba11-b721cdd5c963.png)
+- CLIB: sample-wise importance가 큰 sample들로 dataset 구성  
+![image](https://user-images.githubusercontent.com/86472107/180904235-ecc878ef-ea15-422c-b2ae-1c1535114788.png)
