@@ -15,3 +15,26 @@ by KAIST 서민준 교수님
 - Multi-hop reasoning(여러 개의 documnet에서 supporting fact를 찾아야지만 답을 찾을 수 있는 경우)  
 
 ※ KorQuAD: 질의응답/기계독해 한국어 데이터셋  
+
+### Extraction-based MRC
+#### Metric
+- Exact Match Score: GT와 character가 같으면 1, 아니면 0
+- F1 score: GT와의 token overlap을 F1으로 계산  
+![image](https://user-images.githubusercontent.com/86472107/181143651-f4085525-2e67-499e-be4d-3272f6c295a0.png)
+
+#### Preprocessing
+- Context와 Question을 concatenation  
+- Tokenization + Special Token(CLS, SEP, UNK, PAD 등)  
+- Attention mask: 입력 sequence에서 필요한 정보가 있는 부분을 1로, 아닌 부분을 0으로(PAD, 질문 등)  
+- 정답 token의 위치 표현  
+- 출력 레이어 구성  
+![image](https://user-images.githubusercontent.com/86472107/181145402-499fda0c-4705-4282-8a26-83db68484327.png)
+
+#### Pre-training & Fine-tuning
+BERT로 Contextualized Embedding을 구성(pre-training)  
+각 토큰이 답의 시작 토큰일 확률 / 끝 토큰일 확률을 출력하도록 classification(fine-tuning)  
+
+#### Post-processing
+- 불가능한 답 제거하기(end가 start보다 앞에 잇는 경우, position이 context에 속하지 않는 경우 등)  
+- score(logit)이 가장 큰 예측을 출력  
+
