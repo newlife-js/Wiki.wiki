@@ -1,0 +1,17 @@
+by KAIST 서민준 교수님
+
+# Machine Reading Comprehension(MRC)
+주어진 지문을 이해하고, 주어진 질의의 답변을 추론하는 문제  
+
+### MRC Datasets 종류
+- Extractive Answer Datasets: 질의에 대한 답이 항상 주어진 지문의 segment(span)로 존재  
+(지문에 해당 단어가 그대로 존재하는 경우)  
+- Descriptive/Narrative Answer Datasets: 답이 지문 내에서 추출한 span이 아닌, 질의를 보고 생성된 sentence(free-form)의 형태  
+- Multiple-choice Datasets: 질의에 대한 답을 여러 개의 answer candidates 중 하나로 고르는 형태  
+
+#### Challenges
+- 단어들의 구성이 유사하지는 않지만 동일한 의미를 가지는 경우  
+- 답이 지문에 없는 경우  
+- Multi-hop reasoning(여러 개의 documnet에서 supporting fact를 찾아야지만 답을 찾을 수 있는 경우)  
+
+※ KorQuAD: 질의응답/기계독해 한국어 데이터셋  
