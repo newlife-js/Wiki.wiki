@@ -19,5 +19,6 @@
   * [Image Processing(07.19 ~ 07.20)](https://github.com/newlife-js/Wiki/wiki/Image-Processing)
   * [Learning Algorithm(07.21 ~ 07.22)](https://github.com/newlife-js/Wiki/wiki/Learning-Algorithm)
   * [Weakly Supervised Learning(07.25 ~ 07.26)](https://github.com/newlife-js/Wiki/wiki/Weakly-Supervised-Learning)
+  * [Machine Reading Comprehension(07.27 ~ 07.28)](https://github.com/newlife-js/Wiki/wiki/Machine-Reading-Comprehension)
 
 * [브레인스토밍](https://github.com/newlife-js/Wiki/wiki/%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D(%ED%98%84%EC%97%85%EA%B3%BC%EC%A0%9C))
