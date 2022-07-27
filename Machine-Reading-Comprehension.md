@@ -1,6 +1,6 @@
 by KAIST 서민준 교수님
 
-# Machine Reading Comprehension(MRC)
+## Machine Reading Comprehension(MRC)
 주어진 지문을 이해하고, 주어진 질의의 답변을 추론하는 문제  
 
 ### MRC Datasets 종류
