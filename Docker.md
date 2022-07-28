@@ -16,7 +16,7 @@ VM은 호스트 OS 위에 별도의 OS를 설치
 ※ 도커는 리눅스 위에서만 돌아가며, 윈도우용 도커도 linux 머신 위에서 구동되는 구조.
 컨테이너들은 호스트 OS의 커널을 공유하며, OS의 주변부만 각자 가지고 동작  
 
-### 이미지
+### 이미지(image)
 컨테이너를 만드는 빵틀, 설계도 역할  
 도커 허브(https://hub.docker.com)에서 이미지를 내려받을 수 있고, 개조한 이미지를 올릴 수 있음  
 비공개 레지스트리도 사용할 수 있음  
@@ -53,7 +53,7 @@ docker tag 이미지_이름 레지스트리_주소/리포지토리_이름:버전
 docker push 레지스트리_주소/리포지토리_이름:버전
 ```
 
-### 컨테이너
+### 컨테이너(container)
 이미지로 복제해낸 격리된 프로그램 환경  
 
 #### 명령어
@@ -81,5 +81,49 @@ commit 컨테이너_이름 이미지_이름: 컨테이너를 이미지로 변환
 -i(interactive) : 컨테이너에 터미널 연결  
 -t(tty): 특수 키 사용 가능하도록  
 
-### 네트워크
+### 네트워크(network)
 컨테이너 간 연결을 위해서는 네트워크를 만들어서 연결해줘야 함  
+
+#### 명령어
+[참고](https://www.daleseo.com/docker-networks/)
+```
+docker network 하위_커맨드 [옵션]  
+
+create 네트워크_이름: 네트워크 생성
+inspect 네트워크_이름: 네트워크 상세 정보 확인
+connect 컨테이너_이름: 네트워크를 컨테이너에 연결  
+disconnect 컨테이너_이름: 네트워크와 컨테이너 연결 끊음
+ls, prune, rm
+```
+※ docker run 시 컨테이너와 연결 방법(MySQL 예시)  
+```
+docker run --name 컨테이너_이름 -dit --net=네트워크_이름 -e MYSQL_ROOT_PASSWORD=MySQL_루트_패스워드 -e MYSQL_DATABASE=데이터베이스_이름 -e MYSQL_USER=MySQL_사용자이름 -e MYSQL_PASSWORD=MySQL_패스워드 mysql
+```
+
+### 볼륨(volume)
+스토리지의 한 영역을 분할한 것  
+컨테이너 내의 데이터는 컨테이너가 삭제되면 사라짐, 영속적인 데이터 관리를 위해서 볼륨을 사용할 수 있음  
+
+#### 볼륨 마운트 vs 바인드 마운트
+- 볼륨 마운트: 도커 엔진 위에 볼륨을 생성하여 컨테이너와 연결  
+컨테이너를 경유하지 않고는 볼륨에 직접 접근할 수 없음  
+```
+docker run ~~~ -v 볼륨_이름:컨테이너_마운트_경로
+```
+- 바인드 마운트: 호스트 OS에 있는 디렉터리와 컨테이너를 연결  
+컨테이너 밖에서도 직접 접근 가능  
+```
+docker run ~~~ -v 스토리지_실제_경로:컨테이너_마운트_경로
+```
+
+#### 명령어
+````
+docker volume 하위_명령어 [옵션]
+
+create, inspect, ls, prune, rm
+```
+
+※ 볼륨 백업 방법  
+```
+docker run --rm -v 볼륨명:/source -v 백업_저장_폴더명:/target busybox(리눅스 os 이미지) tar cvzf /sake/백업파일이름.tar.gz -C /source
+```
