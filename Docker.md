@@ -127,3 +127,42 @@ create, inspect, ls, prune, rm
 ```
 docker run --rm -v 볼륨명:/source -v 백업_저장_폴더명:/target busybox(리눅스 os 이미지) tar cvzf /sake/백업파일이름.tar.gz -C /source
 ```
+
+## 도커 컴포즈(compose)
+시스템 구축과 관련된 명령어를 하나의 텍스트 파일로 만들어, 한번에 시스템 전체를 실행하고 종료와 폐기까지 할 수 있는 도구  
+네트워크와 볼륨까지 만들 수 있음  
+#### 설치
+파이썬으로 작성된 프로그램이기 때문에 파이썬 런타임이 필요  
+```
+apt install -y python3 python3-pip
+pip install docker-compose
+```
+
+#### 사용
+원하는 폴더에 docker-compose.yml 파일을 만들어 사용(폴더 당 하나만 가능)
+```
+@ docker-compose.yml
+
+version: 버전
+services: 컨테이너 관련 정보
+networks: 네트워크 관련 정보
+volumnes: 볼륨 관련 정보
+```
+예시  
+```
+version: "3.9"  # optional since v1.27.0
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000"
+    volumes:
+      - .:/code
+      - logvolume01:/var/log
+    links:
+      - redis
+  redis:
+    image: redis
+volumes:
+  logvolume01: {}
+```
