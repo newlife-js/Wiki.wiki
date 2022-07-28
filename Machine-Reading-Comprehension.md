@@ -92,3 +92,44 @@ search space를 줄여 속도 개선(clustering + inverted file)
 inverted file: 각 cluster의 위치와 이에 속하는 vector들의 정보
 
 ※ FAISS: Facebook에서 만든 efficient similarity search 라이브러리  
+
+
+## Open-Domain Question Answering(ODQA)
+Open-domain: supporting evidence가 존재하지 않는 질문에 대해 답을 함  
+web이나 wiki에서 정보를 찾아서 답을 하는 문제  
+![image](https://user-images.githubusercontent.com/86472107/181428456-c4939cb8-218e-4344-ae9f-5d85c647c8c4.png)
+
+### Retriever-Reader Approach
+Retriever: 데이터베이스에서 관련 문서를 검색  
+Reader: 검색된 문서에서 질문에 해당하는 답을 찾아냄  
+
+- knowledge source: 구조화되지 않은 문서로 이루어진 corpus(위키피디아 등)  
+- Distant supervision: 질문-답변만 있는 데이터셋에서 MRC 학습 데이터 만듦
+
+#### 추론
+retriever가 질문과 가장 관련성 높은 5개 문서 출력  
+reader는 5개 문서를 읽고 답변을 예측  
+답변 중 가장 score가 높은 것을 최종 답으로 사용  
+
+### Reducing Bias
+training에 SQuAD처럼 context에 무조건 답이 있는 데이터만 존재한다면...  
+training의 주제와 text의 주제가 많이 다르다면...  
+
+- train negative examples: 훈련할 때 잘못된 예시도 보여줌  
+corpus 내에서 랜덤하게 뽑기, 좀 더 헷갈리는 negative 샘플 뽑기
+
+- add [no answer] bias: 입력 시퀀스에 1개 토큰을 더해서, start-end 확률이 해당 토큰을 가리키면 no answer을 출력하도록  
+
+#### Anotation Bias
+데이터 제작 단계에서의 bias  
+질문을 하는 사람이 답을 알고 있기 때문에 질문과 evidence 문단 사이에 많은 단어가 겹치는 bias 발생  
+학습 데이터의 분포 자체가 bias(유명한 wiki, article 등..)  
+
+### Closed-book QA
+대량의 지식 소스를 기반으로 사전학습된 언어 모델이 그 지식을 기억하고 있을 것이라 가정  
+search 과정 없이 바로 정답 생성  
+
+#### T5(Text-to-Text Format)
+input에 task 정의가 같이 들어감  
+![image](https://user-images.githubusercontent.com/86472107/181434460-7bbcd783-de0d-4778-aeac-deb9db961459.png)
+T5에 QA를 fine-tuning 적용했더니 잘 하더라..  
