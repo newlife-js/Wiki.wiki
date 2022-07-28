@@ -141,6 +141,10 @@ pip install docker-compose
 #### 사용
 원하는 폴더에 docker-compose.yml 파일을 만들어 사용(폴더 당 하나만 가능)
 ```
+docker-compose -f compose_파일경로 up 옵션 : 생성 및 실행
+docker-compose -f compose_파일경로 down 옵션 : 종료 및 삭제
+stop, start, ps 등등
+
 @ docker-compose.yml
 
 version: 버전
