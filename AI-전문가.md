@@ -12,9 +12,9 @@
   * [자연어 처리(06.21, 06.27 ~ 07.02)](https://github.com/newlife-js/Wiki/wiki/%EC%9E%90%EC%97%B0%EC%96%B4-%EC%B2%98%EB%A6%AC)
   * [음성 인식(06.22 ~ 06.24)](https://github.com/newlife-js/Wiki/wiki/%EC%9D%8C%EC%84%B1-%EC%9D%B8%EC%8B%9D)
   * [감성 분석(07.05 ~ 07.06)](https://github.com/newlife-js/Wiki/wiki/Sentiment-Analysis)
-  * [Machine Reading Comprehension(07.27 ~ 07.28)](https://github.com/newlife-js/Wiki/wiki/Machine-Reading-Comprehension)
   * [Learning Algorithm(07.21 ~ 07.22)](https://github.com/newlife-js/Wiki/wiki/Learning-Algorithm)
   * [Weakly Supervised Learning(07.25 ~ 07.26)](https://github.com/newlife-js/Wiki/wiki/Weakly-Supervised-Learning)
+  * [Machine Reading Comprehension(07.27 ~ 07.28)](https://github.com/newlife-js/Wiki/wiki/Machine-Reading-Comprehension)
 * 비전
   * [Object Detection(07.07 ~ 07.08)](https://github.com/newlife-js/Wiki/wiki/Object-Detection)
   * [Semantic Segmentation(07.11 ~ 07.12)](https://github.com/newlife-js/Wiki/wiki/Semantic-Segmentation)
