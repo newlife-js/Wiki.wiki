@@ -80,3 +80,15 @@ term 간의 유사성을 고려하지 못함
 
 ■ Objective function: Positive passage에 대한 negative log likelihood loss  
 ![image](https://user-images.githubusercontent.com/86472107/181398812-d27eb502-e5c3-404f-bfd4-71de2b1232be.png)
+
+#### MIPS(Maximum Inner Product search)
+내적이 가장 큰(유사성이 큰) vector를 찾는 것  
+모든 passage embedding에 대해서 내적 구하는(brute-force) 것은 매우 비효율적  
+- compression: Scalar Quantization(SQ)  
+vector를 압축하여 메모리 절약(4byte float -> 1byte unsigned integer)  
+- pruning: Inverted File(IVF)  
+search space를 줄여 속도 개선(clustering + inverted file)  
+전체 vector space를 k개의 cluster로 나누고 그 안에서 search  
+inverted file: 각 cluster의 위치와 이에 속하는 vector들의 정보
+
+※ FAISS: Facebook에서 만든 efficient similarity search 라이브러리  
