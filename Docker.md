@@ -117,7 +117,7 @@ docker run ~~~ -v 스토리지_실제_경로:컨테이너_마운트_경로
 ```
 
 #### 명령어
-````
+```
 docker volume 하위_명령어 [옵션]
 
 create, inspect, ls, prune, rm
