@@ -59,4 +59,24 @@ IDF: log(document 수 / 단어가 등장한 document의 수)
 ※ BM25: TF-IDF를 바탕으로 문서의 길이까지 고려한 scoring  
 ![image](https://user-images.githubusercontent.com/86472107/181175393-290c5e3a-c8a2-4d42-9659-149847b71278.png)
 
+#### 한계
+차원의 수가 매우 큼  
+대부분의 element가 0으로 구성되어 비효율적  
+term 간의 유사성을 고려하지 못함  
+
 ### Dense Embedding
+작은 차원의 고밀도 벡터  
+각 차원이 특정 term을 가리키지 않으며 대부분의 요소가 non-zero  
+단어의 유사성을 표현할 수 있음  
+
+#### Dense Encoder
+보통 pretrained BERT encoder를 사용  
+문서 전체를 하나의 vector(CLS 토큰의 output)로 나타내어 question에서 나온 vector와 비교  
+![image](https://user-images.githubusercontent.com/86472107/181397196-8c5e6733-e7fb-4eba-819a-698c9700662d.png)
+
+연관된 passage(positive sampling)와는 거리를 좁히고  
+연관되지 않은 passage(negative sampling)와는 거리가 멀어야 함  
+![image](https://user-images.githubusercontent.com/86472107/181397928-44bc5a92-f1a8-4633-b1bb-94189d627046.png)
+
+■ Objective function: Positive passage에 대한 negative log likelihood loss  
+![image](https://user-images.githubusercontent.com/86472107/181398812-d27eb502-e5c3-404f-bfd4-71de2b1232be.png)
