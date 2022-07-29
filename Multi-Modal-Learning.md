@@ -19,8 +19,6 @@ wiki로부터 knowledge를 embedding해서 attention mechanism을 이용해 deco
 (예: 퀴리는 turing award를 수상했다)  
 -> 이러한 예들을 contrastive learning을 통해 학습해야 함  
 
-## Multilinguality
-
 ### NL-code multilinguality
 NL -> source code 변환(Text-code)  
 ![image](https://user-images.githubusercontent.com/86472107/181666448-ad7eb3d2-5b72-46ce-80ac-38d8a4ec9061.png)
@@ -39,3 +37,12 @@ Semantic Code Search, Code Clone Detection, Code Translation, Code Refinement
 단어 사이의 가깝고 먼 관계가(위치의 분포가) 비슷하기 때문에 단어가 주어지지 않더라도 alignment 가능  
 ![image](https://user-images.githubusercontent.com/86472107/181668563-794fe5cf-532b-49ff-a1e1-59b7110c9f04.png)
 비슷한 언어에서 잘 됨  
+
+
+# Multi-Modal Learning
+by 서울대학교 주재걸 교수님  
+
+### Contrastive pre-training
+CLIP(Constrative  Language-Image Pretraining) 알고리즘  
+![image](https://user-images.githubusercontent.com/86472107/181684207-76bc83be-8ed3-4c61-b6b8-aefe4d9fa324.png)
+![image](https://user-images.githubusercontent.com/86472107/181684373-3b49e38d-e7ea-4e2b-9d9c-02d8b5c1a978.png)
