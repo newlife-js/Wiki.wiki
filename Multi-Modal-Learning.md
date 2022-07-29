@@ -42,7 +42,20 @@ Semantic Code Search, Code Clone Detection, Code Translation, Code Refinement
 # Multi-Modal Learning
 by 서울대학교 주재걸 교수님  
 
-### Contrastive pre-training
-CLIP(Constrative  Language-Image Pretraining) 알고리즘  
+### CLIP(Constrative Language-Image Pretraining)  
 ![image](https://user-images.githubusercontent.com/86472107/181684207-76bc83be-8ed3-4c61-b6b8-aefe4d9fa324.png)
 ![image](https://user-images.githubusercontent.com/86472107/181684373-3b49e38d-e7ea-4e2b-9d9c-02d8b5c1a978.png)
+![image](https://user-images.githubusercontent.com/86472107/181685646-9db81f3f-fb05-4b03-9eed-eb365e335906.png)
+
+### Text-to-Image Generation
+예) Dall-E  
+![image](https://user-images.githubusercontent.com/86472107/181688868-18d8c3db-d6bd-4b37-a64f-8914719a595f.png)
+
+#### Vector-quantized variational autoencoder(VQ-VAE)
+![image](https://user-images.githubusercontent.com/86472107/181690902-364c5551-bd65-408e-bcfe-5a71b24fa827.png)
+embedding space(code-book)에 마련해 놓은 8192개의 vector 중에서 encoding된 각각의 vector와 가장 가까운 vector를 골라서 대체함    
+![image](https://user-images.githubusercontent.com/86472107/181692408-6f0cc864-b2ac-4c44-b357-d2e392e7d92b.png)
+encoding된 vector가 code-book의 vector와 더 가까워지도록 update  
+
+
+
