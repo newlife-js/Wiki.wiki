@@ -77,7 +77,7 @@ image를 여러 size로 resize하고, 다양하게 resize된 이미지들 중에
 **Fast R-CNN + RPN(Region Proposal Network)**  
 Region Proposal을 input image가 아닌 feature map을 보고 뽑음  
 ![image](https://user-images.githubusercontent.com/86472107/177907802-d3433e3a-d478-418d-a3b1-49707217c79b.png)  
-**RPN**: Conv feature map(WxHxp)로부터 Region Proposal(WxHxk)을 뽑아내는 작은 network
+**RPN**: Conv feature map(WxHxp)로부터 Region Proposal(WxHxk)을 뽑아내는 작은 network  
 Anchors: pre-defined reference boxes  
 window(nxn)마다 각 anchor별로 prediction을 진행(cls + reg)  
 ![image](https://user-images.githubusercontent.com/86472107/177908228-f56a9dc7-18fa-402c-91d4-943325518a42.png)
