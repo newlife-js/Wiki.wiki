@@ -62,7 +62,7 @@ ROI(Region of Interest)별로 4-level SP를 적용하여 ROI당 50개의 output�
 ![image](https://user-images.githubusercontent.com/86472107/177900679-d790c7c8-cf3c-4a2a-b738-1a381bb89772.png)  
 ※ selective search  
 image를 여러 size로 resize하고, 다양하게 resize된 이미지들 중에서 ROI가 224x224에 가깝게 된 ROI image를 사용  
-SPP Pooling이 separate pipeline으로 되어 있기 때문에 training이 느림...
+SPP Pooling이 separate pipeline으로 되어 있기 때문에 training이 느림...  
 gradient가 SPP layer에서 block되기 때문에 이전 layer는 fine-tuning될 수 없음
 
 #### Fast R-CNN
