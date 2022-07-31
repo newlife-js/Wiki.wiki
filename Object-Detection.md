@@ -2,14 +2,17 @@ by 서울대학교 김건희 교수님
 
 ### Process of Object Detection
 1. Specify Object Model
-- statistical template
-- articulated parts model
-- hybrid template/parts model
-- 3D-ish model
+- statistical template: pixel값 gradient의 통계? 분포?로 판별  
+![image](https://user-images.githubusercontent.com/86472107/182018003-75bafd17-583d-4548-9a8b-4ea11c7e8213.png)
+- articulated parts model: 물체는 detectable한 part로 이루어졌다는 전제 하에 판별  
+![image](https://user-images.githubusercontent.com/86472107/182018046-b00df359-5416-455c-ab6e-b55e8e6ebe8b.png)
+- hybrid template/parts model: 전체적인 gradient, part 각각의 gradient 등을 모두 참고하여 판별  
+![image](https://user-images.githubusercontent.com/86472107/182018099-6e33513c-87c4-4dea-8acc-9e2cc928b995.png)
+- 3D-ish model: 물체는 3D planar patches의 collection이라는 전제 하에 판별  
 2. Generating Hypotheses
-- sliding windows
+- sliding windows: 작은 window들로 나누어서 각각을 판별  
 - voting from patches/keypoints
-- region-based proposal
+- region-based proposal: 다양한 size의 region을 찾는 방법(contour, pattern 등으로 판별)
 3. Score Hypotheses
 SVM과 같은 classifier를 이용하여 각 패치마다 object별 점수를 매김
 4. Resolve Detections
