@@ -69,6 +69,7 @@ image를 여러 size로 resize하고, 다양하게 resize된 이미지들 중에
 #### Fast R-CNN
 ![image](https://user-images.githubusercontent.com/86472107/177902426-7a27f4ec-c0d2-4f01-93e6-b3d8303f0930.png)  
 2 outputs: Softmax probability of K+1(background) classes + bbox coordinates(r, c, h, w) for K classes  
+![image](https://user-images.githubusercontent.com/86472107/182023446-f212fbc1-baff-402f-b84c-9a3650155809.png)
 
 **■ ROI Pooling Layer**: 1-level(7x7) SPP layer -> 미분 가능하게 됨  
 
