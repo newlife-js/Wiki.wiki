@@ -38,7 +38,7 @@ appearance / spatial configuration(star-shaped model, tree-shaped model)
 object는 부분 요소요소들의 정형화된 구조로 이루어짐, 이 구조를 feature로 사용  
 #### Deformable Part Model
 아래 세 가지를 모두 고려하여 scoring  
-- Root filter: model whold object appearance
+- Root filter: model coarse whole-object appearance
 - Part filter: model finer-scale appearance of smaller patches
 - Spatial cost
 
