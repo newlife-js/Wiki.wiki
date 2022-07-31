@@ -55,11 +55,11 @@ arbitrary sized input and multi-resolution images를 다루기 위해 SPP 도입
 **■ Spatial Pyramid**  
 Bag of features를 구성하여 feature count histogram을 계산(위치정보는 고려하지 않고, 빈도수만 다루게 됨)  
 위치 정보를 고려하기 위해 spatial bin별로 hitogram 계산  
-![image](https://user-images.githubusercontent.com/86472107/177899971-efad08a5-da83-44b8-a8de-c7d556ec9f82.png)
+![image](https://user-images.githubusercontent.com/86472107/177899971-efad08a5-da83-44b8-a8de-c7d556ec9f82.png)  
 CNN에서 마지막 pooling layer를 SPP layer로 대체  
 ROI(Region of Interest)별로 4-level SP를 적용하여 ROI당 50개의 output이 나오게 됨  
-![image](https://user-images.githubusercontent.com/86472107/177900433-32521553-3f02-4963-8ed5-f8ee0fb0db41.png)
-![image](https://user-images.githubusercontent.com/86472107/177900679-d790c7c8-cf3c-4a2a-b738-1a381bb89772.png)
+![image](https://user-images.githubusercontent.com/86472107/177900433-32521553-3f02-4963-8ed5-f8ee0fb0db41.png)  
+![image](https://user-images.githubusercontent.com/86472107/177900679-d790c7c8-cf3c-4a2a-b738-1a381bb89772.png)  
 ※ selective search  
 image를 여러 size로 resize하고, 다양하게 resize된 이미지들 중에서 ROI가 224x224에 가깝게 된 ROI image를 사용  
 SPP Pooling이 separate pipeline으로 되어 있기 때문에 training이 느림...
