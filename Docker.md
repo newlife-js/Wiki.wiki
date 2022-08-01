@@ -182,6 +182,29 @@ YAML 파일에 정의한 바람직한 상태를 생성하고 유지하도록 관
 etcd: 데이터베이스
 
 ### 용어
-- 파드(pod): 컨테이너와 볼륨을 함께 묶은 것(컨테이너가 여러 개일 수 있음)  
-- 서비스(service): 여러 개의 파드(기본적으로 동일한 구성을 갖는)를 관리(로드 밸런서 역할, 요청을 배분)  
+- pod: 컨테이너와 볼륨을 함께 묶은 것(컨테이너가 여러 개일 수 있음)  
+- service: 여러 개의 pod(기본적으로 동일한 구성을 갖는)에게 요청을 배분, 로드 밸런서 역할  
 자동적으로 고정된 IP 주소를 부여 받음(각 파드에는 내부 IP 부여)  
+- ReplicaSet: pod의 수를 관리  
+- Replica: ReplicaSet가 관리하는 동일한 구성의 pod  
+- Deloyment: pod의 배포(생성, 업데이트, 삭제)를 관리, yaml 파일 설정을 이용하여 관리 자동화  
+![image](https://user-images.githubusercontent.com/86472107/182050390-bc3c652d-55f9-4345-a19f-330cbded65e3.png)  
+
+#### Manifest file
+yaml, json형식의 리소스에 대한 설정 파일  
+보통 리소스 단위로 작성하지만 한 파일에 ---로 구분하여 작성도 가능  
+``` 형식
+apiVersion:    API 그룹 및 버전
+kind:          리소스 유형(pod, service 등)
+metadata:      메타데이터(이름, 레이블, 생성 시간 등)
+spec:          리소스 내용(컨테이너 구성, 레플리카 구성 등)
+```
+
+#### 명령어
+```
+kubectl 커맨드 옵션
+
+apply -f yml_파일경로: 리소스 변경사항 반영
+get 리소스_이름: 리소스 상태 출력
+create, delete, scale, logs 등
+```
