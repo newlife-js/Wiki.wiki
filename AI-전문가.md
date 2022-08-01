@@ -23,5 +23,7 @@
   * [Image Processing(07.19 ~ 07.20)](https://github.com/newlife-js/Wiki/wiki/Image-Processing)
 * 멀티모달
   * [Multi-Modal Learning(07.29)](https://github.com/newlife-js/Wiki/wiki/Multi-Modal-Learning)
+  * [Vision and Language(08.01 ~ 08.02)](https://github.com/newlife-js/Wiki/wiki/Vision-and-Language)
+
 
 * [브레인스토밍](https://github.com/newlife-js/Wiki/wiki/%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D(%ED%98%84%EC%97%85%EA%B3%BC%EC%A0%9C))
