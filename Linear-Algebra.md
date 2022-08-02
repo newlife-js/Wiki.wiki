@@ -103,7 +103,7 @@ v_n = x_n - proj_Wn-1(x_n)
 
 ### QR Factorization(행렬 분해)
 A = QR
-> Q(m x n): othonormal basis for Col A(m x n)  
+> Q(m x n): orthonormal basis for Col A(m x n)  
 R(n x n): upper triangular invertible matrix with positive entries on diagonal  
 
 > a1 = u1 * ||v1||  
@@ -120,7 +120,7 @@ A**x** = &lambda;**x**를 만족하는 nonzero vector **x**(&lambda;를 eigenval
 (A-&lambda;I)**x** = 0  
 #### Eigenspace: (A-&lambda;I)**x**의 Null space  
 det(A-&lambda;I) = 0(characteristic equation)의 해 &lambda;를 구하면 됨  
-Algebraic multiplicity: Eigenvalue가 몇중근인지를 말함, multiplicity 이하의 eigenspace dimenstion을 갖는다  
+Algebraic multiplicity: Eigenvalue가 몇중근인지를 말함, multiplicity 이하의 eigenspace dimension을 갖는다  
 
 ### Diagonalization
 D = P^-1AP  
