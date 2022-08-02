@@ -17,7 +17,7 @@ By KAIST 주재걸 교수님
 
 ### Span:
 벡터들의 모든 linear combinations의 set  
-(vector 2개로는 2차원을 구성, 3개로는 3차원을 구성할 수 있음, linearly independent할 때)
+(vector 2개로는 2차원을 구성, 3개로는 3차원을 구성할 수 있음, linearly independent할 때)  
 3번째 vector가 Span{v1, v2}에 속한다면, v3는 Span을 확장시키지 못함
 
 **b**가 Span{**a1**, **a2**, **a3**}에 포함되어야 해가 존재  
