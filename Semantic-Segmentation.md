@@ -9,6 +9,12 @@ Recognition and pixel-level localization of visual concepts on an image(pixel �
 
 ※ pixel별로 class labeling을 해야 하기 때문에 class^#pixel 만큼의 search space가 큼  
 
+### Early approches
+Region-based proposal + classification  
+![image](https://user-images.githubusercontent.com/86472107/182265100-ce451061-4ed8-45cb-bf59-a3f94540cd42.png)
+#### 한계: region-proposal accuracy에 의해 성능이 결정, classifier / feature extractor 모델이 개별적으로 존재
+-> end-to-end, pixel-level network 도입  
+
 ### Fully Convolutional Network(FCN)
 기존 ConvNet: Convolutional + fully connected layers  
 Conv는 input size에 상관없이 가능하나, fc layer는 fixed size 필요  
