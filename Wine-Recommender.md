@@ -1,17 +1,21 @@
 원하는 wine keyword를 input으로 받아서 wine을 추천해주는 시스템  
 
 Wine Review로 학습  
-1. 적당히 preprocessing
+1. crawling vivino
+2. 적당히 preprocessing
  - review에 존재하는 단어의 분포 보기 -> stopword, 주요 word 뽑기
  - 종류, 품종, 나라 등을 제한하기?(와인 분포 보고)
  - 쓸모 있는 review
-2. word2vec
-3. TF-IDF
-4. word embedding * TF-IDF 가중치 = wine embedding
-5. wine embedding 간 거리 function
-6. retrieval logic(FAISS 같은..)
+3. word2vec
+4. TF-IDF
+5. word embedding * TF-IDF 가중치 = wine embedding
+6. wine embedding 간 거리 function
+7. retrieval logic(FAISS 같은..)
 
 Tag 데이터(종류, 품종, 나라, winery를 review에 넣거나, TF-IDF에 바로 녹이기?)  
 TF-IDF를 넣으려면 review를 종합해서 하나의 sentence로 만들어줘야 할듯?  
 쓸모 있는 review를 뽑는 logic(특정 단어 존재 유무?)  
+
+
+[참고](https://towardsdatascience.com/robosomm-chapter-3-wine-embeddings-and-a-wine-recommender-9fc678f1041e)
 
