@@ -108,3 +108,45 @@ X_c: clean input, X_L: last layer(output)
 #### MAP(Mean Average Precision)
 ![image](https://user-images.githubusercontent.com/86472107/182517868-6d990b58-3025-4eff-8ad8-2ebe1f7cde84.png)
 
+### ConvMF
+description documnet에서 주변 단어나 단어의 순서 등을 고려할 수 있도록 convolution 적용  
+![image](https://user-images.githubusercontent.com/86472107/182525592-7bf8f17d-573b-4fdb-aa00-cda48853ac3c.png)
+![image](https://user-images.githubusercontent.com/86472107/182526395-133c78f8-3789-4601-b04e-7fdfa8d5b310.png)
+
+### GRU4Rec
+input: current item ID  
+hidden state: session representation  
+output: likelihood of being the next item  
+![image](https://user-images.githubusercontent.com/86472107/182526863-3f859ddb-2965-4f07-a103-e1075c620467.png)
+
+※ Session-parallel mini-batches  
+여러 세션을 하나의 mini-batch에 넣어서 학습  
+session의 길이도 다양하므로 여러 session을 이어 붙여서 사용  
+![image](https://user-images.githubusercontent.com/86472107/182527506-eb6b58b1-5ea0-4858-8412-af38f0830ccc.png)
+
+※ Negative sampling  
+모든 item에 대해서 softmax와 scoring을 계산하는 것은 너무 비효율적  
+-> one positive samples + several negative samples  
+negative sample은 mini-batch 안에서 뽑음  
+
+#### Loss functions
+- cross-entropy
+- BPR(Bayesian Personalized Ranking)  
+![image](https://user-images.githubusercontent.com/86472107/182528508-2a0521f9-a42c-4b96-80f3-baafa8622e22.png)
+
+- Top1  
+![image](https://user-images.githubusercontent.com/86472107/182528533-8fe08d4b-a8ea-42ed-b582-c6f070872b9e.png)
+I: { } 안의 조건을 만족하면 1, 아니면 0
+
+## News Recommendation
+Popularity/Freshness pattern: 인기 있는 기사와 새로 나온 기사를 선호  
+![image](https://user-images.githubusercontent.com/86472107/182529103-b95189d4-323e-4c2c-8e6e-bcf3063b01ee.png)
+
+### PGT(News Recommendation Coalescing Personal and Global Temporal Preferences)
+input: news watch history of user u, candidate news articles at time t, contents of news article  
+output: ranks of candidates for u, t  
+![image](https://user-images.githubusercontent.com/86472107/182529639-3c35583a-78ad-47de-a966-87aa49db7189.png)
+Global temporal preference: time t에 popular하고 fresh한 뉴스들을 하나의 vector로 요약
+Personal preference: 시간 별로 u가 본 뉴스들(session)  
+
+
