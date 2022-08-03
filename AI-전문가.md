@@ -27,6 +27,8 @@
   * [Recommendation & GCN & Time(08.03 ~ 08.05)](https://github.com/newlife-js/Wiki/wiki/Recommendation-&-GCN-&-Time)
 
 
+* [Wine Recommender](https://github.com/newlife-js/Wiki/wiki/Wine-Recommender)
+
 * [브레인스토밍](https://github.com/newlife-js/Wiki/wiki/%EB%B8%8C%EB%A0%88%EC%9D%B8%EC%8A%A4%ED%86%A0%EB%B0%8D(%ED%98%84%EC%97%85%EA%B3%BC%EC%A0%9C))
 
 * 참고하면 좋을 것들
