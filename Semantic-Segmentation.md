@@ -54,7 +54,7 @@ Multi-scale Fov로 pooling한 뒤에 concatenate
 
 
 ## Pose Estimation
-Identifying position of joints(2d, ed)  
+Identifying position of joints(2d, 3d)  
 ※ 어려움: pose의 variation이 아주 다양, occlusion, 사람마다 몸이 다름  
 
 #### Pictorial Structure(Deformable Part Model)
