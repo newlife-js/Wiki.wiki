@@ -246,3 +246,18 @@ self embedding과 neighbor embedding을 concat(이전엔 그냥 더했었음)
 - Mean: neighbor 수로 나눔  
 - Pool: element-wise mean/max  
 - LSTM: neighbor들을 random permutation 해서 LSTM에 넣음  
+
+### GAT(Graph Attention Network)
+![image](https://user-images.githubusercontent.com/86472107/182764491-71e49bc4-3cfe-43bf-bc99-2280852a535d.png)
+K: multi-head attention을 적용하여 변동성 줄임  
+
+### Gated GNN
+※ layer 많이 쌓았을 때 문제점  
+too many parameters, oversmoothing, vanishing gradient  
+GCN, GraphSAGE는 2~3 layer에서만 작동  
+
+-> Gated GNN
+- parameter sharing across layers  
+- recurent state update
+![image](https://user-images.githubusercontent.com/86472107/182765658-ab6a71f7-30fd-4af9-bd33-a7fa98a6e027.png)
+-> 20 layer 넘어도 작동  
