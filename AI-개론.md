@@ -45,7 +45,7 @@ Directed acyclic graph(DAG) representing a full joint probability distribution o
 ※ Approximate Inference for Bayesian Networks  
 - Draw N samples from a sampling distribution
 - Compute an approximate posterior probability
-- Show this converges to the tru probability  
+- Show this converges to the true probability  
 
 **■ Methods**  
 > Direct sampling  
