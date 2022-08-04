@@ -39,6 +39,8 @@ unpooling 후 빈 공간을 deconvolution으로 reconstruct
 
 #### Skip Connection
 Decoder가 Encoder 중간 과정을 참고(input feature를 concat)하여 input의 detail을 전달 받음  
+※ Unet  
+![image](https://user-images.githubusercontent.com/86472107/182974327-9ad800eb-a3ec-4518-8a4f-9babd5dcfc79.png)
 
 ### Atrous Convolution
 FoV가 너무 작으면 모호성이 커짐(바퀴만 보이면 차인지 오토바이인지 모름)  
