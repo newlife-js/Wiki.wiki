@@ -61,7 +61,9 @@ Identifying position of joints(2d, 3d)
 ![image](https://user-images.githubusercontent.com/86472107/178179807-db026ed1-9646-4cdd-8419-fcceeecf08bf.png)
 
 ### DeepPose
-CNN 사용해서 human joint를 예측(pixel -> joint 개수(K) * 2(x,y))  
+CNN 사용해서 human joint를 예측(pixel -> joint 개수(K) * 2(x,y))    
+![image](https://user-images.githubusercontent.com/86472107/182974702-32540e9d-e9dd-45d3-a77f-495cc1556112.png)
+
 #### Multi-resolution Heat Map Regressor
 x,y를 예측하는 대신 joint의 heat map(score map, KxHxW)을 예측  
 ![image](https://user-images.githubusercontent.com/86472107/178180566-7228478c-9910-4890-9803-b8ba7dd73727.png)
