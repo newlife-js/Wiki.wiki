@@ -149,4 +149,100 @@ output: ranks of candidates for u, t
 Global temporal preference: time t에 popular하고 fresh한 뉴스들을 하나의 vector로 요약
 Personal preference: 시간 별로 u가 본 뉴스들(session)  
 
+***
+# Graph
+## Graph Representation Learning
+각 node를 embedding하는 학습  
+node의 정보와 network 정보를 vector로 표현  
+-> anomaly detection, attribute prediction, clustering, link prediction, ...  
 
+#### 어려움
+size가 고정되어 있지 않고(구조가 복잡), node 간의 순서도 arbitrary함  
+
+### DeepWalk
+Random Walk Based Network Embedding  
+![image](https://user-images.githubusercontent.com/86472107/182739559-377e3682-04f9-4339-9a11-37d20bcfa333.png)
+Random walk sequence를 sentence로 보고 word2vec 적용  
+Negative sampling을 통해서 가까운 node와 먼 node의 embedding이 다르게 되도록 학습  
+![image](https://user-images.githubusercontent.com/86472107/182740135-e321e381-778a-4593-a9cd-82522e01031e.png)
+
+### Node2Vec
+network neighborhood끼리 feature space에서 가까이 위치하도록 embedding  
+neighborhood의 개념을 더 flexible하게 정의함  
+
+■ Objective function: 인접한 node의 내적이 크도록  
+![image](https://user-images.githubusercontent.com/86472107/182740878-6949e83a-3fdb-4646-b955-055045e95805.png)
+-> negative sampling을 통해 효율적으로 학습  
+
+#### Neighborhood 정하는 방법
+![image](https://user-images.githubusercontent.com/86472107/182741253-465751ba-cc30-4c3f-927a-e3b70d68e048.png)  
+- BFS: Local microscopic view
+- DFS: Global macroscopic view
+
+#### Biased (2nd) Random Walks
+1/p: 이전 노드로 돌아가는 가중치  
+1/q: outward node로 가는 가중치(DFS-like)  
+1: inward node로 가는 가중치(BFS-like)  
+![image](https://user-images.githubusercontent.com/86472107/182741898-3c1de53a-5616-40e7-a001-a4bae3cf1eb8.png)
+p, q를 semi-supervised로 학습  
+
+### SIDE
+signed directed network(negative edge가 있는)의 embedding 방법  
+
+#### Theory of Structural Balance
+친구의 친구는 친구다  
+적의 친구는 적이다  
+친구의 적은 적이다  
+적의 적은 친구다  
+
+#### Sign and Direction Aggregation
+- Sign aggregation: structural balance 따름  
+![image](https://user-images.githubusercontent.com/86472107/182746022-809a88a9-de56-40ea-b743-a3d136c0ad2d.png)
+- Direction aggregation  
+![image](https://user-images.githubusercontent.com/86472107/182746061-c5dcfabb-f637-4741-b459-4fdf4f724464.png)
+
+#### Signed Proximity Term and Bias Term
+![image](https://user-images.githubusercontent.com/86472107/182746167-14feb825-40e0-410e-8f2e-85a24c914a98.png)
+- Signed Proximity Term: 내적으로 similarity를 표현  
+- Bias term: positive/negative edge가 많이 나가는/들어오는 node인지를 보정해줌(connectivity 표현)  
+
+#### Additional Optimization
+- Delete one-degree node: one-degree node로 가게 되면 무조건 자신으로 돌아오게 되어있음 -> random walk 전에 삭제  
+ -> training time 좋음  
+- Pass high-degree node: high-degree node만 너무 접근하게 돼서 오히려 less informative -> random walk에서 가급적 안 가도록    
+ -> accuracy 좋음  
+
+***
+※ Transductive vs Inductive  
+- Transductive: 모든 node(test node 포함)의 feature를 보고 training  
+- Inductive: 학습 시점에는 test node의 존재조차 모름, 훨씬 어려움  
+## Graph Neural Networks(GNNs)
+주변 node로부터 message를 받아서 합치는 과정  
+![image](https://user-images.githubusercontent.com/86472107/182750956-9417d4c7-2731-4085-881a-4efded7f68f7.png)
+
+### GCN(Graph Convolutional Network)
+![image](https://user-images.githubusercontent.com/86472107/182751251-d4a4de11-fd3d-4b7a-b347-b1dc40010630.png)  
+![image](https://user-images.githubusercontent.com/86472107/182751218-6f46b5ee-dee4-4159-85c9-99b3a0cafd0d.png)  
+
+#### Citation Network
+Citation 정보를 기반으로 논문 category 맞추는 문제  
+![image](https://user-images.githubusercontent.com/86472107/182752310-b83fd77e-3086-43ad-b73c-9cfa04ad45bc.png)  
+자기 자신도 참조하도록 A에 I를 더해줌  
+D(Degree Matrix): 이웃의 개수, D^-1/2: 역행렬에 루트
+-> D^-1/2 A D-1/2: GCN의 per-neighbor normalization 효과    
+![image](https://user-images.githubusercontent.com/86472107/182752825-1b52dbb6-0690-4809-b739-520a821756e6.png)
+
+※ Oversmoothing: layer를 깊게 쌓다 보면 멀리 떨어져 있는 수많은 node의 정보를 평균 내기 때문에 node만의 특징이 사라지게 됨  
+real-world에서는 node 간 거리(hop)가 작음(평균 4 이하)  
+
+#### Edge Embeddings
+edge 자체도 embedding할 수 있음  
+![image](https://user-images.githubusercontent.com/86472107/182754544-f24051fa-66d6-4355-abcf-0f40341401c1.png)
+
+### GraphSAGE
+self embedding과 neighbor embedding을 concat(이전엔 그냥 더했었음)  
+![image](https://user-images.githubusercontent.com/86472107/182755261-d959ad6e-d6c8-4060-ab2a-b11d2598fc6e.png)
+#### Aggregate function
+- Mean: neighbor 수로 나눔  
+- Pool: element-wise mean/max  
+- LSTM: neighbor들을 random permutation 해서 LSTM에 넣음  
