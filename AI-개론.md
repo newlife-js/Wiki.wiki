@@ -50,7 +50,7 @@ Directed acyclic graph(DAG) representing a full joint probability distribution o
 **■ Methods**  
 > Direct sampling  
 Rejection sampling  
-Likelihodd weighting  
+Likelihood weighting  
 Markov chain Monte Carlo(MCMC)  
 
 ***
