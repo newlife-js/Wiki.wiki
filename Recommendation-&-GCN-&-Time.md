@@ -261,3 +261,46 @@ GCN, GraphSAGE는 2~3 layer에서만 작동
 - recurent state update
 ![image](https://user-images.githubusercontent.com/86472107/182765658-ab6a71f7-30fd-4af9-bd33-a7fa98a6e027.png)
 -> 20 layer 넘어도 작동  
+
+***
+# Time Series
+## Similarity Search
+### Distance Function
+- Euclidean, Lp norms  
+![image](https://user-images.githubusercontent.com/86472107/182978823-a3cb50be-c998-411a-a4ca-cf40bb7e105b.png)
+- Dynamic Time Warping(DTW)  
+![image](https://user-images.githubusercontent.com/86472107/182979419-0db6a351-9e0f-4ff1-8205-8785ce3487e9.png)  
+![image](https://user-images.githubusercontent.com/86472107/182979503-5ebdb812-26c7-4e41-b7b7-9aca8bd0a602.png)
+
+#### Matrix Profile
+time series를 window로 나눔 -> 해당 시점에서의 window와 다른 모든 window와의 차이 중 가장 작은 값을 택하여 새로운 time series 구성  
+이렇게 구해진 profile로 abnormal detection, 반복되는 signal 찾기 가능  
+![image](https://user-images.githubusercontent.com/86472107/182983870-978d5025-33e8-4878-a909-3fcd58a55837.png)
+
+### Linear Auto Regression
+X: 시간에 따른 window input, y: X 다음 값, a: weight  
+![image](https://user-images.githubusercontent.com/86472107/182985987-09988a04-60cf-4a94-87ec-edf3c18f2190.png)  
+Least square fit으로 구할 수 있음  
+![image](https://user-images.githubusercontent.com/86472107/182986093-97d8b155-fe32-4bce-b235-5c148c4e29b3.png)
+
+#### Moore-Penrose Pseudoinverse
+Ax=y 방정식을 풀 때, A의 특성에 따라서 다른 A의 inverse를 곱하는 식으로 구함  
+![image](https://user-images.githubusercontent.com/86472107/182986331-b20bc4e1-1e6b-4dad-9bef-7652ab14eae9.png)
+SVD로 구할 수 있음  
+![image](https://user-images.githubusercontent.com/86472107/182986363-7c7c25f4-08ad-4f9c-a7f4-a29552ae5148.png)
+
+#### RLS(Recursive Least Square)
+시간에 따라 X가 추가될 경우 빠르게 a를 업데이트하는 방법  
+Gain matrix를 recursive하게 업데이트해서 matrix inversion 없이 빠르게 새로운 a를 구할 수 있음  
+![image](https://user-images.githubusercontent.com/86472107/182986506-e0183dcd-5365-40e0-bb5a-f97dea43e407.png)
+![image](https://user-images.githubusercontent.com/86472107/182986564-f77ef59a-5776-48c5-8db0-6e713fb45535.png)
+
+### MLP 기반
+#### 1-D CNN
+시간축 방향으로만 stride  
+![image](https://user-images.githubusercontent.com/86472107/182987481-c7cabbf9-1370-4b21-9898-f5a646f16172.png)
+
+#### Multi-scale CNN(MCNN)
+![image](https://user-images.githubusercontent.com/86472107/182989667-987567a2-06cb-4535-aa3d-792040751c45.png)  
+Multi-frequency: low-freq filter로 noise 제거(여러 개의 smoothing time series를 만드는 효과)  
+Multi-scale: long-term, short-term pattern 다양하게 잡아내도록  
