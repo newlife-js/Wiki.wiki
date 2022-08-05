@@ -102,6 +102,16 @@ Chain-rule 이용해 factorization
 sequential data 처리에 좋음  
 
 #### Variational AutoEncoder(VAE)
+raw 원본 데이터(image 등)는 쓸모 있는 정보만 가지고 있지 않음  
+-> 최대한 쓸모 있는 정보만 갖고 있도록 compact representation(Latent Space)하는 것이 encoding  
+※ latent vector의 유용성  
+interpolation 및 feature의 조작이 가능  
+![image](https://user-images.githubusercontent.com/86472107/183007874-ba132bff-ba76-40a3-802b-8aa8d9629ee6.png)
+
+하지만, latent space는 우리가 만들어낸 space이기 때문에 latent space의 분포 z~p(z)를 알 수 없다.  
+-> latent space의 element가 Gaussian 분포를 따른다고 가정,  
+encoder가 &mu;와 &sigma;를 생성하도록 학습  
+-> latent space는 p(z) ~ N(0, 1) 정규분포를 &mu;와 &sigma;를 사용하여 Gaussian 분포로 만든 것  
 ![image](https://user-images.githubusercontent.com/86472107/178396569-fdcf4efd-fd3a-46dc-ae08-05a9787123fd.png)  
 ![image](https://user-images.githubusercontent.com/86472107/178396604-e81398cf-5c50-4bcc-824d-d012afdb492a.png)
 likelihood를 lower-bound로 optimization
