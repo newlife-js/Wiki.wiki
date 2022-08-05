@@ -71,7 +71,7 @@ by 서울대학교 최진영 교수님
 ## Linear Regression
 **Regression**: a process a find a parametric model f_hat that gives the best fit of f for the observed samples  
 > y_i = f_hat(x_i) + &epsilon;_i  
-e_i -> iid, zero mean, variance &sigma;^2  
+&epsilon;_i -> iid, zero mean, variance &sigma;^2  
 
 MLE(Maximum Likelihood Estimation): 정규분포 내에서 잔차(&epsilon;_i)가 나타날 확률의 곱(i=`..n)이 가장 크도록 하는 &theta;를 구하는 것  
  = LSE 문제와 같음(&epsilon;_i이 0에 가까울수록 확률곱은 커지고, Least square가 작아지므로)  
