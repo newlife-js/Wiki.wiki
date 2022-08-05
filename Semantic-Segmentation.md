@@ -119,6 +119,9 @@ loss function의 첫 번째 항은 reconstruction error, cross-entropy 혹은 L2
 ![image](https://user-images.githubusercontent.com/86472107/183010419-8924f0c5-2eb2-44c2-9825-dd23727899da.png)  
 KL Divergence 항은 q(z|x)의 분포가 p(z)의 분포와 같아지길 원함  
 -> p(z)를 정규 분포로 정했으므로, encoder가 정규 분포를 따르는 latent space를 생성하도록 학습  
+아래 유도와 같이 &mu;와 &sigma;만으로 계산이 가능  
+![image](https://user-images.githubusercontent.com/86472107/183011258-ee5002e2-43c5-4311-8ba2-e4b901f8e050.png)
+
 
 
 ### Generative Adversarial Network(GAN)
