@@ -18,7 +18,7 @@ Boolean Operation(union, intersection)을 이용해서 새로운 geometry를 만
 ***
 ### 3D Projection
 ![image](https://user-images.githubusercontent.com/86472107/178639149-593c57eb-74db-4e60-a1cd-e1de33814838.png)  
-![image](https://user-images.githubusercontent.com/8672107/178639220-a6f17dc7-a5b2-4b98-98d7-46d249d4f7c6.png)  
+![image](https://user-images.githubusercontent.com/86472107/178639220-a6f17dc7-a5b2-4b98-98d7-46d249d4f7c6.png)  
 
 3D points를 camera coordinate system으로 conversion  
 ![image](https://user-images.githubusercontent.com/86472107/178639916-da76608e-1ec0-4a32-8107-56934670d69b.png)
