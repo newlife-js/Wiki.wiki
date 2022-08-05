@@ -127,6 +127,7 @@ KL Divergence 항은 q(z|x)의 분포가 p(z)의 분포와 같아지길 원함
 ### Generative Adversarial Network(GAN)
 Discriminator: real / fake 판별  
 Generator: discriminator를 속이기 위한 output 생성  
+![image](https://user-images.githubusercontent.com/86472107/183024580-8c111d21-14bf-4e73-9f6d-57e061a8358d.png)
 
 #### minmax objective function
 ![image](https://user-images.githubusercontent.com/86472107/178399380-b985ef85-f1e9-414e-a2ca-1ebfa8908b9a.png)
