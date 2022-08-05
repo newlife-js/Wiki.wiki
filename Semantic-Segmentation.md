@@ -76,10 +76,16 @@ Iterative refinement of part localization by increasing receptive field
 작은 FoV로 확실한 관절을 찾고 FoV를 키워가면서 모호한 관절들을 찾아감  
 ![image](https://user-images.githubusercontent.com/86472107/178182498-5ee2e63c-0f83-412b-a205-0b9a99e01027.png)
 
+#### Iterative update of prediction
+기본 pose로부터 error feedback을 통해 body part를 옮기는(refinement) 방법을 학습  
+![image](https://user-images.githubusercontent.com/86472107/182975323-42d06db3-de96-458d-a630-326c10cd0af0.png)
+![image](https://user-images.githubusercontent.com/86472107/182975338-5916174e-901d-443c-a629-f95b505be70d.png)
+
 ### Stacked Hourglass
 combining global and local cues  
 ![image](https://user-images.githubusercontent.com/86472107/178182700-9ce8d7e9-2894-4596-9fc0-27c580abb169.png)
-각 layer는 encoder-decoder(Unet) 구조
+각 layer는 encoder-decoder(Unet) 구조  
+![image](https://user-images.githubusercontent.com/86472107/182975448-03a092a4-957c-4671-b25a-de8c67debb95.png)
 
 ***
 ## Generative Models
