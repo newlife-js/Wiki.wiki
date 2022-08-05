@@ -109,12 +109,17 @@ interpolation 및 feature의 조작이 가능
 ![image](https://user-images.githubusercontent.com/86472107/183007874-ba132bff-ba76-40a3-802b-8aa8d9629ee6.png)
 
 하지만, latent space는 우리가 만들어낸 space이기 때문에 latent space의 분포 z~p(z)를 알 수 없다.  
--> latent space의 element가 Gaussian 분포를 따른다고 가정,  
+-> latent space의 element가 Gaussian 분포를 따른다고 가정(규정의 느낌인 듯?),  
 encoder가 &mu;와 &sigma;를 생성하도록 학습  
 -> latent space는 p(z) ~ N(0, 1) 정규분포를 &mu;와 &sigma;를 사용하여 Gaussian 분포로 만든 것  
 ![image](https://user-images.githubusercontent.com/86472107/178396569-fdcf4efd-fd3a-46dc-ae08-05a9787123fd.png)  
 ![image](https://user-images.githubusercontent.com/86472107/178396604-e81398cf-5c50-4bcc-824d-d012afdb492a.png)
-likelihood를 lower-bound로 optimization
+likelihood를 lower-bound로 optimization  
+loss function의 첫 번째 항은 reconstruction error, cross-entropy 혹은 L2 distance로 해석할 수 있음  
+![image](https://user-images.githubusercontent.com/86472107/183010419-8924f0c5-2eb2-44c2-9825-dd23727899da.png)  
+KL Divergence 항은 q(z|x)의 분포가 p(z)의 분포와 같아지길 원함  
+-> p(z)를 정규 분포로 정했으므로, encoder가 정규 분포를 따르는 latent space를 생성하도록 학습  
+
 
 ### Generative Adversarial Network(GAN)
 Discriminator: real / fake 판별  
