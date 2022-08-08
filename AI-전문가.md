@@ -25,7 +25,8 @@
   * [Multi-Modal Learning(07.29)](https://github.com/newlife-js/Wiki/wiki/Multi-Modal-Learning)
   * [Vision and Language(08.01 ~ 08.02)](https://github.com/newlife-js/Wiki/wiki/Vision-and-Language)
   * [Recommendation & GCN & Time(08.03 ~ 08.05)](https://github.com/newlife-js/Wiki/wiki/Recommendation-&-GCN-&-Time)
-
+* 시스템
+  * [DNN Accelerator(08.08 ~ 08.09)](https://github.com/newlife-js/Wiki/wiki/DNN-Accelerator)
 
 * [Wine Recommender](https://github.com/newlife-js/Wiki/wiki/Wine-Recommender)
 
