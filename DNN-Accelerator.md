@@ -128,3 +128,13 @@ Training >> Inference
 forward propagation, backward propagation, weight update 모두 해야하기 때문에 tensor의 lifetime이 긺  
 ![image](https://user-images.githubusercontent.com/86472107/183355227-843708f6-3a9b-4fbe-880b-cdc57ef4a93b.png)
 
+## Soft DPU
+### Microsoft BrainWave
+scalable FPGA-powered DNN serving platform  
+Fast(ultra-low latency, high-throughput), Flexible(adaptive numerical precision, custom operators), Friendly(turnkey deployment of CNTK/Caffe/TensorFlow)  
+SW(Compiler and scheduler) plays key roles to achieve high utilization  
+
+### Xilinx Versal Series
+![image](https://user-images.githubusercontent.com/86472107/183540357-efa2041d-d8e9-4582-b4dc-1ad3a0bea3e6.png)
+
+
