@@ -43,6 +43,10 @@ latent vector의 각 element의 batch-wise vector의 correlation이 크게 되�
 ## Memory Capacity Problems
 학습할 때는 중간 activation layer 모두 저장해야 하기 때문에 큰 memory가 필요  
 
+※ Adam의 경우 momentum과 variance of the gradients 모두 가지고 있어야 함.  
+정교한 정보(precision)를 가지고 update해야 함(32bit).  
+1.5 Billion parameters -> 24GB 필요  
+
 ### Activation Checkpointing
 모든 activation layer를 저장하지 않고, N개마다 한 번 저장하고  
 backward pass에서 activation을 다시 계산하여 weight update  
@@ -69,3 +73,32 @@ activation을 CPU Memory저장해 놓았다가 backward pass 중에 fetch해서 
 ![image](https://user-images.githubusercontent.com/86472107/183802362-ba958aa2-97dc-411d-a31c-c6334167a06b.png)  
 - Pipe Parallelism  
 ![image](https://user-images.githubusercontent.com/86472107/183803244-aa2c6d4a-9762-4d8c-b954-dc0add519756.png)
+
+
+### ZeRO-DP
+![image](https://user-images.githubusercontent.com/86472107/183817659-80845683-6452-4608-93dd-1aa63255f3bc.png)  
+![image](https://user-images.githubusercontent.com/86472107/183817625-c105ea49-9e3f-4887-9106-80df5cdecef2.png)  
+![image](https://user-images.githubusercontent.com/86472107/183817691-2a6fc47b-8835-498c-baf4-110dd628a065.png)  
+
+### ZeRO-Offload
+Optimizer states are kept in CPU memory for the entire training  
+backward에서 계산된 gradient를 CPU가 받아서 weight update 후 다시 GPU로 넘김  
+![image](https://user-images.githubusercontent.com/86472107/183818397-2f31f455-6424-4de5-8036-8850a78a133d.png)  
+
+### Zero Infinity
+Flash메모리 등 가용한 모든 메모리 사용  
+![image](https://user-images.githubusercontent.com/86472107/183819149-1589a68b-7c7d-4781-baf2-4cbce198f006.png)
+
+# Recommender system
+### Prod2Vec
+Word2Vec과 같은 방식으로 상품을 embedding  
+![image](https://user-images.githubusercontent.com/86472107/183820154-802be8a2-19a5-40a2-80cc-ae6c316b88b6.png)
+
+### Youtube
+![image](https://user-images.githubusercontent.com/86472107/183821264-dcb99712-5321-425d-bbae-5505edb90f93.png)
+
+## Memory Problems
+![image](https://user-images.githubusercontent.com/86472107/183821306-20fe1164-2395-44f4-ae67-47742b456397.png)
+Sparse feature: user가 본 영상 정보, 검색 정보 등 -> embedding table이 큼  
+Dense feature: user profile 등  
+
