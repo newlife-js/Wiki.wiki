@@ -102,11 +102,12 @@ Word2Vec과 같은 방식으로 상품을 embedding
 Sparse feature: user가 본 영상 정보, 검색 정보 등 -> embedding table이 큼  
 Dense feature: user profile 등  
 
+***
 # NPU and Server Architecture
 ### NN Accelerator
 CPU는 보통 느리고 power를 많이 사용  
 -> 특정 task(matrix multiplication 등)에 최적화된 highly tuned processor를 설계한 것   
-최대한 메모리 접근은 줄이고(데이터 재사용), 불필요한 연산은 줄이고(zero-skipping), 메모리 사용량 줄이고(low precision, weight-pruning) 
+최대한 메모리 접근은 줄이고(데이터 재사용), 불필요한 연산은 줄이고(zero-skipping), 메모리 사용량 줄이고(low precision, quantization, weight-pruning) 
 
 ※ Convolution도 Matrix Multiplication이다.  
 ![image](https://user-images.githubusercontent.com/86472107/184046167-c6efb89a-a116-402d-b3c8-1507f0f8425f.png)  
@@ -153,6 +154,19 @@ Precision을 낮추면 해당 연산을 더 빠르게(throughput이 크게) 수�
 accuracy는 낮아져도 속도를 높일 수 있음  
 ![image](https://user-images.githubusercontent.com/86472107/184058560-5da8bd17-f689-4ade-aa17-3f18eafcf81e.png)
 
+***
+# Neural Rendering
+3D object/scene을 빠르게 rendering하기 위한 기술  
+
+### Neural Radiance Field(NeRF)
+Learn the implicit representation of the given scene  
+5D(position, direction) input으로 Rendering(color, density)을 출력하는 MLP를 학습  
+ray별로 sampling을 해 MLP에 넣어서 volume rendering하고 loss를 구해 back propagation  
+ray의 sample마다 구해진 color의 weighted sum이 최종 rendering image가 됨  
+![image](https://user-images.githubusercontent.com/86472107/184066770-e25677f1-e86e-4545-b4bf-f05d46266847.png)  
+![image](https://user-images.githubusercontent.com/86472107/184067495-ec653d37-d238-43e5-93bf-7b4e341ffa2f.png)  
+high computation cost로 real-time application으로 사용하긴 힘들었음..  
+![image](https://user-images.githubusercontent.com/86472107/184068548-a75d614f-06d0-4244-8c14-9fbe78030da5.png)
 
 
 
