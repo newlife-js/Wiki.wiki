@@ -106,7 +106,7 @@ Dense feature: user profile 등
 ### NN Accelerator
 CPU는 보통 느리고 power를 많이 사용  
 -> 특정 task(matrix multiplication 등)에 최적화된 highly tuned processor를 설계한 것   
-최대한 메모리 접근은 줄이고(데이터 재사용), 불필요한 연산은 줄이고(zero-skipping), 메모리 사용량 줄이고(low precision) 
+최대한 메모리 접근은 줄이고(데이터 재사용), 불필요한 연산은 줄이고(zero-skipping), 메모리 사용량 줄이고(low precision, weight-pruning) 
 
 ※ Convolution도 Matrix Multiplication이다.  
 ![image](https://user-images.githubusercontent.com/86472107/184046167-c6efb89a-a116-402d-b3c8-1507f0f8425f.png)  
