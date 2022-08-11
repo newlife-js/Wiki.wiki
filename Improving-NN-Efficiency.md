@@ -147,7 +147,11 @@ Precision을 낮추면 해당 연산을 더 빠르게(throughput이 크게) 수�
 ![image](https://user-images.githubusercontent.com/86472107/184056935-994ed837-276c-4987-a0a6-f640a661b292.png)
 
 ※ Zero Skipping: weight가 0인 element는 연산을 하지 않도록 해서 속도를 높임  
-![image](https://user-images.githubusercontent.com/86472107/184057036-ce51535f-4762-432b-a8e7-342795e13199.png)
+![image](https://user-images.githubusercontent.com/86472107/184057036-ce51535f-4762-432b-a8e7-342795e13199.png)  
+
+※ Weight Pruning: 불필요한 weight를 0으로 만들어서 sparsity를 높임  
+accuracy는 낮아져도 속도를 높일 수 있음  
+![image](https://user-images.githubusercontent.com/86472107/184058560-5da8bd17-f689-4ade-aa17-3f18eafcf81e.png)
 
 
 
