@@ -69,7 +69,7 @@ ex: 바둑, 로봇 움직임 등
 by 서울대학교 최진영 교수님
 
 ## Linear Regression
-**Regression**: a process a find a parametric model f_hat that gives the best fit of f for the observed samples  
+**Regression**: a process that finds a parametric model f_hat that gives the best fit of f for the observed samples  
 > y_i = f_hat(x_i) + &epsilon;_i  
 &epsilon;_i -> iid, zero mean, variance &sigma;^2  
 
