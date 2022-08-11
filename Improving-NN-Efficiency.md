@@ -105,7 +105,8 @@ Dense feature: user profile 등
 # NPU and Server Architecture
 ### NN Accelerator
 CPU는 보통 느리고 power를 많이 사용  
--> 특정 task(matrix multiplication 등)에 최적화된 highly tuned processor를 설계한 것 
+-> 특정 task(matrix multiplication 등)에 최적화된 highly tuned processor를 설계한 것   
+최대한 메모리 접근은 줄이고(데이터 재사용), 불필요한 연산은 줄이고(zero-skipping), 메모리 사용량 줄이고(low precision) 
 
 ※ Convolution도 Matrix Multiplication이다.  
 ![image](https://user-images.githubusercontent.com/86472107/184046167-c6efb89a-a116-402d-b3c8-1507f0f8425f.png)  
@@ -136,6 +137,18 @@ DRAM으로는 bandwidth 감당이 되지 않아 HBM(High-Bandwidth Memory)를 �
 
 ※ TPUv4i에서는 기존의 128x128 scalar product의 systolic array를 32x32-4x4 dot product로 바꿔서 chip 면적과 power 소모량을 줄임  
 ![image](https://user-images.githubusercontent.com/86472107/184048380-b930f049-e3e3-4612-9779-053876f3c260.png)
+
+### NVIDIA Tensor core
+NVIDIA Tensor core는 정해진 규격의 빠른 matrix multiplication 연산을 제공  
+![image](https://user-images.githubusercontent.com/86472107/184056691-fd25c5c7-b8c5-4cf4-9f40-0977d23a8673.png)  
+Precision을 낮추면 해당 연산을 더 빠르게(throughput이 크게) 수행  
+16bit -> 8bit -> 4bit  
+![image](https://user-images.githubusercontent.com/86472107/184056870-576d81d0-6524-4a24-8f9c-bca0de1b56a6.png)  
+![image](https://user-images.githubusercontent.com/86472107/184056935-994ed837-276c-4987-a0a6-f640a661b292.png)
+
+※ Zero Skipping: weight가 0인 element는 연산을 하지 않도록 해서 속도를 높임  
+![image](https://user-images.githubusercontent.com/86472107/184057036-ce51535f-4762-432b-a8e7-342795e13199.png)
+
 
 
 
