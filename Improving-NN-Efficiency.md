@@ -97,8 +97,45 @@ Word2Vec과 같은 방식으로 상품을 embedding
 ### Youtube
 ![image](https://user-images.githubusercontent.com/86472107/183821264-dcb99712-5321-425d-bbae-5505edb90f93.png)
 
-## Memory Problems
+### Memory Problems
 ![image](https://user-images.githubusercontent.com/86472107/183821306-20fe1164-2395-44f4-ae67-47742b456397.png)
 Sparse feature: user가 본 영상 정보, 검색 정보 등 -> embedding table이 큼  
 Dense feature: user profile 등  
+
+# NPU and Server Architecture
+### NN Accelerator
+CPU는 보통 느리고 power를 많이 사용  
+-> 특정 task(matrix multiplication 등)에 최적화된 highly tuned processor를 설계한 것 
+
+※ Convolution도 Matrix Multiplication이다.  
+![image](https://user-images.githubusercontent.com/86472107/184046167-c6efb89a-a116-402d-b3c8-1507f0f8425f.png)  
+- BLAS: matrix multiplication을 위한 library  
+- cuBLAS(BLAS in CUDA)  
+convolution을 matrix multiplication으로 하면 아래와 같이 중복되는 element가 많이 생김(memory-inefficient)  
+![image](https://user-images.githubusercontent.com/86472107/184046370-ca927160-2662-4a5f-8a8d-cb2717a8e8c9.png)
+cuBLAS는 중복된 형태 그대로를 DRAM에 가지고 있지만, cuDNN은 원본 그대로로 가지고 있다가 Cache로 넘기기 때문에 더 memory-efficient  
+![image](https://user-images.githubusercontent.com/86472107/184046421-36ebeff1-5b14-4f8d-b10b-03947596cde1.png)  
+
+### Systolic Array Matrix Multiplication
+![image](https://user-images.githubusercontent.com/86472107/184046570-fea0db25-18db-44d1-a5ec-07249e2bf747.png)  
+가로로는 input이 들어가고, 세로로는 partial sum이 들어옴(matrix 하나는 cell에 저장되어 있고)  
+![image](https://user-images.githubusercontent.com/86472107/184046661-1addf816-1768-4354-a485-f9d2cebc0dbb.png)
+![image](https://user-images.githubusercontent.com/86472107/184046696-06201be8-06f5-4da0-9297-dd90e3c2ae4a.png)
+
+※ 2D Convolution을 1D convolution의 concat으로 생각하고 Hardware로 2D convolution을 구현  
+![image](https://user-images.githubusercontent.com/86472107/184046887-7f864e1e-ee05-42a0-ab79-af2098a3de9d.png)
+
+### Memory Bandwidth
+matrix의 weights들은 한번만 쓰고 버리기 때문에 메모리 접근 횟수가 많음  
+-> batch 처리를 통해 matrix를 재사용하도록 함  
+DRAM으로는 bandwidth 감당이 되지 않아 HBM(High-Bandwidth Memory)를 쓰게 됨  
+
+#### TPU
+![image](https://user-images.githubusercontent.com/86472107/184047423-67f590c5-b561-4b02-a185-f5612970c3c8.png)
+![image](https://user-images.githubusercontent.com/86472107/184047606-1bf0bf61-fbe4-45d0-a042-4d75901c0c49.png)
+
+※ TPUv4i에서는 기존의 128x128 scalar product의 systolic array를 32x32-4x4 dot product로 바꿔서 chip 면적과 power 소모량을 줄임  
+![image](https://user-images.githubusercontent.com/86472107/184048380-b930f049-e3e3-4612-9779-053876f3c260.png)
+
+
 
