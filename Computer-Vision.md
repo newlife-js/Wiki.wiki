@@ -17,7 +17,7 @@ by 카이스트 윤국진 교수님
 - Simultaneous Localization and Mapping(SLAM): 주변 환경의 지도를 작성
 #### Scene
 - Ground Plane Detection
-- Road surfate profile estimation
+- Road surface profile estimation
 - Semantic segmentation
 #### Object
 - Object detection/recognition/categorization
