@@ -161,7 +161,7 @@ p_&theta; 분포를 따르는 &tau;에 대해 위 식의 기댓값을 구하는 
 최종 식은 transition probability에 의존하지 않게 된다.  
 expectation을 sample mean으로 대체해서 계산하면 gradient를 구할 수 있다.(REINFORCE algorithm)  
 &tau;에 대한 sampling은 현재 policy를 바탕으로 해야 함  
-##### 장점: simple, unbiased gradient, locall optimal solution
+##### 장점: simple, unbiased gradient, local optimal solution
 ##### 단점: high variance of the gradient, on policy(huge # of samples required)
 
 ※ variance를 줄이기 위해 reward에 baseline을 설정(value function으로)해준다.
