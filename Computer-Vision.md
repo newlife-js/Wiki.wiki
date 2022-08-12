@@ -68,6 +68,7 @@ aperture를 작게 하면 DoF가 늘어남
 
 ※ Real Lens는 색수차, Vignetting, 광각 왜곡, lens glare같은 문제가 발생함  
 
+[카메라 좌표계 참고](https://darkpgmr.tistory.com/77)
 ### Camera Calibration
 #### Camera coordinate
 ![image](https://user-images.githubusercontent.com/86472107/173976640-08334f85-ba7e-41b1-ad72-ffae914fe746.png)  
