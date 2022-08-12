@@ -141,7 +141,7 @@ tabular methods(action value function을 table 형태로 만드는 것)는 메�
 SGD나 batchGD 등의 방법을 통해서 최적의 w를 찾음  
 
 ## DQN(Deep Q-Networks)
-[참고](https://jsideas.net/dqn/)
+[참고](https://jsideas.net/dqn/)  
 DeepRL: value function approximation을 DNN을 통해서 수행  
 + Experience Replay(Replay buffer): 해당 시점 근처의 데이터만 sampling하면 잘못된 fitting이 될 수 있어(연속된 상태 간 correlation으로 인해) 이전 sampling들을 저장해서 fitting하는 데 사용, 데이터도 재사용할 수 있어 효율성도 높음  
 + Fixed Q target: consistent and stable training을 위해 특정 학습 횟수동안 타겟(Q(s',a): &theta;-)을 고정한다  
