@@ -28,6 +28,7 @@ NVIDIA에서는 streaming multiprocessors(SM), AMD에서는 computing units으�
 ※ Thread: 개별적인 register set을 가지고 연산을 함  
 여러 Thread가 하나의 Block으로 묶임  
 여러 Block은 하나의 Grid로 묶임  
+![image](https://user-images.githubusercontent.com/86472107/184287155-0fb85a62-8186-407b-9abf-f8b4d2a71e6e.png)
 
 ### CUDA coding
 #### Function
@@ -58,5 +59,43 @@ HW 구성을 보고 특성에 맞게 적정 thread 수, block 수를 고려하�
 GPU(device)를 CPU(host) program의 Accelerator로 활용
 ![image](https://user-images.githubusercontent.com/86472107/184279040-dcf5e975-b8fe-42c5-b806-ddb35553bb24.png)
 
-### CUDA Programming Language
-![image](https://user-images.githubusercontent.com/86472107/184279211-92363a03-fc89-4581-abd2-087b8cdefde9.png)
+#### CUDA Programming Language
+![image](https://user-images.githubusercontent.com/86472107/184279211-92363a03-fc89-4581-abd2-087b8cdefde9.png)  
+block dim, index 등을 통해서 global thread index를 구해서 연산에 사용  
+
+#### CUDA Program Structure
+![image](https://user-images.githubusercontent.com/86472107/184286904-1d9308c3-8e71-49c8-bc32-18fb71c77401.png)
+
+#### Device 메모리 구조
+![image](https://user-images.githubusercontent.com/86472107/184287495-00544a1c-0c41-4462-85db-cad3f16af2f0.png)  
+Global Memory: HBM, GDDR 등 GPU DRAM를 의미
+
+#### Function Declaration
+![image](https://user-images.githubusercontent.com/86472107/184287570-ac8e54a9-c294-4188-addb-0c204d8bb10b.png)
+
+#### GPU Thread Level Parallelism
+thread별 다른 tid를 갖고 있기 때문에 병렬 연산이 가능  
+![image](https://user-images.githubusercontent.com/86472107/184288093-9e856b6a-3335-4078-ab46-9d3243b58a33.png)
+
+#### 기본 CUDA API
+```c
+int a = atoi(argv[1]);
+int b = atoi(argv[2]);
+int c = 0;
+
+int *c_dev = 0;
+cudaMalloc(&c_dev, sizeof(int));
+// GPU memory의 c_dev 주소에 int(4byte) 크기의 메모리를 할당
+
+add<<1, 1>>(a, b, c_dev);
+// CPU의 a, b를 더해서 GPU의 c_dev에 저장
+
+cudaMemcpy(&c, c_dev, sizeof(int), cudaMemcpyDeviceToHost);
+// CPU의 c 주소에 GPU c_dev 주소의 4byte 만큼을 복사해옴
+
+cudaFree(c_dev)
+// GPU c_dev 주소를 비움
+```
+
+■ Vector Addition 코드  
+![image](https://user-images.githubusercontent.com/86472107/184288985-339ede90-e0b9-442d-8959-74fbbd632413.png)
