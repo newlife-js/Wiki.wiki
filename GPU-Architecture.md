@@ -13,5 +13,35 @@ discrete GPU에서는 System memory에 직접 접근할 수 없어 속도가 느
 -> or CXL이나 NVLINK와 같은 직접 접근 기술이 필요  
 Virtual Memory(Unified Memory): System memory에서 자동으로 graphics memory로 전송  
 
-- Symmetric Multiprocessors(SMP) vs Distributed Shared Memory(DSM)  
+- Symmetric Multiprocessors(SMP) vs Distributed Shared Memory(DSM, NUMA)  
 ![image](https://user-images.githubusercontent.com/86472107/184268151-e28c5609-6bc7-4fc6-b6ca-e20a13e04ac1.png)
+
+- CPU의 Device Driver의 역할  
+GPU에서 접근 가능한 메모리에 information(code)을 translate,  
+GPU가 연산하도록 신호 보냄  
+
+- GPU는 많은 Core(SIMT: single-instruction multiple-thread)로 이루어짐  
+NVIDIA에서는 streaming multiprocessors(SM), AMD에서는 computing units으로 부름  
+각 코어는 수천개의 thread를 돌림  
+![image](https://user-images.githubusercontent.com/86472107/184271213-db8a052f-aa56-445a-a889-0e85f9d229e6.png)
+
+※ Thread: 개별적인 register set을 가지고 연산을 함  
+여러 Thread가 하나의 Block으로 묶임  
+여러 Block은 하나의 Grid로 묶임  
+
+### CUDA coding
+#### Function
+host(system processor) function은 __host__로 declare, GPU function은 __device__로 declare함  
+
+- function call syntax  
+![image](https://user-images.githubusercontent.com/86472107/184274996-08c8b00c-6404-481c-8d3a-9e19ae5227b3.png)  
+dimGrid: Block이 어떤 dimensionality로 이루어져 있는지  
+dimBlock: Thread가 어떤 dimensionality로 이루어져 있는지  
+예시)  
+![image](https://user-images.githubusercontent.com/86472107/184275073-8385675e-ea8a-4dc5-8557-c56798c9d6bf.png)  
+여기서 각 dimensionality는 (nblocks,) (256,) 이라고 보면 됨  
+![image](https://user-images.githubusercontent.com/86472107/184275197-c0671a1d-a128-4890-a8b0-ab3cdb7c05f8.png)  
+1개 Thread Block = 16 Warp(32 thread) = 512 Thread
+16 Block * 512 Thread/Block -> 2^13(8192) Thread  
+HW 구성을 보고 특성에 맞게 적정 thread 수, block 수를 고려하여 cuda coding을 함  
+
