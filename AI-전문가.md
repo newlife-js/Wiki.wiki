@@ -28,7 +28,7 @@
 * 시스템
   * [DNN Accelerator(08.08 ~ 08.09)](https://github.com/newlife-js/Wiki/wiki/DNN-Accelerator)
   * [Improving NN Efficiency(08.10 ~ 08.11)](https://github.com/newlife-js/Wiki/wiki/Improving-NN-Efficiency)
-  * [GPU Architecture(08.12, 08.15)](https://github.com/newlife-js/Wiki/wiki/GPU-Architecture)
+  * [GPU Architecture(08.12, 08.16)](https://github.com/newlife-js/Wiki/wiki/GPU-Architecture)
 
 * [Wine Recommender](https://github.com/newlife-js/Wiki/wiki/Wine-Recommender)
 
