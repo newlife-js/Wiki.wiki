@@ -39,9 +39,24 @@ dimGrid: Block이 어떤 dimensionality로 이루어져 있는지
 dimBlock: Thread가 어떤 dimensionality로 이루어져 있는지  
 예시)  
 ![image](https://user-images.githubusercontent.com/86472107/184275073-8385675e-ea8a-4dc5-8557-c56798c9d6bf.png)  
-여기서 각 dimensionality는 (nblocks,) (256,) 이라고 보면 됨  
+여기서 각 dimensionality는 (nblocks, 1, 1) (256, 1, 1) 이라고 보면 됨  
 ![image](https://user-images.githubusercontent.com/86472107/184275197-c0671a1d-a128-4890-a8b0-ab3cdb7c05f8.png)  
-1개 Thread Block = 16 Warp(32 thread) = 512 Thread
+1개 Thread Block = 16 Warp(32 thread) = 512 Thread  
 16 Block * 512 Thread/Block -> 2^13(8192) Thread  
 HW 구성을 보고 특성에 맞게 적정 thread 수, block 수를 고려하여 cuda coding을 함  
 
+### History of GPU
+![image](https://user-images.githubusercontent.com/86472107/184277473-faab77c3-2bf5-4828-b3c8-6214af190c77.png)  
+![image](https://user-images.githubusercontent.com/86472107/184278025-d4746e29-8f0a-4a9b-ba31-6007593a8e5a.png)  
+![image](https://user-images.githubusercontent.com/86472107/184278053-e0930dbb-819a-42db-9956-9effc4f480df.png)
+
+## GPGPU(General-Purpose computing on GPU)
+컴퓨터 그래픽이 아닌 일반 연산에 GPU를 사용(CUDA, OpenCL 등)  
+![image](https://user-images.githubusercontent.com/86472107/184278589-f811fe17-e670-417d-8d08-516cb21c3e5e.png)
+
+### CUDA(Compute Unified Device Architecture)
+GPU(device)를 CPU(host) program의 Accelerator로 활용
+![image](https://user-images.githubusercontent.com/86472107/184279040-dcf5e975-b8fe-42c5-b806-ddb35553bb24.png)
+
+### CUDA Programming Language
+![image](https://user-images.githubusercontent.com/86472107/184279211-92363a03-fc89-4581-abd2-087b8cdefde9.png)
