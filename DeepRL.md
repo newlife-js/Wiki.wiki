@@ -168,7 +168,7 @@ expectation을 sample mean으로 대체해서 계산하면 gradient를 구할 �
 ![image](https://user-images.githubusercontent.com/86472107/174229135-09123687-0bc3-4347-8db4-e6f20d0dc590.png)  
 
 #### Actor-Critic algorithm
-위의 value function을 fit하기 위한 방법
+위의 value function을 fit하기 위한 방법  
 ![image](https://user-images.githubusercontent.com/86472107/174233006-22a98763-bb5a-4234-b11a-d25496a989dc.png)
 Critic: action value function을 통해 현재의 policy를 평가  
 Actor: policy gradient로 &theta;를 update  
