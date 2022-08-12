@@ -39,7 +39,7 @@ Jaccard similarity(k-hop 내에서 u,v가 공유하는 node의 수)를 사용하
 
 3. Random-walk Embeddings  
 [참고](https://velog.io/@tobigsgnn1415/Node-Embeddings#3-2-%EB%9E%9C%EB%8D%A4%EC%9B%8C%ED%81%AC%EB%9E%80)  
-node u에서 v로 가는 random walk(node sequence)의 확률을 추정하고, random woalk statistics를 encodiing하는 embedding을 optimize함  
+node u에서 v로 가는 random walk(node sequence)의 확률을 추정하고, random walk statistics를 encoding하는 embedding을 optimize함  
 node u, v가 전체 random walk(모든 node에 대한 random walk)에서 u와 v가 같이 등장하는 확률이 높다면, 두 node는 가까움  
 **장점**: local/high-order neighborhood information을 통합(exprexxivity), random walk에 함께 나타나는 pair에 대해서만 고려하면 됨(efficiency)  
 
