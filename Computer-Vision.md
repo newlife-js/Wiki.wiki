@@ -160,7 +160,7 @@ optical flow는 밝기 패턴의 변화와 연관된 velocity의 2D distribution
 ※ Motion Field: 3차원에서의 움직임을 2D로 projection한 것  
 
 두 이미지로부터 pixel motion을 estimate하는 것..  
-- 주변 pixel 중 같은 색깔을 같는 pixel을 찾는다.  
+- 주변 pixel 중 같은 색깔을 갖는 pixel을 찾는다.  
  color constancy(같은 point는 같은 color를 가짐), small motion(point는 너무 멀리 움직이지 않음)을 가정  
 위 가정으로는 아래와 같이 equation 1밖에 얻지 못함(변수는 2개)  
 ![image](https://user-images.githubusercontent.com/86472107/174009001-950c8db4-3c57-4555-85d2-ec8186eb2a0b.png)  
