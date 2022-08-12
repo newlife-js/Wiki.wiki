@@ -1,7 +1,7 @@
 by 서울대학교 양인순교수님
 
 ## Reinforcement Learning 기초
-Goal: maximize the expected cumulative reward
+Goal: maximize the expected cumulative reward  
 ![image](https://user-images.githubusercontent.com/86472107/184296263-80c0c069-6b43-4cba-ad77-9aad917ae1a6.png)
 - Agent
 > observes state s_t  
