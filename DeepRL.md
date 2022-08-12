@@ -42,6 +42,7 @@ deterministic vs stochastic(randomized)
 - Complex sensory inputs
 - Fast adaptation(환경이 너무 빨리 바뀜)
 - Reliability, safety(자율주행 인명사고 위험)  
+
 => Deep learning 적용
 - can process complex sensory inputs
 - can handle unstructured environments
