@@ -57,10 +57,10 @@ convolutional filter가 깊어질수록 고차원의 feature를 뽑아낼 수 �
 ***
 ## Image Formation and Camera Model
 ### Pinhole Model
-![image](https://user-images.githubusercontent.com/86472107/173973656-39367913-b6ad-47df-9b15-eb70010c5a89.png)
+![image](https://user-images.githubusercontent.com/86472107/173973656-39367913-b6ad-47df-9b15-eb70010c5a89.png)  
 pinhole size가 크면 여러 방향에서의 빛의 average되어 blur되고, 작으면 회절로 인해 blur됨  
 -> Lens를 사용  
-![image](https://user-images.githubusercontent.com/86472107/173974058-52efb787-d741-499d-a6ab-afbbf4b05a98.png)
+![image](https://user-images.githubusercontent.com/86472107/173974058-52efb787-d741-499d-a6ab-afbbf4b05a98.png)  
 위 식이 성립하도록 거리를 조정하면 pinhole model이 적용되어 focus가 잘 맞음  
 
 ■ Depth of Field: 초점이 잘 맞는 범위  
@@ -88,11 +88,11 @@ SVD 및 선형대수를 이용해서 내부/외부 변수를 구할 수 있음
 ***
 ### Projective Geometry
 3x3 matrix로 plane projective transformation을 수행하여 다른 image coordinate에서의 plane을 변환할 수 있음(homography)  
-![image](https://user-images.githubusercontent.com/86472107/173992412-a12c46c3-3ca1-456a-a350-b534b08f5a4a.png)
+![image](https://user-images.githubusercontent.com/86472107/173992412-a12c46c3-3ca1-456a-a350-b534b08f5a4a.png)  
 
 #### Vanishing Points(소실점)
 projection of a point at infinity  
-![image](https://user-images.githubusercontent.com/86472107/173992159-6b38ce32-e180-45ee-855b-3424c100ac7a.png)
+![image](https://user-images.githubusercontent.com/86472107/173992159-6b38ce32-e180-45ee-855b-3424c100ac7a.png)  
 - 두 평행선은 같은 vanishing point를 갖는다.
 
 #### Vanishing Line
@@ -141,7 +141,7 @@ pixel 단위로 비교하면 ambiguity가 크므로, window기반 매칭을 수�
 2) Global methods
 cost function을 minimizing하는 depth surface를 찾음  
 cost function: Data cost(likelihood) + Discontinuity cost(prior)  
-![image](https://user-images.githubusercontent.com/86472107/173999847-e44e524c-c0c3-4bb3-b673-0f126c8314e8.png)
+![image](https://user-images.githubusercontent.com/86472107/173999847-e44e524c-c0c3-4bb3-b673-0f126c8314e8.png)  
 
 #### Challenges
 Photometric variations(밝기의 차이), occlusion, texture-less areas, repetitive patterns, reflections  
