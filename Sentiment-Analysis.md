@@ -28,7 +28,7 @@ Sentiment = Feelings(Attitude, Emotion, Opinion)
 ### Term-document matrix
 문서별로 term의 occurence를 matrix로 표현한 것  
 occurence가 높은 term을 주제로 선택  
-다른 의미를 가진 단어(다의어)의 경우 그 의미를 제대로 반영하지 못함  
+다른 의미를 가진 단어(다의어)의 경우 의미가 다르게 쓰여도 같은 의미로 생각  
 -> latent meaning을 이끌어내는 방법이 필요  
 
 ### Latent Semantic Analysis(LSA)
