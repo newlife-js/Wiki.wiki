@@ -6,9 +6,9 @@ by 연세대학교 최종현 교수님
 학습에 없었던 데이터에 대한 추론을 잘하기 위해 추가한 가정, regularizer와 같은 bias를 사용  
 fitting보다는 generalization을 위해 bias를 추가  
 
-■ bias-variance tradeoff
+■ bias-variance tradeoff  
 data에는 noise가 존재하기 때문에 high-complex 모델을 사용하면 overfit될 수 있음  
-tarining error: model이 복잡할수록 작아짐, 데이터가 많을수록 커짐
+tarining error: model이 복잡할수록 작아짐, 데이터가 많을수록 커짐  
 true error(prediction error): model이 복잡해질수록 작아지다가 어느 순간 다시 커짐, 데이터가 많을수록 작아짐  
 
 - Neural network architectures  
