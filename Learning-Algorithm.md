@@ -25,7 +25,7 @@ Multi-task & Sequential learning
 ![image](https://user-images.githubusercontent.com/86472107/180106561-f838c09f-09c5-45a0-885e-2009b6f8fa0d.png)  
 
 - Task-incremental learning(Task-IL): 어떤 task인지 주어졌을 때 0/1 판별  
-- Doomain-incremental learning(Domain-IL): 어떤 task인지 주어지지 않고 0/1 중에 하나만 고르도록  
+- Domain-incremental learning(Domain-IL): 어떤 task인지 주어지지 않고 0/1 중에 하나만 고르도록  
 - Class-incremental learning(Class-IL): 모든 task에 속하는 class(0~9) 판별  
 ![image](https://user-images.githubusercontent.com/86472107/180108132-f3f2244e-39af-4504-b998-058d5386d712.png)
 
