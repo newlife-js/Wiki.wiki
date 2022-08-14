@@ -5,7 +5,7 @@ by 서울대학교 문태섭 교수님
 하지만 현실에서는 데이터의 특성(분포)이 계속 변함, target task도 계속 많아지고 어려워지지만 학습 데이터는 적음  
 ![image](https://user-images.githubusercontent.com/86472107/180106115-4f40ab93-819d-46fc-8c1b-92b347f38ea1.png)  
 - DL models are EXTREMELY complex  
-모델들이 critical decisions을 내리는 경우가 많아 설명할 수 있는 게 중요함  
+모델들이 critical decisions(의학 진단, 자율 주행)을 내리는 경우가 많아 설명할 수 있는 게 중요함  
 unfair bias를 갖게 되는 경우도 많음  
 
 # Adaptive Machine Learning(AML)
