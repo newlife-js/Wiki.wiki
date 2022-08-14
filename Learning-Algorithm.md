@@ -93,15 +93,15 @@ g^&tilde;: 새로 들어온 task 데이터에서의 gradient / g_k: 이전 task 
 
 #### Averaged GEM(A-GEM)
 지나간 task들의 평균 episodic memory loss를 constraint로 사용  
-![image](https://user-images.githubusercontent.com/86472107/180130870-3bbe6acf-d62a-4dd9-85c2-e6c420d64786.png)
+![image](https://user-images.githubusercontent.com/86472107/180130870-3bbe6acf-d62a-4dd9-85c2-e6c420d64786.png)  
 -> GEM보다 훨씬 좋은 연산/메모리 efficiency  
 
 ※ (A-)GEM은 데이터 자체가 아니라 데이터의 loss의 gradient를 사용하기 때문에 actual data의 정보를 저장하는 효용이 떨어짐  
 
 #### Experience Replay(ER)
-Directly train on the examples stored in a memory
+Directly train on the examples stored in a memory  
 새로운 데이터 batch(g)만큼을 memory로부터 batch(g_ref)를 뽑아서(doubled minibatch) gradient를 구해서 parameter update  
-![image](https://user-images.githubusercontent.com/86472107/180131550-a6f93686-9c6b-4f00-81d0-2bdb30aec493.png)
+![image](https://user-images.githubusercontent.com/86472107/180131550-a6f93686-9c6b-4f00-81d0-2bdb30aec493.png)  
 
 ### Parameter Isolation-based
 regularization, memory-based는 fixed model capacity(memory size)만을 고려  
