@@ -36,3 +36,4 @@
 
 * 참고하면 좋을 것들
   * [딥러닝을 이용한 자연어 처리 입문](https://wikidocs.net/book/2155)
+  * [Cross Entropy](https://github.com/newlife-js/Wiki/wiki/Cross-Entropy)
