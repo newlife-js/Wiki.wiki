@@ -16,8 +16,8 @@ unfair bias를 갖게 되는 경우도 많음
 - Transfer Learning  
 새로운 task에 대해 학습(overcome forgetting에 대해서는 no, only forward transfer)  
 ![image](https://user-images.githubusercontent.com/86472107/180107172-5674108c-78d1-49da-bdae-e6aca8e3de61.png)
-- Domnain Adaptation  
-![image](https://user-images.githubusercontent.com/86472107/180107182-02a29ce0-5b75-4fc9-a26e-c41f6ef78be5.png)
+- Domain Adaptation  
+![image](https://user-images.githubusercontent.com/86472107/184521985-9adc1e8f-0345-411c-a810-05bd9ef6d8c0.png)
 
 ## Continual(Lifelong) Learning
 Multi-task & Sequential learning  
