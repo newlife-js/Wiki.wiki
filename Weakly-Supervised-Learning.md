@@ -10,6 +10,8 @@ fitting보다는 generalization을 위해 bias를 추가
 data에는 noise가 존재하기 때문에 high-complex 모델을 사용하면 overfit될 수 있음  
 tarining error: model이 복잡할수록 작아짐, 데이터가 많을수록 커짐  
 true error(prediction error): model이 복잡해질수록 작아지다가 어느 순간 다시 커짐, 데이터가 많을수록 작아짐  
+![image](https://user-images.githubusercontent.com/86472107/184529151-87a5cc13-cfc8-428c-bc4b-aecdc6679a7b.png)
+![image](https://user-images.githubusercontent.com/86472107/184529161-20d4bf35-ea84-42f7-bf56-23845851a19a.png)
 
 - Neural network architectures  
 CNN(공간 관계), RNN(시간 관계), GNN  
