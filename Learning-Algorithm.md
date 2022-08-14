@@ -84,10 +84,10 @@ node-level이기 때문에 weight-level보다 적은 regularization parameters�
 ### Replay Memory-based
 #### Gradient episodic memory(GEM)
 task당 적은 수의 sample들을 메모리(M)에 저장  
-![image](https://user-images.githubusercontent.com/86472107/180123107-4b1e98f3-3d8f-4275-b651-ee87c006ab64.png)
-![image](https://user-images.githubusercontent.com/86472107/180123280-b2700fd1-65dc-4d98-a747-89f24b35f33c.png)
-g^&tilda;: 새로 들어온 task 데이터에서의 gradient / g_k: 이전 task 데이터에서의 gradient -> 내적이 0보다 크도록(방향이 비슷하도록)  
-![image](https://user-images.githubusercontent.com/86472107/180123398-008be53e-7a8d-4820-8298-6f80e48448fd.png)
+![image](https://user-images.githubusercontent.com/86472107/180123107-4b1e98f3-3d8f-4275-b651-ee87c006ab64.png)  
+![image](https://user-images.githubusercontent.com/86472107/180123280-b2700fd1-65dc-4d98-a747-89f24b35f33c.png)  
+g^&tilde;: 새로 들어온 task 데이터에서의 gradient / g_k: 이전 task 데이터에서의 gradient -> 내적이 0보다 크도록(방향이 비슷하도록)  
+![image](https://user-images.githubusercontent.com/86472107/180123398-008be53e-7a8d-4820-8298-6f80e48448fd.png)  
 
 ※ GEM은 연산과 메모리 cost가 큼
 
