@@ -145,10 +145,10 @@ DEN과 Piggyback을 합침
 ![image](https://user-images.githubusercontent.com/86472107/180337788-9c7f75b8-97b7-47e9-a367-9be480e7ed1b.png)  
 p(T): Task들의 distribution  
 
-■ 문제 정의: 적은 training samples로부터 test samples를 예측
+■ 문제 정의: 적은 training samples로부터 test samples를 예측  
 예) Few-shot classification  
 여러 task에 대한 training/trest dataset을 포함하는 Meta-training dataset이 존재  
-![image](https://user-images.githubusercont ent.com/86472107/180339289-fce380f2-c5af-4a26-ad2a-e59c7e01d3f0.png)
+![image](https://user-images.githubusercontent.com/86472107/180339289-fce380f2-c5af-4a26-ad2a-e59c7e01d3f0.png)
 
 ### Model-based
 ![image](https://user-images.githubusercontent.com/86472107/180340538-48ee4a60-45f2-4e49-b5b9-d829d15fcfcc.png)
