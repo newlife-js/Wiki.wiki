@@ -1,7 +1,7 @@
 by 서울대학교 문태섭 교수님
 
 ### Supervised learning의 한계
-- requires LARGE training data in BATCH
+- requires LARGE training data in BATCH  
 하지만 현실에서는 데이터의 특성(분포)이 계속 변함, target task도 계속 많아지고 어려워지지만 학습 데이터는 적음  
 ![image](https://user-images.githubusercontent.com/86472107/180106115-4f40ab93-819d-46fc-8c1b-92b347f38ea1.png)  
 - DL models are EXTREMELY complex
