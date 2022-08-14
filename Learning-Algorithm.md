@@ -53,7 +53,7 @@ Mainly focus on the stability
 #### Elastic Weight Consolidation(EWC)
 - single task case  
 ![image](https://user-images.githubusercontent.com/86472107/180112124-9f25d24a-21bf-4169-ad5a-7d5f0c71325f.png)  
-p(&theta;|D) = p(D|&theta;)P(&theta) / p(D), p(D)는 control할 수 없음..  
+p(&theta;|D) = p(D|&theta;)P(&theta;) / p(D),   p(D)는 control할 수 없음..  
 -> two tasks  
 task1 학습하고 난 정보를 prior로(regularizer로) 사용  
 ![image](https://user-images.githubusercontent.com/86472107/180112070-7a037189-a40d-462f-b6ae-bfc9ef1cbb44.png)
