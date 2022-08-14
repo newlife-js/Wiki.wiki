@@ -19,3 +19,5 @@ TF-IDF를 넣으려면 review를 종합해서 하나의 sentence로 만들어줘
 
 [참고](https://towardsdatascience.com/robosomm-chapter-3-wine-embeddings-and-a-wine-recommender-9fc678f1041e)
 
+
+BERT로 품종/나라/등을 각각 예측하도록 해서 거기서 나온 것들로 MLP 돌려서 추천해주도록
