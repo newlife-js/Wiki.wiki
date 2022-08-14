@@ -70,7 +70,7 @@ p(&theta;|D)을 Gaussian distribution으로 근사(최빈값을 mean으로, cova
 #### Variational Continual Learning(VCL)
 EWC처럼 &theta;의 point estimate를 구하는 것이 아니라, &theta;의 distribution(q_t)을 구함  
 ![image](https://user-images.githubusercontent.com/86472107/180118847-ce9a45db-ef79-4724-9652-8550368e74f0.png)  
-Use a tractable distibution q_t(&theta;) to approximate p(&theta|D_1:t)  
+Use a tractable distibution q_t(&theta;) to approximate p(&theta;|D_1:t)  
 Maximize ELBO(Evidence Lower Bound)  
 ![image](https://user-images.githubusercontent.com/86472107/180119385-bf3162af-c2a0-4dc7-845e-ef546a26c5ef.png)  
 ![image](https://user-images.githubusercontent.com/86472107/180120426-e76b2a3c-72b9-4500-aed2-3fc300a9557d.png)
