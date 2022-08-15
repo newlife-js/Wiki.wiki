@@ -12,6 +12,7 @@ f=0이 surface, f>0 외부, f<0 내부
 Boolean Operation(union, intersection)을 이용해서 새로운 geometry를 만들 수 있음  
 
 예) algebraic surfaces, constructive solid geometry, level set methods, blobby surfaces, fractals
+![image](https://user-images.githubusercontent.com/86472107/184613028-cddd1391-028a-44e6-baaa-05d02e00c004.png)
 
 #### Explicit representation
 모든 point(x, y, z)가 직접적으로 주어짐  
