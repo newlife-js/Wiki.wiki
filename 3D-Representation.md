@@ -11,6 +11,8 @@ surface points(x,y,z)를 직접적으로 알지는 못하지만, 특정 relation
 f=0이 surface, f>0 외부, f<0 내부  
 Boolean Operation(union, intersection)을 이용해서 새로운 geometry를 만들 수 있음  
 
+예) algebraic surfaces, constructive solid geometry, level set methods, blobby surfaces, fractals
+
 #### Explicit representation
 모든 point(x, y, z)가 직접적으로 주어짐  
 예) triangle meshes, polygon meshes, subdivision surfaces, NURBS, point clouds
