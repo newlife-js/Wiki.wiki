@@ -99,3 +99,17 @@ cudaFree(c_dev)
 
 ■ Vector Addition 코드  
 ![image](https://user-images.githubusercontent.com/86472107/184288985-339ede90-e0b9-442d-8959-74fbbd632413.png)
+
+***
+# GPU MicroArchitecture
+### SM(Streaming Multiprocessor)
+![image](https://user-images.githubusercontent.com/86472107/184765640-513bb6f5-a52c-46d1-923c-ba563a21ab17.png)
+### GPU Memory
+![image](https://user-images.githubusercontent.com/86472107/184775840-586fa575-548e-461c-8530-0d7adafbf485.png)
+
+## Tensor Core
+4x4 Matrix Multiply + Accumulation을 하는 accelerator  
+-> 16x16, 8x16 등의 연산이 가능하도록 4x4로 변환하여 연산하는 API 제공
+![image](https://user-images.githubusercontent.com/86472107/184781638-686b7c9a-e40a-480f-9a6c-68acda613ca1.png)  
+![image](https://user-images.githubusercontent.com/86472107/184781506-d098399b-ecf1-4f2b-8fd3-3fe95d62b573.png)  
+
