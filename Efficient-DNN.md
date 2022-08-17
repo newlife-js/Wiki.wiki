@@ -43,6 +43,18 @@ Activation Function(ReLU)에 조작을 가해서 0이 되는 숫자를 늘려서
 -> Memory access, power consumption ↓  
 
 
+### DNN Quantization
+- PTQ(Post-Training Quantization): directly converts parameters and activations to reduced-precision  
+![image](https://user-images.githubusercontent.com/86472107/185025909-8ad34e1b-327c-4848-a49a-a8dda7f69409.png)
+scale: -|max| ~ +|max|로 scaling하게 되면 한쪽은 낭비되는 부분이 생길 수 있음  
+-> threshold를 두어서 threshold 밖의 값들은 최소/최대값으로 매핑  
+(threshold는 KL divergence로 scale 이전과 이후의 차이가 작은 값으로 선정)  
+![image](https://user-images.githubusercontent.com/86472107/185026331-af541959-b32b-4cf1-8104-d4cb70fd803f.png)
+
+
+- QAT(Quantization-Aware Training): explotis re-training to compensate quantization error  
+시간, resource 많이 필요  
+![image](https://user-images.githubusercontent.com/86472107/185025921-3c06f21c-0e51-41b6-bb11-7b6f4e606d66.png)
 
 
 
