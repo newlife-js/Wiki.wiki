@@ -41,7 +41,7 @@ Boolean Operation(union, intersection)을 이용해서 새로운 geometry를 만
 ![image](https://user-images.githubusercontent.com/86472107/178651721-c1b6d8b9-7a60-4100-8ba2-5c0b043284cb.png)  
 #### Rendering
 Scene parameters(shape, material, camera, lighting)로부터 image(RGB, Depth)를 만들어내는 것  
-- Rasterization: 3D scene의 color를 그대로 pixel에 projcetion(그림자가 없음)  
+- Rasterization: 3D scene의 color를 그대로 pixel에 projection(그림자가 없음)  
 - Ray tracing: 복잡한 빛의 작용을 모두 고려하여 projection(그림자 등 다양한 빛의 의한 현상을 담음)  
  Light, Light sources, Materials and shapes, Cameras를 모델링에 사용
 
