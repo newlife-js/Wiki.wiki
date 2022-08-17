@@ -45,6 +45,7 @@ Activation Function(ReLU)에 조작을 가해서 0이 되는 숫자를 늘려서
 
 ### DNN Quantization
 - PTQ(Post-Training Quantization): directly converts parameters and activations to reduced-precision  
+이미 다 학습된 pre-trained model에 calibration/quantization만 하는 방식  
 ![image](https://user-images.githubusercontent.com/86472107/185025909-8ad34e1b-327c-4848-a49a-a8dda7f69409.png)
 scale: -|max| ~ +|max|로 scaling하게 되면 한쪽은 낭비되는 부분이 생길 수 있음  
 -> threshold를 두어서 threshold 밖의 값들은 최소/최대값으로 매핑  
@@ -53,8 +54,33 @@ scale: -|max| ~ +|max|로 scaling하게 되면 한쪽은 낭비되는 부분이 
 
 
 - QAT(Quantization-Aware Training): explotis re-training to compensate quantization error  
+실제 training data로 quantized된 parameter들을 최적화 해가면서 iteration을 통해 re-training  
 시간, resource 많이 필요  
 ![image](https://user-images.githubusercontent.com/86472107/185025921-3c06f21c-0e51-41b6-bb11-7b6f4e606d66.png)
 
+※ State-Through Estimator(STE)  
+quantizer(round operation)는 미분 가능하지 않으므로, step-function을 linear하게 만들어서 미분값을 구할 수 있도록 함  
+![image](https://user-images.githubusercontent.com/86472107/185037245-67b29fc2-a2d7-40be-ac48-14a1df0c468b.png)  
+![image](https://user-images.githubusercontent.com/86472107/185037258-4e69b0b5-5089-419b-b60c-69d48609d197.png)  
 
+#### Binary Neural Network
+- Binary Connect(BC): Weight를 1, -1로 quantization  
+- Binarized Neural Networks(BNN): Weight와 Activation을 모두 1, -1로 quantization
+성능 저하가 너무 큼  
+- Binary Weight Nets(BWN): Weight를 -a, a / activation은 FP32  
+- XOR-Net: Weight를 -a, a / activation은 -b, b로  
+
+#### Ternary Networks
+- Ternary Weights Nets(TWN): Weights를 -w, 0, w / activation은 FP32  
+- Trained Ternary Quantization(TTQ): weights를 -w1, 0, w2 / activation 은 FP32  
+성능 저하 많이 줄임  
+
+※ Activation Quantization  
+ReLU는 큰 값에서 quantization error가 크게 나타남  
+Clipping은 diminishing gradients가 나타남  
+![image](https://user-images.githubusercontent.com/86472107/185039776-37d2b8e9-ceab-4e70-a255-27d691014adb.png)
+
+- PArameterized Clipping acTivation(PACT)  
+ReLU에 Clipping을 넣어서 clipping level(&alpha;)을 trainable parameter로 넣음  
+![image](https://user-images.githubusercontent.com/86472107/185040327-a91e5df7-4e29-4ce6-b868-11d92e3f124d.png)
 
