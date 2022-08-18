@@ -84,3 +84,18 @@ Clipping은 diminishing gradients가 나타남
 ReLU에 Clipping을 넣어서 clipping level(&alpha;)을 trainable parameter로 넣음  
 ![image](https://user-images.githubusercontent.com/86472107/185040327-a91e5df7-4e29-4ce6-b868-11d92e3f124d.png)
 
+### Reduced-Precision Floating-Point DNN
+![image](https://user-images.githubusercontent.com/86472107/185269839-e811e29b-44a1-4fb8-a967-173e89746708.png)
+
+#### 16-bit Mixed-Precision Training
+![image](https://user-images.githubusercontent.com/86472107/185271109-1e49bcfd-15ca-4bec-a62c-f0cdf40ce16e.png)
+![image](https://user-images.githubusercontent.com/86472107/185274498-505b67ef-e8a9-4a7b-a754-c558097fa6cb.png)
+
+#### 8-bit DNN Training
+![image](https://user-images.githubusercontent.com/86472107/185275521-9f77d75c-b814-4e45-aee0-97109f17f21f.png)
+- Chunk-based accumulation  
+큰 수(1.0) + 작은 수(0.0001) 같은 연산을 할 때, bit수에 의해서 작은 수가 사라질 수 있는데(swamping),  
+이를 방지하기 위해 수의 크기 별로 chunk를 나누어서, 같은 chunk 별로 더한 후에 chunk끼리 더하는 방식  
+![image](https://user-images.githubusercontent.com/86472107/185276459-5b6b85b5-c39f-40be-8be0-366d097e5383.png)
+
+
