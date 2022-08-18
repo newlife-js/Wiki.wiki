@@ -107,7 +107,7 @@ space를 discretize해서 grid 형태로 만들고, 내부는 (-) 외부는 (+)�
 oriented point cloud로부터 smooth한 surface를 만드는 방법  
 ![image](https://user-images.githubusercontent.com/86472107/178888879-b80bfc68-19b3-4541-b6cd-018fa1697d38.png)
 
-■ Mesh -> Point Cloud
+■ Mesh -> Point Cloud  
 point cloud가 더 expressive하고 ML에도 사용할 수 있음
 
 #### Farthest point sampling
