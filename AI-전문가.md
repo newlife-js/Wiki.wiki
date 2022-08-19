@@ -30,6 +30,7 @@
   * [Improving NN Efficiency(08.10 ~ 08.11)](https://github.com/newlife-js/Wiki/wiki/Improving-NN-Efficiency)
   * [GPU Architecture(08.12, 08.16)](https://github.com/newlife-js/Wiki/wiki/GPU-Architecture)
   * [Efficient DNN(08.17 ~ 08.18)](https://github.com/newlife-js/Wiki/wiki/Efficient-DNN)
+  * [Embedded DL(08.19, 08.22)](https://github.com/newlife-js/Wiki/wiki/Embedded-DL)
 
 * [Wine Recommender](https://github.com/newlife-js/Wiki/wiki/Wine-Recommender)
 
