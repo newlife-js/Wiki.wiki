@@ -29,10 +29,10 @@ Unified framework for various tasks(classification, part segmentation, semantic 
 Conventional method와 다르게 point cloud를 직접 handling  
 #### Permutation Invariance
 MLP와 Max pooling을 사용해 permutation invariance 해결  
-![image](https://usr-images.githubusercontent.com/86472107/179131057-53669b47-9d77-41f6-97f3-0b24b239bc9b.png)  
+![image](https://user-images.githubusercontent.com/86472107/179131057-53669b47-9d77-41f6-97f3-0b24b239bc9b.png)  
 PointNet이 Voxel 이용한 방법보다 무조건 성능이 뛰어나다는 것이 증명되었음..  
 classification에 핵심적인 critical point를 잘 뽑아내고, noise가 추가되어도 크게 영향받지 않음  
-![image](https://user-images.githubusercontent.com/86472107/179132153-0b94b930-ef91-42b8-82f7-9ab684af01dc.png)
+![image](https://user-images.githubusercontent.com/86472107/179132153-0b94b930-ef91-42b8-82f7-9ab684af01dc.png)  
 #### Geometric Invariance
 Geometric Transformation(Translation, reflection, rotation, glide reflection)에 영향 받지 않도록 canonical space mapping    
 3x3 transform matrix(T-net)를 이용해 해결  
