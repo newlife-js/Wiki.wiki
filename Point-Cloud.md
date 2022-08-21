@@ -117,18 +117,18 @@ layer마다 KNN을 통해 graph 관계를 dynamically update함
 Recursive clustering and pooling을 통해서 node의 수를 줄임  
 (max pooling은 정보가 제대로 보존되지 않음)  
 ![image](https://user-images.githubusercontent.com/86472107/179439439-0a97e3f1-e711-417f-9b8a-d861998eaeb3.png)  
-![image](https://user-images.githubusercontent.com/86472107/185788642-e30f7b3a-c783-4255-8656-ed6cc9bbb6d2.png)
+![image](https://user-images.githubusercontent.com/86472107/185788642-e30f7b3a-c783-4255-8656-ed6cc9bbb6d2.png)  
 
 #### knn-GAN
 Unsupervised point cloud generation, encoding geometric relations  
 기존의 GCN은 adjacency matrix는 고정하지만, knn-GAN은 업데이트함  
-![image](https://user-images.githubusercontent.com/86472107/179446019-5fa0e84f-64ce-4077-88b3-acf4203c4903.png)
+![image](https://user-images.githubusercontent.com/86472107/179446019-5fa0e84f-64ce-4077-88b3-acf4203c4903.png)  
 Upsampling을 통해서 node의 개수를 늘려나감  
 
 #### Tree-GAN
 Tree-structured convolutions  
 Frechet point cloud distance metric 도입  
 Hierarchical relationship도 표현 가능(knn-GAN은 flat한 정보만 가짐)  
-![image](https://user-images.githubusercontent.com/86472107/179447594-be623930-1ecc-4354-aedf-6c1802fb42e1.png)
+![image](https://user-images.githubusercontent.com/86472107/179447594-be623930-1ecc-4354-aedf-6c1802fb42e1.png)  
 
 
