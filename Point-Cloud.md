@@ -116,7 +116,8 @@ layer마다 KNN을 통해 graph 관계를 dynamically update함
 #### LocalSpecGCN
 Recursive clustering and pooling을 통해서 node의 수를 줄임  
 (max pooling은 정보가 제대로 보존되지 않음)  
-![image](https://user-images.githubusercontent.com/86472107/179439439-0a97e3f1-e711-417f-9b8a-d861998eaeb3.png)
+![image](https://user-images.githubusercontent.com/86472107/179439439-0a97e3f1-e711-417f-9b8a-d861998eaeb3.png)  
+![image](https://user-images.githubusercontent.com/86472107/185788642-e30f7b3a-c783-4255-8656-ed6cc9bbb6d2.png)
 
 #### knn-GAN
 Unsupervised point cloud generation, encoding geometric relations  
