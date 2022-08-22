@@ -55,8 +55,11 @@ by 서울대학교 주재걸 교수님
 ![image](https://user-images.githubusercontent.com/86472107/185847520-bcee389f-3f02-4d64-9237-d2b0bcde56e9.png)  
 ![image](https://user-images.githubusercontent.com/86472107/181690902-364c5551-bd65-408e-bcfe-5a71b24fa827.png)
 embedding space(code-book)에 마련해 놓은 8192개의 vector 중에서 encoding된 각각의 vector와 가장 가까운 vector를 골라서 대체함    
-![image](https://user-images.githubusercontent.com/86472107/181692408-6f0cc864-b2ac-4c44-b357-d2e392e7d92b.png)
+![image](https://user-images.githubusercontent.com/86472107/181692408-6f0cc864-b2ac-4c44-b357-d2e392e7d92b.png)  
 encoding된 vector가 code-book의 vector와 더 가까워지도록 update  
+
+#### dVAE & Transformer
+![image](https://user-images.githubusercontent.com/86472107/185847938-81382cee-7183-4051-9128-85cc2a6575c5.png)
 
 
 
