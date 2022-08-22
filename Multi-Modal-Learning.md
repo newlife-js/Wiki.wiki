@@ -52,6 +52,7 @@ by 서울대학교 주재걸 교수님
 ![image](https://user-images.githubusercontent.com/86472107/181688868-18d8c3db-d6bd-4b37-a64f-8914719a595f.png)
 
 #### Vector-quantized variational autoencoder(VQ-VAE)
+![image](https://user-images.githubusercontent.com/86472107/185847392-6fed4fd8-0b30-40ca-8a92-f426571b5202.png)  
 ![image](https://user-images.githubusercontent.com/86472107/181690902-364c5551-bd65-408e-bcfe-5a71b24fa827.png)
 embedding space(code-book)에 마련해 놓은 8192개의 vector 중에서 encoding된 각각의 vector와 가장 가까운 vector를 골라서 대체함    
 ![image](https://user-images.githubusercontent.com/86472107/181692408-6f0cc864-b2ac-4c44-b357-d2e392e7d92b.png)
