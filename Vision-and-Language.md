@@ -116,14 +116,14 @@ Hashing을 통해 parameter sharing하도록 해서 parameter 수를 줄임
 ### Multimodal Compact Bilinear Pooling(MCB)
 Joint Representation of Image and Question  
 concatenation, element-wise multiplication, bilinear pooling(outer-product of two vectors)  
-![image](https://user-images.githubusercontent.com/86472107/182275682-b7980a1b-a9ad-4b48-8086-072977c273a6.png)
+![image](https://user-images.githubusercontent.com/86472107/182275682-b7980a1b-a9ad-4b48-8086-072977c273a6.png)  
 bilinear pooling으로 인해 dimension이 너무 커짐  
 -> Compact bilinear pooling(count sketch + FFT)  
-![image](https://user-images.githubusercontent.com/86472107/182276287-79e4b238-805c-4146-bb17-a99ddeef5f29.png)
+![image](https://user-images.githubusercontent.com/86472107/182276287-79e4b238-805c-4146-bb17-a99ddeef5f29.png)  
 
 ### Relational Network
 all pairs of objects 간의 관계를 모델링  
-![image](https://user-images.githubusercontent.com/86472107/182278137-6498d171-d2dc-47a4-bca2-f132cc819250.png)
+![image](https://user-images.githubusercontent.com/86472107/182278137-6498d171-d2dc-47a4-bca2-f132cc819250.png)  
 
 ### FiLM(Feature-wise Linear Modulation)
 affine transform을 통해서 neural network output에 adaptively influence...  
