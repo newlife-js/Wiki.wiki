@@ -1,8 +1,8 @@
 by 서울대학교 하순회 교수님
 
 ### CNN Complexity
-`# of MAC operations: fH x fW x N x (KxKxC)  
-`# of filter weights: K x K x C x N
+'# of MAC operations: fH x fW x N x (KxKxC)  
+'# of filter weights: K x K x C x N
 
 ## CNN SW 최적화
 #### GEMM(GEneral Matrix Multiplication)
