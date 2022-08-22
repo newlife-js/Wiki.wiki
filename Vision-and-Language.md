@@ -14,9 +14,9 @@ Instance level sagmentations labels with 91 object classes
 ![image](https://user-images.githubusercontent.com/86472107/182056133-3533d217-1ca2-4cd7-85d2-271966f8a454.png)  
 장점: automatic, easy to compute  
 단점: n-gram ordering 고려하지 않음, 모든 n-gram을 동등하게 다룸, 내용보다는 형식적인 유사성을 봄  
-- METEOR(Metric for Evaluation of Translation 
+- METEOR(Metric for Evaluation of Translation with Explicit ORdering): Precision과 Recall 모두 고려  
 ![image](https://user-images.githubusercontent.com/86472107/182056355-7c5ce954-bc37-41ee-b701-c9c1bdaf94dc.png)  
-with Explicit ORdering): Precision과 Recall 모두 고려  
+
 - CIDER: TF-IDF기반 scoring
 ![image](https://user-images.githubusercontent.com/86472107/182056679-f9092a45-9812-466b-adf8-2128c3698d2f.png)  
 - SPICE(Semantic Propositional IOmage Caption Evaluation): n-gram overlap이 필요 이상으로 높은 점수 주는 것 방지
