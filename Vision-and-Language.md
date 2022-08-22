@@ -19,7 +19,8 @@ Instance level sagmentations labels with 91 object classes
 
 - CIDER: TF-IDF기반 scoring
 ![image](https://user-images.githubusercontent.com/86472107/182056679-f9092a45-9812-466b-adf8-2128c3698d2f.png)  
-- SPICE(Semantic Propositional IOmage Caption Evaluation): n-gram overlap이 필요 이상으로 높은 점수 주는 것 방지
+
+- SPICE(Semantic Propositional Image Caption Evaluation): n-gram overlap이 필요 이상으로 높은 점수 주는 것 방지
 dependency parse tree 기반 graph로 object/attribute/relation을 encoding하여 tuple을 만들어 F-score 매김  
 ![image](https://user-images.githubusercontent.com/86472107/182057315-041f52d5-23f6-4574-b3d7-ce616407b35a.png)  
 
