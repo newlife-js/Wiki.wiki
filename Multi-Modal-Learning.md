@@ -29,7 +29,7 @@ Semantic Code Search, Code Clone Detection, Code Translation, Code Refinement
 #### GraphCodeBERT
 ![image](https://user-images.githubusercontent.com/86472107/181667108-dbe6399a-a34b-42f4-9086-00ae9ed044a8.png)
 
-### CLWE(Cross World Word Embedding)
+### CLWE(Cross Lingual Word Embedding)
 서로 다른 언어의 embedding을 각 단어의 위치가 비슷하도록 alignment  
 - supervised alignment
 ![image](https://user-images.githubusercontent.com/86472107/181668267-1cb4b3a7-7ce4-446d-b3fe-5656204fc839.png)
