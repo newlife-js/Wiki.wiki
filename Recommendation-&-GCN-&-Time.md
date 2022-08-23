@@ -194,6 +194,7 @@ signed directed network(negative edge가 있는)의 embedding 방법
 적의 친구는 적이다  
 친구의 적은 적이다  
 적의 적은 친구다  
+![image](https://user-images.githubusercontent.com/86472107/186143420-eb2270b4-6284-4bf7-bb8e-d3df48dd9375.png)
 
 #### Sign and Direction Aggregation
 - Sign aggregation: structural balance 따름  
