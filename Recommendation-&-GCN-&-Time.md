@@ -179,7 +179,7 @@ neighborhood의 개념을 더 flexible하게 정의함
 - BFS: Local microscopic view
 - DFS: Global macroscopic view
 
-#### Biased (2nd) Random Walks
+#### Biased (2nd-order) Random Walks
 1/p: 이전 노드로 돌아가는 가중치  
 1/q: outward node로 가는 가중치(DFS-like)  
 1: inward node로 가는 가중치(BFS-like)  
