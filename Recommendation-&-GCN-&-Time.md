@@ -79,7 +79,7 @@ user, movie 각각의 bias + user-movie interaction 고려
 ![image](https://user-images.githubusercontent.com/86472107/182509404-7c228c98-0a14-454f-81f0-7a69fe355bff.png)
 
 ※ Temporal Bias: 특정 시간에 평균 평점이 모두 높아졌고, 오래된 영화일수록 더 높은 평점을 받는 경향이 존재  
-![image](https://user-images.githubusercontent.com/86472107/182510011-1ced747c-4a6c-42e5-afb0-bd9fc985d794.png)
+![image](https://user-images.githubusercontent.com/86472107/182510011-1ced747c-4a6c-42e5-afb0-bd9fc985d794.png)  
 -> time dependence 추가  
 ![image](https://user-images.githubusercontent.com/86472107/182510119-0cbc660f-0c03-4b42-be32-9ec65f9d2821.png)
 
