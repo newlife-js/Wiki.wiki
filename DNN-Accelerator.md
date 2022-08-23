@@ -17,7 +17,7 @@ ISA: RISC(명령어 세팅 개수가 적음) vs CISC(복잡한 명령어 세팅)
 #### Rate(throughput)
 - MIPS(million instructions per second)  
 MIPS가 클수록 빠른 CPU  
-- MELOPS(million floating-point operations per second)
+- MFLOPS(million floating-point operations per second)
 
 #### Mean
 - Arithmetic mean(performance in times)  
