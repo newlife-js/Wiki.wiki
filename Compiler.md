@@ -1,0 +1,49 @@
+by 연세대학교 김한준 교수님
+
+# Compiler
+Source Program을 Target Program으로 번역 + Optimizer  
+
+### Accelerator Optimization
+- Increase Parallelism  
+ # of cores(FLOPs) ↑
+- High communication bandwidth(CPU-GPU, GPU-GPU)
+- Domain specific customization
+ CNN에 비해 RNN 계열의 compute-to-data ratio가 낮음 -> Customize한 HW 개발(TPU 등)  
+- Approximate computing  
+ Quantization, lower precision
+
+#### Microsoft's BrainWave
+DL Model을 compile해서 FPGA에 올림  
+하나의 FPGA에 model 전체가 올라가지 못해서 partitioning을 통해 여러 개의 FPGA에 올릴 수 있도록 함  
+
+#### TVM
+End-to-end optimizing compiler for DNN  
+![image](https://user-images.githubusercontent.com/86472107/186045619-c28e4c89-e311-4759-afe1-58d5f9626f91.png)
+
++ Nvidia Diesel, Google XLA, MLIR
+
+### Front/Back end
+![image](https://user-images.githubusercontent.com/86472107/186049242-8cc6a812-16c9-4615-911c-67df15b3876d.png)
+
+### Lexical Analysis
+A process of breaking a sequence of ASCII characters (source) into a sequence of tokens  
+- recognize words by finite automata(Finite State Machine)  
+![image](https://user-images.githubusercontent.com/86472107/186050224-49f7adb2-30af-471e-9e2b-eaadbbc2c7d5.png)  
+- Lexer(Lexical Analyzer): program that performs lexical analysis  
+![image](https://user-images.githubusercontent.com/86472107/186052155-2a417320-263f-458b-a4c9-4eeb46827657.png) 
+
+#### Class of Finite Automata
+- Deterministic Finite Automata (DFA)  
+ Edges leaving a node are uniquely labeled
+- Non-deterministic Finite Automata (NFA)  
+ Two or more edges leaving a node can be identically labeled  
+ An edge can be labeled with ϵ  
+- Computers can understand only DFA, but directly transforming RE to DFA is difficult  
+ Use NFA as an intermediate step  
+ RE -> NFA -> DFA  
+##### RE to NFA
+![image](https://user-images.githubusercontent.com/86472107/186053215-e4f4bfd5-8456-465e-8ccb-8a940902f597.png)
+##### NFA to DFA
+![image](https://user-images.githubusercontent.com/86472107/186053442-8615e506-36eb-49a5-b531-d60ca3ff53ed.png)
+
+### Semantic
