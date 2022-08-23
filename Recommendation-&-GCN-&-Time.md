@@ -96,7 +96,7 @@ LSH(nearest neighbor): 내적이 클 것 같은 동영상을 빠르게 고름
 item의 추가적인 정보(contents)가 있을 때 rating을 예측  
 item vector를 autoencoder로 생성(code vector)  
 
-- SDAE(Stacked Denoising Autoencoder)
+- SDAE(Stacked Denoising Autoencoder)  
 noise를 가한 corrupted input을 본래 input으로 변환되도록 학습  
 ![image](https://user-images.githubusercontent.com/86472107/182517136-d1a528bd-1ba9-48a7-a7dd-52e922b0a251.png)  
 ![image](https://user-images.githubusercontent.com/86472107/182517179-fdc3b359-482a-487f-944e-2e6fb0d118ac.png)  
