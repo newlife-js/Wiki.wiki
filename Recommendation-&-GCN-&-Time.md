@@ -18,7 +18,7 @@ Utility matrix is sparse
 Cold start: 새로운 아이템이나 user는 rating 정보가 없음  
 ### Content based
 user가 highly-rate한 item과 비슷한 item을 추천
-- Item profile(set of features, vector)
+- Item profile(set of features, vector)  
 Movies: author, title, actor  
 Text: set of important words(TF-IDF)  
 - User Profile: weighted average of rated item profiles  
