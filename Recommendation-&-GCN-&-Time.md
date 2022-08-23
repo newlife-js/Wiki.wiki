@@ -161,7 +161,7 @@ size가 고정되어 있지 않고(구조가 복잡), node 간의 순서도 arbi
 
 ### DeepWalk
 Random Walk Based Network Embedding  
-![image](https://user-images.githubusercontent.com/86472107/182739559-377e3682-04f9-4339-9a11-37d20bcfa333.png)
+![image](https://user-images.githubusercontent.com/86472107/182739559-377e3682-04f9-4339-9a11-37d20bcfa333.png)  
 Random walk sequence를 sentence로 보고 word2vec 적용  
 Negative sampling을 통해서 가까운 node와 먼 node의 embedding이 다르게 되도록 학습  
 ![image](https://user-images.githubusercontent.com/86472107/182740135-e321e381-778a-4593-a9cd-82522e01031e.png)
@@ -171,7 +171,7 @@ network neighborhood끼리 feature space에서 가까이 위치하도록 embeddi
 neighborhood의 개념을 더 flexible하게 정의함  
 
 ■ Objective function: 인접한 node의 내적이 크도록  
-![image](https://user-images.githubusercontent.com/86472107/182740878-6949e83a-3fdb-4646-b955-055045e95805.png)
+![image](https://user-images.githubusercontent.com/86472107/182740878-6949e83a-3fdb-4646-b955-055045e95805.png)  
 -> negative sampling을 통해 효율적으로 학습  
 
 #### Neighborhood 정하는 방법
@@ -183,7 +183,7 @@ neighborhood의 개념을 더 flexible하게 정의함
 1/p: 이전 노드로 돌아가는 가중치  
 1/q: outward node로 가는 가중치(DFS-like)  
 1: inward node로 가는 가중치(BFS-like)  
-![image](https://user-images.githubusercontent.com/86472107/182741898-3c1de53a-5616-40e7-a001-a4bae3cf1eb8.png)
+![image](https://user-images.githubusercontent.com/86472107/182741898-3c1de53a-5616-40e7-a001-a4bae3cf1eb8.png)  
 p, q를 semi-supervised로 학습  
 
 ### SIDE
@@ -197,12 +197,12 @@ signed directed network(negative edge가 있는)의 embedding 방법
 
 #### Sign and Direction Aggregation
 - Sign aggregation: structural balance 따름  
-![image](https://user-images.githubusercontent.com/86472107/182746022-809a88a9-de56-40ea-b743-a3d136c0ad2d.png)
+![image](https://user-images.githubusercontent.com/86472107/182746022-809a88a9-de56-40ea-b743-a3d136c0ad2d.png)  
 - Direction aggregation  
 ![image](https://user-images.githubusercontent.com/86472107/182746061-c5dcfabb-f637-4741-b459-4fdf4f724464.png)
 
 #### Signed Proximity Term and Bias Term
-![image](https://user-images.githubusercontent.com/86472107/182746167-14feb825-40e0-410e-8f2e-85a24c914a98.png)
+![image](https://user-images.githubusercontent.com/86472107/182746167-14feb825-40e0-410e-8f2e-85a24c914a98.png)  
 - Signed Proximity Term: 내적으로 similarity를 표현  
 - Bias term: positive/negative edge가 많이 나가는/들어오는 node인지를 보정해줌(connectivity 표현)  
 
@@ -248,7 +248,7 @@ self embedding과 neighbor embedding을 concat(이전엔 그냥 더했었음)
 - LSTM: neighbor들을 random permutation 해서 LSTM에 넣음  
 
 ### GAT(Graph Attention Network)
-![image](https://user-images.githubusercontent.com/86472107/182764491-71e49bc4-3cfe-43bf-bc99-2280852a535d.png)
+![image](https://user-images.githubusercontent.com/86472107/182764491-71e49bc4-3cfe-43bf-bc99-2280852a535d.png)  
 K: multi-head attention을 적용하여 변동성 줄임  
 
 ### Gated GNN
@@ -259,7 +259,7 @@ GCN, GraphSAGE는 2~3 layer에서만 작동
 -> Gated GNN
 - parameter sharing across layers  
 - recurent state update
-![image](https://user-images.githubusercontent.com/86472107/182765658-ab6a71f7-30fd-4af9-bd33-a7fa98a6e027.png)
+![image](https://user-images.githubusercontent.com/86472107/182765658-ab6a71f7-30fd-4af9-bd33-a7fa98a6e027.png)  
 -> 20 layer 넘어도 작동  
 
 ***
@@ -285,14 +285,14 @@ Least square fit으로 구할 수 있음
 
 #### Moore-Penrose Pseudoinverse
 Ax=y 방정식을 풀 때, A의 특성에 따라서 다른 A의 inverse를 곱하는 식으로 구함  
-![image](https://user-images.githubusercontent.com/86472107/182986331-b20bc4e1-1e6b-4dad-9bef-7652ab14eae9.png)
+![image](https://user-images.githubusercontent.com/86472107/182986331-b20bc4e1-1e6b-4dad-9bef-7652ab14eae9.png)  
 SVD로 구할 수 있음  
 ![image](https://user-images.githubusercontent.com/86472107/182986363-7c7c25f4-08ad-4f9c-a7f4-a29552ae5148.png)
 
 #### RLS(Recursive Least Square)
 시간에 따라 X가 추가될 경우 빠르게 a를 업데이트하는 방법  
 Gain matrix를 recursive하게 업데이트해서 matrix inversion 없이 빠르게 새로운 a를 구할 수 있음  
-![image](https://user-images.githubusercontent.com/86472107/182986506-e0183dcd-5365-40e0-bb5a-f97dea43e407.png)
+![image](https://user-images.githubusercontent.com/86472107/182986506-e0183dcd-5365-40e0-bb5a-f97dea43e407.png)  
 ![image](https://user-images.githubusercontent.com/86472107/182986564-f77ef59a-5776-48c5-8db0-6e713fb45535.png)
 
 ### MLP 기반
