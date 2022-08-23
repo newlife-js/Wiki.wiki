@@ -259,7 +259,7 @@ GCN, GraphSAGE는 2~3 layer에서만 작동
 
 -> Gated GNN
 - parameter sharing across layers  
-- recurent state update
+- recurrent state update  
 ![image](https://user-images.githubusercontent.com/86472107/182765658-ab6a71f7-30fd-4af9-bd33-a7fa98a6e027.png)  
 -> 20 layer 넘어도 작동  
 
