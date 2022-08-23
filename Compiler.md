@@ -49,7 +49,7 @@ A process of breaking a sequence of ASCII characters (source) into a sequence of
 ## Semantic Analysis(Parsing)
 parse phase structure  
 recursive structures는 lexer가 잘 처리하지 못해 parser 필요  
-![image](https://user-images.githubusercontent.com/86472107/186057177-0d4e79e1-1066-4bb9-8286-ac03ba06cad9.png)    
+![image](https://user-images.githubusercontent.com/86472107/186070378-2e8ce8d8-fcfd-4e78-b0bc-5a2c3b377d26.png)  
 ※ Context-free grammars  
 ![image](https://user-images.githubusercontent.com/86472107/186057346-9c3aa60e-e89b-4a16-a5bf-341caec42f9e.png)  
 ![image](https://user-images.githubusercontent.com/86472107/186057920-70a13196-3c38-422f-a4a9-b463e60ea242.png)  
