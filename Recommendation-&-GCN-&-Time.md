@@ -109,7 +109,7 @@ X_c: clean input, X_L: last layer(output)
 ![image](https://user-images.githubusercontent.com/86472107/182517868-6d990b58-3025-4eff-8ad8-2ebe1f7cde84.png)
 
 ### ConvMF
-description documnet에서 주변 단어나 단어의 순서 등을 고려할 수 있도록 convolution 적용  
+description document에서 주변 단어나 단어의 순서 등을 고려할 수 있도록 convolution 적용  
 ![image](https://user-images.githubusercontent.com/86472107/182525592-7bf8f17d-573b-4fdb-aa00-cda48853ac3c.png)
 ![image](https://user-images.githubusercontent.com/86472107/182526395-133c78f8-3789-4601-b04e-7fdfa8d5b310.png)
 
