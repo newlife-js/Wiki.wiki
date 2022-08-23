@@ -145,7 +145,7 @@ Popularity/Freshness pattern: 인기 있는 기사와 새로 나온 기사를 �
 ### PGT(News Recommendation Coalescing Personal and Global Temporal Preferences)
 input: news watch history of user u, candidate news articles at time t, contents of news article  
 output: ranks of candidates for u, t  
-![image](https://user-images.githubusercontent.com/86472107/182529639-3c35583a-78ad-47de-a966-87aa49db7189.png)
+![image](https://user-images.githubusercontent.com/86472107/182529639-3c35583a-78ad-47de-a966-87aa49db7189.png)  
 Global temporal preference: time t에 popular하고 fresh한 뉴스들을 하나의 vector로 요약
 Personal preference: 시간 별로 u가 본 뉴스들(session)  
 
