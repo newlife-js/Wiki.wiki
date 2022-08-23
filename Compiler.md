@@ -5,7 +5,7 @@ Source Program을 Target Program으로 번역 + Optimizer
 
 ### Accelerator Optimization
 - Increase Parallelism  
- # of cores(FLOPs) ↑
+ '# of cores(FLOPs) ↑
 - High communication bandwidth(CPU-GPU, GPU-GPU)
 - Domain specific customization
  CNN에 비해 RNN 계열의 compute-to-data ratio가 낮음 -> Customize한 HW 개발(TPU 등)  
@@ -25,14 +25,14 @@ End-to-end optimizing compiler for DNN
 ### Front/Back end
 ![image](https://user-images.githubusercontent.com/86472107/186049242-8cc6a812-16c9-4615-911c-67df15b3876d.png)
 
-### Lexical Analysis
+## Lexical Analysis
 A process of breaking a sequence of ASCII characters (source) into a sequence of tokens  
 - recognize words by finite automata(Finite State Machine)  
 ![image](https://user-images.githubusercontent.com/86472107/186050224-49f7adb2-30af-471e-9e2b-eaadbbc2c7d5.png)  
 - Lexer(Lexical Analyzer): program that performs lexical analysis  
 ![image](https://user-images.githubusercontent.com/86472107/186052155-2a417320-263f-458b-a4c9-4eeb46827657.png) 
 
-#### Class of Finite Automata
+### Class of Finite Automata
 - Deterministic Finite Automata (DFA)  
  Edges leaving a node are uniquely labeled
 - Non-deterministic Finite Automata (NFA)  
@@ -41,9 +41,20 @@ A process of breaking a sequence of ASCII characters (source) into a sequence of
 - Computers can understand only DFA, but directly transforming RE to DFA is difficult  
  Use NFA as an intermediate step  
  RE -> NFA -> DFA  
-##### RE to NFA
+#### RE to NFA
 ![image](https://user-images.githubusercontent.com/86472107/186053215-e4f4bfd5-8456-465e-8ccb-8a940902f597.png)
-##### NFA to DFA
+#### NFA to DFA
 ![image](https://user-images.githubusercontent.com/86472107/186053442-8615e506-36eb-49a5-b531-d60ca3ff53ed.png)
 
-### Semantic
+## Semantic Analysis(Parsing)
+parse phase structure  
+recursive structures는 lexer가 잘 처리하지 못해 parser 필요  
+![image](https://user-images.githubusercontent.com/86472107/186057177-0d4e79e1-1066-4bb9-8286-ac03ba06cad9.png)    
+※ Context-free grammars  
+![image](https://user-images.githubusercontent.com/86472107/186057346-9c3aa60e-e89b-4a16-a5bf-341caec42f9e.png)  
+![image](https://user-images.githubusercontent.com/86472107/186057920-70a13196-3c38-422f-a4a9-b463e60ea242.png)  
+※ Parsing tree  
+![image](https://user-images.githubusercontent.com/86472107/186058271-54c6a6fb-2ecf-4c46-a384-9e6e574840b5.png)
+-> Abstract Syntax Tree(메모리를 효율적으로 쓰기 위해)  
+![image](https://user-images.githubusercontent.com/86472107/186058544-ae5d6882-8d21-4dac-bfcb-7b27deae009f.png)
+
