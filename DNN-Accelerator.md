@@ -98,8 +98,7 @@ DNN을 위해서 Tensorflow 연산이나 Matrix multiplication에 최적화된 �
 -> processing-in-memory(PIM), in-storage processing(ISP)  
 
 - Memory/Storage Bandwidth and Capacity  
-- Addressing Bandwidth/Capacity Bottlenect  
-
+- Addressing Bandwidth/Capacity Bottleneck  
 
 ## Hard DPUs
 #### High-parallel compute paradigms
