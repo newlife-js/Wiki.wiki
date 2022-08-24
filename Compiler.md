@@ -128,3 +128,13 @@ A process to determine whether definition of register 𝑡 can affect use of t
 • 𝐺𝐸𝑁[𝑛]: the set of 𝑑𝑒𝑓𝑖𝑛𝑖𝑡𝑖𝑜𝑛 𝑖𝑑’𝑠 that 𝑛 creates  
 • 𝐾𝐼𝐿𝐿[𝑛]: the set of 𝑑𝑒𝑓𝑖𝑛𝑖𝑡𝑖𝑜𝑛 𝑖𝑑’𝑠 that 𝑛 kills  
 -> constant propagation, constant folding, copy propagation 적용 가능  
+
+### Loop Optimization
+Loop이란?  
+There exists a header node ℎ in 𝑆 that dominates all nodes in 𝑆  
+From any node in 𝑆, there exists a path of directed edges to ℎ  
+header h로 돌아가는 edge를 back-edge라 하고, 이 back-edge 하나 당 natural loop 하나로 판별  
+![image](https://user-images.githubusercontent.com/86472107/186330158-6ef5d3a3-e86c-447a-8e2a-5017e11185d2.png)
+
+※ Loop Invariant Code Motion(LICM): 결과에 영향을 미치지 않으면서 loop 밖으로 code를 빼내는 것  
+※ Induction Variable: loop마다 loop-invariant value만큼 증가/감소하는 변수  
