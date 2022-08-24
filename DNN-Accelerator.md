@@ -60,8 +60,8 @@ compute bound인지, memory bound인지 파악을 해서 hw 개선이나 sw opti
 #### Metrics of DNN algorithms
 - Accuracy
 - Network Architecture: # of layers, filters, channels, filter size
-- # of weights(storage capacity)
-- # of MACs(operation)
+- '# of weights(storage capacity)
+- '# of MACs(operation)
 
 #### Metrics for DNN hardware
 - Energy efficiency
@@ -88,7 +88,6 @@ DNN을 위해서 Tensorflow 연산이나 Matrix multiplication에 최적화된 �
 
 + Hard DPU(Google TPU)  
 + Soft DPU(Microsoft BrainWave): FPGA 기반 DNN serving platform
-
 
 ※ Self attention: 매우 큰 연산 오버헤드를 가짐(연산의 30% 이상)  
 -> ELSA: self-attention HW Accelerator IP(self-attention 연산만을 가속해주는 design)
