@@ -32,6 +32,7 @@
   * [Efficient DNN(08.17 ~ 08.18)](https://github.com/newlife-js/Wiki/wiki/Efficient-DNN)
   * [Embedded DL(08.19, 08.22)](https://github.com/newlife-js/Wiki/wiki/Embedded-DL)
   * [Compiler(08.23 ~ 08.24)](https://github.com/newlife-js/Wiki/wiki/Compiler)
+  * [In Memory Computing(08.25 ~ 08.26)](https://github.com/newlife-js/Wiki/wiki/In_Memory_Computing)
 
 * [Wine Recommender](https://github.com/newlife-js/Wiki/wiki/Wine-Recommender)
 
