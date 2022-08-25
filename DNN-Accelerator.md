@@ -116,15 +116,15 @@ DNN을 위해서 Tensorflow 연산이나 Matrix multiplication에 최적화된 �
 Inference만 수행  
 server에 PCIe를 통해 연결(matrix accelerator on I/O bus)  
 host server가 instructions을 전달(like a floating point unit)  
-![image](https://user-images.githubusercontent.com/86472107/183348809-e2ae961e-93ed-43b9-b281-7527b51e1498.png)
+![image](https://user-images.githubusercontent.com/86472107/183348809-e2ae961e-93ed-43b9-b281-7527b51e1498.png)  
 ※ Systolic Execution: energy/time efficiency를 위해 control 과 data를 pipeline으로 구성  
 동일한 weight에 대해서 연산을 할 때 병렬적으로 계산  
-![image](https://user-images.githubusercontent.com/86472107/183349617-b816523e-a262-4734-9a6f-1abac97e448b.png)
+![image](https://user-images.githubusercontent.com/86472107/183349617-b816523e-a262-4734-9a6f-1abac97e448b.png)  
 
 #### TPU v2
 Training >> Inference  
 forward propagation, backward propagation, weight update 모두 해야하기 때문에 tensor의 lifetime이 긺  
-![image](https://user-images.githubusercontent.com/86472107/183355227-843708f6-3a9b-4fbe-880b-cdc57ef4a93b.png)
+![image](https://user-images.githubusercontent.com/86472107/183355227-843708f6-3a9b-4fbe-880b-cdc57ef4a93b.png)  
 
 ## Soft DPU
 ### Microsoft BrainWave
