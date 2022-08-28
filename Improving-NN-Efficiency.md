@@ -66,12 +66,18 @@ activation을 CPU Memory저장해 놓았다가 backward pass 중에 fetch해서 
 각각의 GPU가 동일한 weight를 가진 model을 각각 가지고 있음  
 다른 학습데이터를 사용하여 weight update함  
 각 weight를 average하여 갖도록 함  
-
 - All reduce: 다른 mini-batch로부터 나온 weight를 더해서 global weight를 업데이트(Data Parallel)  
 ![image](https://user-images.githubusercontent.com/86472107/183802238-4360e0fc-b05c-4e74-bc31-af95fd489714.png)  
+#### Model Parallelism
+모델의 사이즈가 커서 weight들을 모두 갖고있을 수 없을 때 1 layer에 여러 GPU가 할당되어 연산  
+다음 layer를 계산하기 위해서는 이전 activation 모두가 필요하므로 GPU간 activation transfer가 필요  
+weight transfer보다 activation transfer가 훨씬 overhead가 큼(느림)  
+-> GPU node간 통신은 하지 않고, node 내부의 GPU간 통신(intra GPU node communication, NVLINK 등)만 하도록 model parallelism 구성   
+
 - All gather: 다른 종류의 weight들을 concat하여 사용(Model Parallel)  
 ![image](https://user-images.githubusercontent.com/86472107/183802362-ba958aa2-97dc-411d-a31c-c6334167a06b.png)  
-- Pipe Parallelism  
+
+#### Pipe Parallelism  
 ![image](https://user-images.githubusercontent.com/86472107/183803244-aa2c6d4a-9762-4d8c-b954-dc0add519756.png)
 
 
