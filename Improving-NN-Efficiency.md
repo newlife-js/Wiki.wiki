@@ -60,8 +60,13 @@ activation을 CPU Memory저장해 놓았다가 backward pass 중에 fetch해서 
 1T 이상의 model을 학습하기 위해서는 많은 gpu의 병렬 계산이 필요  
 ![image](https://user-images.githubusercontent.com/86472107/183801762-f71d99c2-d348-4b82-bb27-cef09e8a9115.png)
 
-#### Parallel 방법
 ![image](https://user-images.githubusercontent.com/86472107/183803126-e11c7440-1203-44ef-a36f-b704d119018c.png)  
+
+#### Data Parallelism
+각각의 GPU가 동일한 weight를 가진 model을 각각 가지고 있음  
+다른 학습데이터를 사용하여 weight update함  
+각 weight를 average하여 갖도록 함  
+
 - All reduce: 다른 mini-batch로부터 나온 weight를 더해서 global weight를 업데이트(Data Parallel)  
 ![image](https://user-images.githubusercontent.com/86472107/183802238-4360e0fc-b05c-4e74-bc31-af95fd489714.png)  
 - All gather: 다른 종류의 weight들을 concat하여 사용(Model Parallel)  
@@ -69,10 +74,7 @@ activation을 CPU Memory저장해 놓았다가 backward pass 중에 fetch해서 
 - Pipe Parallelism  
 ![image](https://user-images.githubusercontent.com/86472107/183803244-aa2c6d4a-9762-4d8c-b954-dc0add519756.png)
 
-#### Data Parallelism
-각각의 GPU가 동일한 weight를 가진 model을 각각 가지고 있음  
-다른 학습데이터를 사용하여 weight update함  
-각 weight를 average하여 갖도록 함  
+
 ### ZeRO-DP
 ![image](https://user-images.githubusercontent.com/86472107/183817659-80845683-6452-4608-93dd-1aa63255f3bc.png)  
 ![image](https://user-images.githubusercontent.com/86472107/183817625-c105ea49-9e3f-4887-9106-80df5cdecef2.png)  
