@@ -87,6 +87,7 @@ Adam Optimizer를 사용하면 weight를 update하기 위해 model state(momentu
 
 ### ZeRO-DP(Zero Redundancy Optimizer-Data Parallelism)
 Layer별로 GPU가 weight를 나눠서 가지고 있다가 layer 시작하기 직전에만 all gather로 모아서 연산하고 바로 버림  
+![image](https://user-images.githubusercontent.com/86472107/187077913-4387b710-2934-4028-afc4-257423fb7195.png)  
 ![image](https://user-images.githubusercontent.com/86472107/183817659-80845683-6452-4608-93dd-1aa63255f3bc.png)  
 ![image](https://user-images.githubusercontent.com/86472107/183817625-c105ea49-9e3f-4887-9106-80df5cdecef2.png)  
 ![image](https://user-images.githubusercontent.com/86472107/183817691-2a6fc47b-8835-498c-baf4-110dd628a065.png)  
