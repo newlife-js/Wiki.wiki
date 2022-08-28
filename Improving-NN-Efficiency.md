@@ -78,10 +78,15 @@ weight transfer보다 activation transfer가 훨씬 overhead가 큼(느림)
 ![image](https://user-images.githubusercontent.com/86472107/183802362-ba958aa2-97dc-411d-a31c-c6334167a06b.png)  
 
 #### Pipe Parallelism  
-![image](https://user-images.githubusercontent.com/86472107/183803244-aa2c6d4a-9762-4d8c-b954-dc0add519756.png)
+![image](https://user-images.githubusercontent.com/86472107/187077417-086f524d-bce7-4783-9ace-3fed1dc8df0a.png)
 
+#### Model State
+Adam Optimizer를 사용하면 weight를 update하기 위해 model state(momentum과 variance)를 저장하기 위한 추가 메모리가 필요함  
+성능을 위해서 momentum과 variance는 high-precision(fp32)을 가져야 함  
+![image](https://user-images.githubusercontent.com/86472107/187077567-fa29d48b-ad16-4ba4-915d-1ba28d31d9d2.png)
 
-### ZeRO-DP
+### ZeRO-DP(Zero Redundancy Optimizer-Data Parallelism)
+Layer별로 GPU가 weight를 나눠서 가지고 있다가 layer 시작하기 직전에만 all gather로 모아서 연산하고 바로 버림  
 ![image](https://user-images.githubusercontent.com/86472107/183817659-80845683-6452-4608-93dd-1aa63255f3bc.png)  
 ![image](https://user-images.githubusercontent.com/86472107/183817625-c105ea49-9e3f-4887-9106-80df5cdecef2.png)  
 ![image](https://user-images.githubusercontent.com/86472107/183817691-2a6fc47b-8835-498c-baf4-110dd628a065.png)  
