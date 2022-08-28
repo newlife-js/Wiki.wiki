@@ -175,10 +175,21 @@ Learn the implicit representation of the given scene
 5D(position, direction) input으로 Rendering(color, density)을 출력하는 MLP를 학습  
 ray별로 sampling을 해 MLP에 넣어서 volume rendering하고 loss를 구해 back propagation  
 ray의 sample마다 구해진 color의 weighted sum이 최종 rendering image가 됨  
+weight는 transmittance(survival probability: 앞 sample point에 의해 가려지지 않을 확률)와 opacity(surface일 확률)의 곱으로 계산  
 ![image](https://user-images.githubusercontent.com/86472107/184066770-e25677f1-e86e-4545-b4bf-f05d46266847.png)  
 ![image](https://user-images.githubusercontent.com/86472107/184067495-ec653d37-d238-43e5-93bf-7b4e341ffa2f.png)  
 high computation cost로 real-time application으로 사용하긴 힘들었음..  
 ![image](https://user-images.githubusercontent.com/86472107/184068548-a75d614f-06d0-4244-8c14-9fbe78030da5.png)
 
+#### PlenOctree
+&sigma;(density)와 k(Spherical Harmonics의 9 coefficients)를 계산하는 NeRF 방식의 MLP를 학습  
+Voxel grid별로 sampling한 point에 대해 MLP에 입력시켜 voxel grid representation을 계산  
+L2 loss를 통해서 back propagation하여 voxel grid를 fine-tuning  
+(solid한 particle이 있는 voxel grid만 남기는 filtering 과정이 중간에 포함되어 있음)  
+![image](https://user-images.githubusercontent.com/86472107/187080410-c98d81d6-7524-4112-8b9e-a7336b2ebbea.png)  
 
+#### Plenoxel
+PlenOctree의 density와 SH coefficient를 구하는 MLP를 학습하는 과정을 생략  
+voxel grid representation을 randomly initialize하고 PlenOctree의 fine-tuning 과정과 같은 방식으로 parameter를 update함  
+![image](https://user-images.githubusercontent.com/86472107/187080574-04c64559-e299-4a76-bb2c-40b2619c3d61.png)
 
