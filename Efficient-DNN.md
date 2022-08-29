@@ -2,8 +2,8 @@ by 한양대학교 최정욱 교수님
 
 ### Challenges in DL
 시간이 갈수록 model size, training time이 커지고 있음(Hyper-Scale AI)  
-![image](https://user-images.githubusercontent.com/86472107/185010124-4c6702a5-9cec-4021-b4b7-4cd6f4a71599.png)
-![image](https://user-images.githubusercontent.com/86472107/185010174-f1c07262-ebbc-4e98-9c24-f3c5540c777f.png)
+![image](https://user-images.githubusercontent.com/86472107/185010124-4c6702a5-9cec-4021-b4b7-4cd6f4a71599.png)  
+![image](https://user-images.githubusercontent.com/86472107/185010174-f1c07262-ebbc-4e98-9c24-f3c5540c777f.png)  
 반면, 메모리 capacity/bandwith는 빠르게 발전하지 못함  
 ![image](https://user-images.githubusercontent.com/86472107/185010442-2682d266-943c-4819-8f22-d91543103992.png)
 
