@@ -136,10 +136,10 @@ Correspondence search(find disparity)
 
 ■ Pixel Matching  
 가장 비슷한 pixel을 찾는 것  
-1) Local methods
+1) Local methods  
 ICA(Intensity Conservation Assumption)을 가정하고 비교  
 pixel 단위로 비교하면 ambiguity가 크므로, window기반 매칭을 수행  
-2) Global methods
+2) Global methods  
 cost function을 minimizing하는 depth surface를 찾음  
 cost function: Data cost(likelihood) + Discontinuity cost(prior)  
 ![image](https://user-images.githubusercontent.com/86472107/173999847-e44e524c-c0c3-4bb3-b673-0f126c8314e8.png)  
