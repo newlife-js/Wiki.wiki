@@ -23,16 +23,5 @@ TF-IDF를 넣으려면 review를 종합해서 하나의 sentence로 만들어줘
 BERT로 품종/나라/등을 각각 예측하도록 해서 거기서 나온 것들로 MLP 돌려서 추천해주도록
 
 
-### EDA
-#### review 길이 histogram
-![image](https://user-images.githubusercontent.com/86472107/187124987-d571d6c0-743b-42e6-9fa9-b9c8c2494412.png)  
-#### wine별 review 개수
-30개 이상이 1014/1255  
-![image](https://user-images.githubusercontent.com/86472107/187128121-7b853dcb-5a7c-4d28-9b53-da7f4c5bf352.png)
-#### Word Count
-![image](https://user-images.githubusercontent.com/86472107/187130049-184fbb64-7efc-4d21-81f5-afcc3bb82b6a.png)  
-30개 이하 word는 제거하기로 함  
-![image](https://user-images.githubusercontent.com/86472107/187130190-4beb13cf-752e-4905-a8a8-e99ae576ada1.png)
-
-
+[notion](https://www.notion.so/hyenok/c55b67e581314c9b95953f1de4c40725)
 
