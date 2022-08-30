@@ -175,6 +175,6 @@ acceptance probability ![image](https://user-images.githubusercontent.com/864721
 stationary distribution이 target distribution p(x)가 되도록 Markov Chain을 설정하는 것  
 바로 이전 샘플만 다음 샘플의 추출에 영향을 주는데도 확률 분포를 거의 정확히 모방함    
 
-※ Markov Chain
+※ Markov Chain  
 한 상태 x_i에서 x_j로 이동할 조건부 확률분포[T(X_j|x_i)]가 주어져 있음  
 상태 사이를 충분히 많은 횟수 이동하게 되면 각 상태의 방문횟수의 비율이 특정 확률분포(stationary distribution)로 수렴  
