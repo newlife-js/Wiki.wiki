@@ -28,7 +28,7 @@ by 서울대학교 장병탁 교수님
 
 ***
 ### Temporal Reasoning
-intepret the present, understand the past, predict teh future  
+intepret the present, understand the past, predict the future  
 ![image](https://user-images.githubusercontent.com/86472107/172523208-f87b83b8-28c7-4a66-821a-995cb176c266.png)
 
 #### Inference in Temporal Models
