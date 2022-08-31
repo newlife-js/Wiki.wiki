@@ -138,7 +138,7 @@ DEN과 Piggyback을 합침
 
 
 ## Meta Learning
-새로운 데이터가 들어왔을 때 적은 데이터로도 빠르게 학습할 수 있도록  
+새로운 task가 들어왔을 때 적은 데이터로도 빠르게 학습할 수 있도록  
 ![image](https://user-images.githubusercontent.com/86472107/180106854-11d4f483-c038-4902-a478-333057529208.png)
 
 여러 task들 간에 shared structure(유사성)가 있다고 가정  
