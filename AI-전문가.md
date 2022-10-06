@@ -6,7 +6,6 @@
 * 공통이론
   * [AI 개론(06.07 ~ 06.13)](https://github.com/newlife-js/Wiki/wiki/AI-%EA%B0%9C%EB%A1%A0)
   * [DeepRL(06.14,17,20)](https://github.com/newlife-js/Wiki/wiki/DeepRL)
-  * [Computer Vision(06.15 ~ 06.16)](https://github.com/newlife-js/Wiki/wiki/Computer-Vision)
   * [Graph Neural Network(07.04)](https://github.com/newlife-js/Wiki/wiki/Graph-Neural-Network)
   * [Learning Algorithm(07.21 ~ 07.22)](https://github.com/newlife-js/Wiki/wiki/Learning-Algorithm)
   * [Weakly Supervised Learning(07.25 ~ 07.26)](https://github.com/newlife-js/Wiki/wiki/Weakly-Supervised-Learning)
@@ -16,6 +15,7 @@
   * [감성 분석(07.05 ~ 07.06)](https://github.com/newlife-js/Wiki/wiki/Sentiment-Analysis)
   * [Machine Reading Comprehension(07.27 ~ 07.28)](https://github.com/newlife-js/Wiki/wiki/Machine-Reading-Comprehension)
 * 비전
+  * [Computer Vision(06.15 ~ 06.16)](https://github.com/newlife-js/Wiki/wiki/Computer-Vision)
   * [Object Detection(07.07 ~ 07.08)](https://github.com/newlife-js/Wiki/wiki/Object-Detection)
   * [Semantic Segmentation(07.11 ~ 07.12)](https://github.com/newlife-js/Wiki/wiki/Semantic-Segmentation)
   * [3D Representation(07.13 ~ 07.14)](https://github.com/newlife-js/Wiki/wiki/3D-Representation)
